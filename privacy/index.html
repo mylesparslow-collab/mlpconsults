@@ -2,75 +2,330 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta property="og:title" content="Privacy | MLP Consulting">
-<meta property="og:description" content="How MLP Consulting handles information submitted through this website.">
-<meta property="og:url" content="https://mlpconsults.com/privacy/">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://mlpconsults.com/img/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://mlpconsults.com/img/og.png">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="48x48" href="/img/logo-12/favicon-48.png">
-<link rel="icon" type="image/png" sizes="96x96" href="/img/logo-12/favicon-96.png">
-<link rel="icon" type="image/png" sizes="32x32" href="/img/logo-12/favicon-32.png">
-<link rel="icon" type="image/png" sizes="192x192" href="/img/logo-12/icon-192.png">
-<link rel="apple-touch-icon" href="/img/logo-12/apple-touch-icon.png">
-<title>Privacy | MLP Consulting</title>
-<meta name="description" content="How MLP Consulting handles information submitted through this website.">
-<link rel="canonical" href="https://mlpconsults.com/privacy/">
-<meta name="theme-color" content="#0e0d0c">
-<link rel="preload" href="/assets/fonts/FunnelDisplay.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="preload" href="/assets/fonts/FunnelSans.ttf" as="font" type="font/ttf" crossorigin>
-<script type="importmap">{"imports": {"three": "/assets/vendor/three.module.js", "postprocessing": "/assets/vendor/postprocessing.js"}}</script>
-<script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="/assets/site.css">
-<link rel="stylesheet" href="/assets/inner.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy | Mailroom</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#E4CF9E">
+<link rel="icon" href="/assets/mailroom/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Besley";src:url("/assets/mailroom/besley.woff2") format("woff2");font-weight:400 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Besley";src:url("/assets/mailroom/besley-italic.woff2") format("woff2");font-weight:400 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("/assets/mailroom/instrument.woff2") format("woff2");font-weight:400 700;font-stretch:75% 100%;font-style:normal;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("/assets/mailroom/instrument-italic.woff2") format("woff2");font-weight:400 700;font-stretch:75% 100%;font-style:italic;font-display:swap}
+
+:root{
+  --manila:#E4CF9E; --manila-deep:#D6BD84; --paper:#FCF8EE; --ink:#1B1712; --ink-soft:#4C4334; --rule:rgba(27,23,18,.24);
+  --violet:#4A2DB8; --red:#B02E18; --green:#1C6644; --blue:#1A50BA; --amber:#855600; --grey:#6A6252;
+  --serif:"Besley",Georgia,"Times New Roman",serif; --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --out:cubic-bezier(.19,1,.22,1);
+  --wrap:1240px; --gut:clamp(20px,4vw,48px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--manila) url("/assets/mailroom/grain.png");color:var(--ink);font:400 17px/1.55 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px;border-radius:2px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:100;background:var(--ink);color:var(--paper);padding:10px 14px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* type */
+.display{font:800 clamp(46px,7.6vw,112px)/.96 var(--serif);letter-spacing:-.035em}
+.h2{font:800 clamp(34px,4.6vw,62px)/1.02 var(--serif);letter-spacing:-.03em;max-width:18ch}
+.mid{font:500 clamp(19px,1.7vw,23px)/1.42 var(--sans)}
+.small{font-size:13.5px;line-height:1.45}
+.window{font:italic 500 17px/1.2 var(--serif);color:var(--violet);display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.window::after{content:"";height:10px;width:86px;background:var(--wave) repeat-x;opacity:.8}
+:root{--wave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='10'%3E%3Cpath d='M0 5 Q7 0 14 5 T28 5' fill='none' stroke='%234A2DB8' stroke-width='1.6'/%3E%3C/svg%3E");
+      --wave-ink:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='10'%3E%3Cpath d='M0 5 Q7 0 14 5 T28 5' fill='none' stroke='%231B1712' stroke-width='1.4'/%3E%3C/svg%3E")}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 22px;border:2px solid var(--ink);border-radius:3px;background:var(--ink);color:var(--paper);font:600 16px/1 var(--sans);text-decoration:none;cursor:pointer;transition:background .25s var(--out),color .25s var(--out),transform .25s var(--out)}
+.btn:hover{background:var(--violet);border-color:var(--violet)}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.link{font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.link:hover{color:var(--violet)}
+
+/* stamp labels */
+.stamp{--c:var(--violet);display:inline-block;border:2px solid var(--c);color:var(--c);padding:3px 8px 2px;border-radius:2px;font:700 12.5px/1.2 var(--sans);font-stretch:78%;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;background:color-mix(in srgb,var(--c) 6%,transparent)}
+.stamp[data-c=red]{--c:var(--red)} .stamp[data-c=green]{--c:var(--green)} .stamp[data-c=blue]{--c:var(--blue)} .stamp[data-c=amber]{--c:var(--amber)} .stamp[data-c=grey]{--c:var(--grey)}
+
+/* header */
+.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--manila) 94%,transparent);backdrop-filter:blur(6px);border-bottom:2px solid var(--ink)}
+.top .wrap{display:flex;align-items:center;gap:28px;min-height:64px}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 25px/1 var(--serif);letter-spacing:-.03em}
+.mark svg{width:30px;height:30px;flex:none}
+.nav{display:flex;gap:26px;margin-left:auto;font-weight:500;font-size:15.5px}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--ink)}
+.top .btn{padding:11px 16px;font-size:15px}
+@media (max-width:980px){.nav{display:none}.top .btn{margin-left:auto}}
+
+/* hero */
+.hero{padding:clamp(36px,5.5vw,76px) 0 clamp(20px,2.5vw,36px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(28px,4.5vw,72px);align-items:end}
+.who{font:italic 500 clamp(17px,1.5vw,20px)/1.3 var(--serif);margin-bottom:22px}
+.hero .mid{max-width:34em;margin-top:28px;color:var(--ink-soft)}
+.hero .mid b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.print{position:relative;background:var(--paper);padding:10px 10px 0;border:2px solid var(--ink);border-radius:3px}
+.print .ph{background:var(--manila);overflow:hidden}
+.print img{width:100%;aspect-ratio:5/6;object-fit:cover;object-position:38% 50%;mix-blend-mode:multiply;filter:contrast(1.06)}
+.print figcaption{padding:10px 4px 11px;font:italic 400 14.5px/1.35 var(--serif);color:var(--ink-soft)}
+.postmark{position:absolute;right:-18px;top:-34px;width:clamp(104px,10vw,138px);height:auto;color:var(--violet);mix-blend-mode:multiply;pointer-events:none}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(40px,5vw,68px);border-top:2px solid var(--ink)}
+.facts li{padding:18px 24px 0 0}
+.facts li+li{padding-left:24px;border-left:1px solid var(--rule)}
+.facts b{display:block;font:800 clamp(26px,2.8vw,38px)/1.05 var(--serif);letter-spacing:-.03em}
+.facts span{display:block;margin-top:6px;color:var(--ink-soft);font-size:15.5px;max-width:26em}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .postmark{right:-6px;top:-30px}
+  .hero .print img{aspect-ratio:1100/744}
+  .facts{grid-template-columns:1fr}.facts li,.facts li+li{padding:16px 0;border-left:0;border-bottom:1px solid var(--rule)}.facts li:last-child{border-bottom:0}
+}
+
+/* sections */
+section{padding:clamp(52px,7vw,96px) 0}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(20px,4vw,64px);align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.sec-head p{color:var(--ink-soft);max-width:34em}
+@media (max-width:860px){.sec-head{grid-template-columns:1fr}}
+
+/* the morning's mail */
+.desk{background:var(--paper);border:2px solid var(--ink);border-radius:4px;overflow:hidden}
+.desk-bar{display:flex;flex-wrap:wrap;align-items:stretch;border-bottom:2px solid var(--ink);background:var(--manila-deep)}
+.tabs{display:flex;flex-wrap:wrap}
+.tab{appearance:none;border:0;border-right:2px solid var(--ink);background:transparent;padding:13px 20px 12px;text-align:left;cursor:pointer;line-height:1.2}
+.tab b{display:block;font:700 16px/1.2 var(--serif);letter-spacing:-.01em}
+.tab span{font-size:13px;color:var(--ink-soft)}
+.tab[aria-selected=true]{background:var(--paper);box-shadow:0 2px 0 var(--paper)}
+.tab:hover:not([aria-selected=true]){background:color-mix(in srgb,var(--paper) 45%,transparent)}
+.clock{margin-left:auto;padding:13px 20px;display:flex;flex-direction:column;justify-content:center;text-align:right;font-size:13px;color:var(--ink-soft)}
+.clock b{font:700 16px/1.2 var(--serif);color:var(--ink)}
+.desk-body{display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr);min-height:560px}
+.pile{border-right:2px solid var(--ink)}
+.piece{display:block;border-bottom:1px solid var(--rule)}
+.piece>button{appearance:none;border:0;background:transparent;width:100%;text-align:left;display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:4px 12px;padding:14px 18px 13px;cursor:pointer;opacity:0;transform:translateY(-10px);transition:opacity .5s var(--out),transform .6s var(--out),background .2s}
+.piece.in>button{opacity:1;transform:none}
+.piece>button:hover{background:color-mix(in srgb,var(--manila) 38%,transparent)}
+.piece.on>button{background:var(--manila);box-shadow:inset 5px 0 0 var(--ink)}
+.p-time{font-size:13.5px;color:var(--ink-soft);font-variant-numeric:tabular-nums;padding-top:2px}
+.p-from{font-weight:600;font-size:15.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.p-subj{grid-column:2;font-size:15px;color:var(--ink-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.p-tag{grid-row:1/3;grid-column:3;display:flex;flex-direction:column;align-items:flex-end;gap:5px;min-width:112px}
+.p-tag .stamp{opacity:0;transform:scale(1.5);transition:opacity .12s linear,transform .45s var(--out)}
+.p-tag{position:relative}
+.p-tag .wait{position:absolute;right:0;top:3px;font-size:12.5px;color:var(--grey);font-style:italic;white-space:nowrap}
+.p-out{font-size:12.5px;color:var(--ink-soft);opacity:0;transition:opacity .4s .25s}
+.piece.stamped .stamp{opacity:1;transform:none}
+.piece.stamped .p-out{opacity:1}
+.piece.stamped .wait{display:none}
+.reader{padding:26px clamp(18px,2.6vw,34px) 30px;min-width:0}
+.r-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px}
+.r-subj{font:700 clamp(21px,2vw,27px)/1.15 var(--serif);letter-spacing:-.02em;margin-bottom:6px}
+.r-meta{font-size:14px;color:var(--ink-soft)}
+.r-att{display:inline-flex;align-items:center;gap:7px;margin-top:10px;padding:5px 10px;border:1px solid var(--rule);border-radius:3px;font-size:13.5px;background:#fff}
+.r-att svg{width:13px;height:13px}
+.r-body{margin-top:16px;padding:16px 18px;background:#fff;border:1px solid var(--rule);border-radius:3px;font-size:16px;white-space:pre-line}
+.r-h{font:italic 500 15.5px/1.2 var(--serif);color:var(--violet);margin:24px 0 10px}
+.r-did li{position:relative;padding:0 0 9px 30px;font-size:15.5px}
+.r-did li::before{content:"";position:absolute;left:2px;top:4px;width:15px;height:15px;border:2px solid var(--ink);border-radius:50%}
+.r-did li::after{content:"";position:absolute;left:10px;top:21px;bottom:-2px;border-left:2px dotted var(--rule)}
+.r-did li:last-child::after{display:none}
+.r-reply{padding:16px 18px;border:2px solid var(--ink);border-radius:3px;background:var(--manila);font-size:16px;white-space:pre-line}
+.r-note{padding:14px 18px;border-left:5px solid var(--red);background:#fff;font-size:15.5px}
+.r-end{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px;font-size:14.5px;color:var(--ink-soft)}
+.tally{display:flex;flex-wrap:wrap;gap:0;border-top:2px solid var(--ink);background:var(--manila-deep)}
+.tally div{padding:12px 20px 11px;border-right:1px solid var(--rule);font-size:13px;color:var(--ink-soft);line-height:1.25}
+.tally b{display:block;font:800 22px/1.1 var(--serif);color:var(--ink);letter-spacing:-.02em}
+.tally .post{margin-left:auto;border-right:0;border-left:2px solid var(--ink);background:var(--ink);color:var(--manila)}
+.tally .post b{color:var(--paper)}
+.desk-note{margin-top:14px;color:var(--ink-soft);font-size:15px;max-width:60em}
+@media (max-width:900px){
+  .desk-body{grid-template-columns:1fr;min-height:0}
+  .pile{border-right:0}
+  .reader{border-bottom:1px solid var(--rule);background:#fffdf6}
+  .tab{flex:1 1 33%;padding:11px 12px 10px;min-width:0}.tab:last-child{border-right:0}
+  .tab b{font-size:14.5px}.tab span{display:none}
+  .clock{display:none}
+  .piece>button{grid-template-columns:44px minmax(0,1fr);padding:13px 14px}
+  .p-tag .wait{right:auto;left:0;top:5px}
+  .p-tag{grid-row:auto;grid-column:2;flex-direction:row;align-items:center;justify-content:flex-start;gap:10px;min-width:0;margin-top:3px}
+  .tally div{flex:1 1 25%;padding:10px 12px;min-width:0}.tally div:nth-child(4){border-right:0}.tally .post{flex:1 1 100%;border-left:0;border-top:2px solid var(--ink)}
+}
+
+/* sorting case */
+.case-wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.case{display:grid;grid-template-columns:repeat(2,1fr);border:3px solid var(--ink);background:var(--ink);gap:3px;border-radius:3px}
+.slot{background:var(--paper);padding:20px 20px 22px;display:flex;flex-direction:column;gap:9px;min-height:178px;transition:background .3s var(--out)}
+.slot:hover{background:#fff}
+.slot h3{font:700 21px/1.15 var(--serif);letter-spacing:-.02em}
+.slot p{font-size:15.5px;color:var(--ink-soft)}
+.slot .stamp{align-self:flex-start;margin-top:auto}
+.case-photo{position:sticky;top:96px}
+.case-photo .print img{object-position:100% 50%}
+.case-photo p{margin-top:22px;color:var(--ink-soft);max-width:30em}
+@media (max-width:900px){.case-wrap{grid-template-columns:1fr}.case-photo{position:static;order:-1}.case-photo .print img{aspect-ratio:1100/767}}
+@media (max-width:520px){.case{grid-template-columns:1fr}.slot{min-height:0}}
+
+/* route */
+.route{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink);counter-reset:r}
+.route li{padding:24px 26px 0 0;position:relative}
+.route li+li{padding-left:26px;border-left:1px solid var(--rule)}
+.route .when{display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--violet);color:var(--violet);border-radius:999px;padding:5px 13px 4px;font:700 13px/1.2 var(--sans);font-stretch:80%;letter-spacing:.06em;text-transform:uppercase}
+.route h3{font:700 24px/1.12 var(--serif);letter-spacing:-.02em;margin:16px 0 10px}
+.route p{color:var(--ink-soft);font-size:16px}
+@media (max-width:900px){.route{grid-template-columns:1fr 1fr}.route li{padding:22px 20px 22px 0}.route li:nth-child(3){padding-left:0;border-left:0}.route li:nth-child(n+3){border-top:1px solid var(--rule)}}
+@media (max-width:560px){.route{grid-template-columns:1fr}.route li,.route li+li{padding:20px 0;border-left:0;border-top:1px solid var(--rule)}.route li:first-child{border-top:0}}
+
+/* rate card */
+.rates{background:var(--ink);color:var(--manila)}
+.rates .window{color:var(--manila)}
+.rates .window::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='10'%3E%3Cpath d='M0 5 Q7 0 14 5 T28 5' fill='none' stroke='%23E4CF9E' stroke-width='1.6'/%3E%3C/svg%3E")}
+.rates .h2{color:var(--paper)}
+.rates .sec-head p{color:#cdbb92}
+.rate{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,.7fr) minmax(0,1.4fr);gap:clamp(16px,3vw,48px);padding:30px 0;border-top:1px solid rgba(228,207,158,.35);align-items:start}
+.rate:first-of-type{border-top:2px solid var(--manila)}
+.rate h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--serif);letter-spacing:-.02em;color:var(--paper)}
+.rate h3 small{display:block;margin-top:8px;font:500 15px/1.35 var(--sans);letter-spacing:0;color:#cdbb92}
+.price{font:800 clamp(40px,5vw,72px)/.95 var(--serif);letter-spacing:-.04em;color:var(--paper);white-space:nowrap}
+.price small{display:block;margin-top:10px;font:500 15px/1.35 var(--sans);letter-spacing:0;color:#cdbb92;white-space:normal}
+.rate p{color:#e6d8b6;font-size:16.5px}
+.rate p+p{margin-top:10px}
+.sums{margin-top:8px;border-top:2px solid var(--manila);padding-top:28px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2.1fr);gap:clamp(16px,3vw,48px)}
+.sums h3{font:700 22px/1.2 var(--serif);color:var(--paper);letter-spacing:-.02em}
+.sums p{color:#cdbb92;font-size:15.5px;margin-top:8px;max-width:22em}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:12px 16px 11px 0;border-bottom:1px solid rgba(228,207,158,.28);font-size:16px;vertical-align:baseline}
+th{font-weight:500;font-size:14px;color:#cdbb92}
+td:last-child,th:last-child{text-align:right;padding-right:0}
+td b{font:700 20px/1 var(--serif);color:var(--paper)}
+@media (max-width:860px){.rate{grid-template-columns:1fr;gap:12px}.sums{grid-template-columns:1fr}th:nth-child(2),td:nth-child(2){display:none}}
+
+/* work */
+.shot{appearance:none;border:0;padding:0;background:#fff;cursor:zoom-in;display:block;position:relative;overflow:hidden;width:100%}
+.shot img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;transition:transform .8s var(--out)}
+.shot:hover img{transform:scale(1.025)}
+.shot span{position:absolute;right:10px;bottom:10px;background:var(--ink);color:var(--paper);font-size:12.5px;font-weight:600;padding:5px 9px;border-radius:2px}
+.job{background:var(--paper);border:2px solid var(--ink);border-radius:4px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.job .shot{border-right:2px solid var(--ink);height:100%}
+.job .shot img{height:100%;aspect-ratio:auto;min-height:420px}
+.job-t{padding:clamp(22px,3vw,40px)}
+.job-t .stamp{margin-bottom:14px}
+.job h3{font:700 clamp(24px,2.4vw,32px)/1.12 var(--serif);letter-spacing:-.02em;margin-bottom:14px}
+.job p{color:var(--ink-soft)}
+.job p+p{margin-top:12px}
+.also{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2.1fr);gap:clamp(16px,3vw,48px);padding:28px 0;border-bottom:2px solid var(--ink);align-items:start}
+.also h3{font:700 clamp(21px,2vw,26px)/1.15 var(--serif);letter-spacing:-.02em}
+.also .stamp{margin-bottom:12px}
+.also p{color:var(--ink-soft);max-width:44em}
+.also p+p{margin-top:12px}
+.more{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.4vw,32px);margin-top:clamp(28px,4vw,48px)}
+.more .shot{border:2px solid var(--ink);border-radius:4px}
+.more figcaption{margin-top:12px;font-size:15.5px;color:var(--ink-soft)}
+.more figcaption b{display:block;color:var(--ink);font:700 19px/1.2 var(--serif);letter-spacing:-.01em;margin-bottom:4px}
+@media (max-width:860px){.job{grid-template-columns:1fr}.job .shot{border-right:0;border-bottom:2px solid var(--ink)}.job .shot img{min-height:0;aspect-ratio:16/10;height:auto}.also{grid-template-columns:1fr}.more{grid-template-columns:1fr}}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:clamp(24px,5vw,80px);align-items:start}
+.about .print img{aspect-ratio:2/3;mix-blend-mode:normal;filter:none;object-position:center top}
+.about .print .ph{background:none}
+.about-t p{max-width:36em;font-size:18px}
+.about-t p+p{margin-top:16px}
+.about-t .h2{margin-bottom:26px;max-width:16ch}
+blockquote{margin:34px 0 0;padding:22px 0 0;border-top:2px solid var(--ink);font:italic 500 clamp(21px,2.1vw,28px)/1.3 var(--serif);letter-spacing:-.01em;max-width:28em}
+blockquote footer{margin-top:14px;font:400 15px/1.4 var(--sans);font-style:normal;letter-spacing:0;color:var(--ink-soft)}
+@media (max-width:760px){.about{grid-template-columns:1fr}.about .print{max-width:300px}}
+
+/* questions */
+.qa{border-top:2px solid var(--ink);max-width:980px}
+.qa details{border-bottom:1px solid var(--rule)}
+.qa summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:20px 0;font:700 clamp(19px,1.8vw,23px)/1.25 var(--serif);letter-spacing:-.015em}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";font:400 26px/1 var(--sans);color:var(--violet);flex:none}
+.qa details[open] summary::after{content:"\2212"}
+.qa summary:hover{color:var(--violet)}
+.qa p{padding:0 0 22px;max-width:40em;color:var(--ink-soft)}
+
+/* write to us */
+.write{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,80px);align-items:start}
+.write .mid{color:var(--ink-soft);margin-top:20px;max-width:26em}
+.ways{margin-top:28px;display:grid;gap:10px;font-size:17px}
+.letter{background:var(--paper);border:2px solid var(--ink);border-radius:4px;position:relative}
+.letter::before{content:"";display:block;height:12px;background:repeating-linear-gradient(90deg,var(--violet) 0 22px,transparent 22px 34px,var(--red) 34px 56px,transparent 56px 68px);border-bottom:2px solid var(--ink)}
+.letter form{padding:clamp(20px,3vw,34px);display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:1/-1}
+.f label{font-weight:600;font-size:15px}
+.f label i{font-weight:400;font-style:normal;color:var(--ink-soft)}
+.f input,.f select,.f textarea{font:400 17px/1.4 var(--sans);color:var(--ink);background:#fff;border:1.5px solid var(--ink);border-radius:3px;padding:12px 13px;width:100%}
+.f textarea{min-height:120px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{outline:3px solid var(--violet);outline-offset:1px}
+.send{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.send p{color:var(--ink-soft);font-size:15px}
+.done{padding:clamp(28px,4vw,48px);text-align:left}
+.done .stamp{font-size:20px;padding:8px 14px 6px;border-width:3px;margin-bottom:18px;animation:press .6s var(--out) both}
+.done h3{font:700 28px/1.15 var(--serif);letter-spacing:-.02em;margin-bottom:8px}
+.err{color:var(--red);font-weight:600;font-size:15px}
+@keyframes press{from{opacity:0;transform:scale(1.7)}to{opacity:1;transform:none}}
+@media (max-width:860px){.write{grid-template-columns:1fr}}
+@media (max-width:520px){.letter form{grid-template-columns:1fr}}
+
+/* footer */
+footer.site{border-top:2px solid var(--ink);padding:36px 0 26px}
+.foot{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:flex-start;justify-content:space-between}
+.foot p{color:var(--ink-soft);max-width:26em;margin-top:10px;font-size:15.5px}
+.foot nav{display:grid;grid-template-columns:repeat(2,auto);gap:8px 36px;font-size:15.5px}
+.foot nav a{text-decoration:none}.foot nav a:hover{text-decoration:underline}
+.legal{margin-top:34px;padding-top:16px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:14px;color:var(--ink-soft)}
+.credits{margin-top:18px;font-size:11.5px;line-height:1.5;color:rgba(27,23,18,.5);max-width:none}
+.credits a{color:inherit}
+
+/* lightbox */
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(1400px,94vw);max-height:94vh;color:var(--paper)}
+dialog.lb::backdrop{background:rgba(20,16,10,.88)}
+.lb img{max-height:80vh;width:auto;max-width:100%;margin:0 auto;border:2px solid var(--paper);background:#fff}
+.lb p{margin-top:12px;font-size:16px;text-align:center}
+.lb button{position:fixed;top:14px;right:16px;appearance:none;border:2px solid var(--paper);background:transparent;color:var(--paper);font:600 15px/1 var(--sans);padding:10px 14px;border-radius:3px;cursor:pointer}
+
+/* settle on scroll */
+.rise{opacity:0;transform:translateY(18px);transition:opacity .8s var(--out),transform .9s var(--out)}
+.rise.seen{opacity:1;transform:none}
+.no-js .rise,.no-js .piece>button{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rise,.piece>button,.p-tag .stamp,.p-out{opacity:1!important;transform:none!important;transition:none!important}
+  .done .stamp{animation:none}
+  .shot img{transition:none}
+}
+</style>
+<style>.doc{max-width:760px;padding:clamp(40px,6vw,80px) 0}.doc h2{font:700 24px/1.2 var(--serif);letter-spacing:-.02em;margin:34px 0 8px}.doc p{color:var(--ink-soft)}.doc .h2{margin-bottom:14px}</style>
 </head>
-<body data-formation="5">
-<a class="skip" href="#main">Skip to content</a>
-<canvas id="scene" aria-hidden="true"></canvas>
-<header class="chrome">
-<a class="mark" href="/" aria-label="MLP Consulting, home"><svg class="logo12" viewBox="0 0 337.0 143.0" width="60" height="26" aria-hidden="true"><path fill="currentColor" d="M182.98,8.41 L182.69,6.67 L182.07,5.02 L181.48,4.00 L180.36,2.64 L179.00,1.52 L177.44,0.69 L175.76,0.17 L174.59,0.02 L161.00,0.00 L159.83,0.08 L158.67,0.31 L157.56,0.69 L156.50,1.21 L155.07,2.23 L154.23,3.07 L153.52,4.00 L152.93,5.02 L152.48,6.11 L152.08,7.83 L152.00,9.00 L152.00,99.00 L152.17,100.76 L152.69,102.44 L153.21,103.50 L153.86,104.48 L155.07,105.77 L156.00,106.48 L157.02,107.07 L158.11,107.52 L159.24,107.83 L160.41,107.98 L222.00,108.00 L223.76,107.83 L225.44,107.31 L226.50,106.79 L227.93,105.77 L228.77,104.93 L229.48,104.00 L230.07,102.98 L230.52,101.89 L230.83,100.76 L230.98,99.59 L231.00,86.00 L230.83,84.24 L230.31,82.56 L229.48,81.00 L228.36,79.64 L227.00,78.52 L225.98,77.93 L224.89,77.48 L223.76,77.17 L222.59,77.02 L183.00,77.00 L182.98,8.41Z M9.36,0.03 L8.06,0.20 L7.42,0.35 L6.79,0.54 L5.58,1.04 L4.45,1.69 L3.92,2.07 L3.41,2.49 L2.48,3.41 L2.07,3.92 L1.34,5.01 L1.03,5.58 L0.53,6.79 L0.19,8.06 L0.02,9.36 L0.00,10.01 L0.02,133.62 L0.19,134.91 L0.53,136.18 L0.76,136.79 L1.34,137.96 L1.68,138.52 L2.48,139.55 L3.40,140.48 L3.91,140.89 L4.99,141.62 L6.16,142.20 L7.40,142.62 L8.04,142.77 L8.68,142.88 L9.99,142.96 L24.94,142.99 L26.25,142.90 L27.53,142.65 L28.77,142.23 L29.95,141.65 L31.04,140.93 L32.02,140.06 L32.88,139.08 L33.61,137.99 L33.92,137.42 L34.42,136.21 L34.61,135.58 L34.87,134.30 L34.96,132.99 L35.00,57.83 L35.04,57.40 L35.19,56.83 L35.68,55.99 L36.41,55.34 L37.31,54.97 L38.08,54.89 L38.85,55.01 L39.57,55.33 L40.21,55.85 L64.01,82.58 L64.93,83.49 L65.43,83.90 L66.51,84.62 L67.09,84.92 L68.29,85.41 L68.91,85.60 L70.18,85.85 L71.47,85.93 L72.12,85.91 L73.40,85.75 L74.66,85.41 L75.26,85.19 L75.86,84.92 L76.98,84.28 L78.01,83.50 L78.49,83.06 L102.71,55.95 L103.12,55.55 L103.60,55.23 L104.15,55.01 L105.11,54.89 L105.69,54.97 L106.25,55.16 L106.75,55.45 L107.19,55.84 L107.55,56.30 L107.81,56.83 L107.96,57.40 L108.00,57.96 L108.00,132.95 L108.09,134.26 L108.19,134.90 L108.53,136.17 L108.76,136.78 L109.34,137.95 L110.07,139.04 L110.93,140.02 L111.41,140.47 L111.91,140.89 L113.00,141.61 L114.17,142.19 L115.41,142.61 L116.05,142.76 L117.34,142.93 L118.00,142.95 L259.97,143.00 L260.62,142.98 L261.92,142.81 L263.18,142.47 L264.39,141.97 L265.52,141.32 L266.56,140.52 L267.48,139.60 L268.28,138.56 L268.93,137.43 L269.43,136.23 L269.77,134.96 L269.95,133.67 L269.97,133.02 L269.97,119.08 L269.79,117.72 L269.63,117.05 L269.14,115.67 L269.02,115.07 L269.00,111.08 L269.04,110.51 L269.20,109.94 L269.46,109.42 L269.81,108.95 L270.59,108.36 L271.13,108.13 L271.71,108.02 L283.05,108.00 L285.75,107.93 L288.15,107.75 L290.78,107.43 L294.93,106.66 L297.50,106.01 L300.04,105.24 L302.30,104.43 L304.75,103.42 L308.55,101.57 L310.85,100.26 L313.09,98.84 L315.25,97.31 L317.34,95.68 L319.34,93.94 L321.26,92.11 L323.08,90.19 L324.81,88.18 L326.43,86.08 L327.96,83.91 L329.37,81.67 L330.67,79.36 L331.86,76.99 L332.93,74.57 L333.88,72.09 L334.70,69.58 L335.41,67.02 L335.98,64.43 L336.43,61.82 L336.72,59.43 L336.98,55.47 L336.94,51.49 L336.58,47.29 L335.94,43.36 L335.01,39.50 L334.24,36.96 L333.43,34.70 L331.87,31.04 L330.05,27.51 L327.98,24.12 L325.51,20.70 L322.94,17.66 L320.16,14.82 L318.19,13.04 L316.33,11.52 L313.12,9.18 L309.74,7.09 L307.19,5.72 L303.79,4.17 L301.32,3.21 L298.58,2.30 L294.97,1.34 L292.37,0.82 L289.51,0.40 L286.87,0.14 L282.95,0.00 L231.28,0.00 L228.35,0.18 L226.71,0.43 L225.12,0.82 L223.05,1.51 L222.13,1.89 L220.25,2.83 L219.21,3.45 L218.38,4.00 L216.71,5.30 L215.11,6.81 L213.73,8.40 L213.01,9.38 L212.45,10.21 L211.39,12.07 L210.53,14.00 L210.13,15.12 L209.44,17.71 L209.12,19.84 L209.00,22.21 L209.02,58.62 L209.09,59.27 L209.34,60.55 L209.76,61.79 L210.03,62.39 L210.68,63.52 L211.06,64.05 L211.48,64.56 L212.40,65.48 L213.44,66.28 L214.57,66.93 L215.16,67.20 L216.40,67.62 L217.68,67.88 L218.98,67.97 L229.98,67.99 L231.29,67.90 L232.57,67.65 L233.20,67.46 L234.41,66.96 L234.99,66.65 L236.08,65.93 L236.59,65.51 L237.51,64.59 L237.93,64.08 L238.31,63.55 L238.97,62.42 L239.24,61.82 L239.66,60.58 L239.91,59.29 L240.00,57.99 L240.00,40.08 L240.08,39.32 L240.46,38.42 L241.10,37.68 L241.94,37.20 L242.51,37.04 L242.95,37.00 L282.96,37.01 L284.71,37.16 L286.20,37.45 L287.70,37.90 L289.07,38.46 L290.54,39.25 L291.98,40.24 L293.17,41.26 L294.29,42.44 L295.35,43.83 L296.16,45.17 L296.85,46.64 L297.43,48.34 L297.78,49.93 L297.98,51.71 L297.98,53.34 L297.78,55.08 L297.42,56.71 L296.85,58.37 L296.18,59.78 L295.34,61.18 L294.28,62.57 L293.24,63.68 L292.06,64.70 L290.85,65.56 L289.49,66.33 L288.10,66.95 L286.66,67.43 L285.22,67.76 L283.94,67.93 L282.58,68.00 L249.35,68.02 L248.05,68.19 L247.41,68.34 L246.17,68.76 L245.58,69.03 L244.44,69.69 L243.91,70.07 L242.93,70.93 L242.48,71.41 L241.69,72.44 L241.03,73.58 L240.53,74.79 L240.34,75.41 L240.09,76.69 L240.00,78.00 L240.00,114.05 L239.87,114.87 L239.44,115.75 L238.90,116.32 L238.06,116.80 L237.49,116.96 L236.92,117.00 L146.08,117.00 L145.51,116.96 L144.59,116.64 L144.10,116.32 L143.68,115.90 L143.20,115.06 L143.04,114.49 L143.00,114.05 L142.98,9.38 L142.91,8.73 L142.66,7.45 L142.24,6.21 L141.97,5.62 L141.32,4.48 L140.94,3.95 L140.08,2.97 L139.60,2.52 L138.56,1.73 L137.43,1.07 L136.84,0.80 L136.22,0.57 L134.96,0.23 L133.67,0.06 L111.54,0.03 L110.24,0.20 L109.60,0.34 L108.36,0.76 L107.77,1.03 L106.63,1.69 L105.59,2.48 L105.12,2.93 L73.59,34.41 L73.08,34.80 L72.56,35.06 L71.99,35.21 L71.40,35.25 L70.82,35.18 L70.26,34.99 L69.75,34.69 L69.41,34.41 L37.96,2.96 L36.98,2.10 L35.89,1.37 L35.32,1.06 L34.11,0.56 L32.85,0.22 L31.55,0.05 L9.36,0.03Z"/></svg><b>Consulting</b></a>
-<div class="acts">
-<a class="btn go" href="/#contact" data-interest="Free assessment"><span class="cta-l">Get a free assessment</span><span class="cta-s">Free assessment</span></a>
-<button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
-</div>
-<noscript><nav class="nojs-nav" aria-label="Main"><a href="/#services">Services</a><a href="/#work">Work</a><a href="/how-it-works/">How it works</a><a href="/#about">About</a><a href="/#contact">Contact</a><a href="/workflows/">Workflows</a><a href="/referrals/">Referrals</a><a href="/privacy/">Privacy</a></nav></noscript>
-</header>
-<main id="main" tabindex="-1">
-<div class="pg">
-<section class="top" aria-labelledby="pg-t">
-<div class="col">
-<h1 id="pg-t">Privacy</h1>
-<p class="lead">A plain description of what happens to information you share on this site.</p>
-</div>
-</section>
-<section class="blk end">
-<div class="col">
-<section class="psec"><h2>What you send us</h2><p>When you use the contact form, you share your name, business name, email, and optionally your website, a note about what you would like to improve, and who referred you. We use it to review your business and reply to you.</p></section><section class="psec"><h2>Where it goes</h2><p>Form submissions are delivered to myles@mlpconsults.com through Web3Forms, and a copy is stored in MLP Consulting’s customer relationship tools (HubSpot) and a database (Supabase) so requests can be tracked. We do not sell your information.</p></section><section class="psec"><h2>Booking a call</h2><p>The “Book a free 30-minute call” link opens a scheduling page hosted by Cal.com. Information you enter there is handled under Cal.com’s own policies.</p></section><section class="psec"><h2>Cookies and analytics</h2><p>This site loads HubSpot’s tracking script, which sets a cookie so form submissions can be matched to visits. Fonts are served from this site. The site is hosted on Cloudflare, which keeps standard server logs.</p></section><section class="psec"><h2>Your choices</h2><p>To ask what we hold about you, or to have it removed, email <a href="mailto:myles@mlpconsults.com">myles@mlpconsults.com</a>.</p></section>
-</div>
-</section>
-</div>
-</main>
-<footer class="foot">
-<div class="foot-in">
-<div>
-<a class="mark" href="/" aria-label="MLP Consulting, home"><svg class="logo12" viewBox="0 0 337.0 143.0" width="60" height="26" aria-hidden="true"><path fill="currentColor" d="M182.98,8.41 L182.69,6.67 L182.07,5.02 L181.48,4.00 L180.36,2.64 L179.00,1.52 L177.44,0.69 L175.76,0.17 L174.59,0.02 L161.00,0.00 L159.83,0.08 L158.67,0.31 L157.56,0.69 L156.50,1.21 L155.07,2.23 L154.23,3.07 L153.52,4.00 L152.93,5.02 L152.48,6.11 L152.08,7.83 L152.00,9.00 L152.00,99.00 L152.17,100.76 L152.69,102.44 L153.21,103.50 L153.86,104.48 L155.07,105.77 L156.00,106.48 L157.02,107.07 L158.11,107.52 L159.24,107.83 L160.41,107.98 L222.00,108.00 L223.76,107.83 L225.44,107.31 L226.50,106.79 L227.93,105.77 L228.77,104.93 L229.48,104.00 L230.07,102.98 L230.52,101.89 L230.83,100.76 L230.98,99.59 L231.00,86.00 L230.83,84.24 L230.31,82.56 L229.48,81.00 L228.36,79.64 L227.00,78.52 L225.98,77.93 L224.89,77.48 L223.76,77.17 L222.59,77.02 L183.00,77.00 L182.98,8.41Z M9.36,0.03 L8.06,0.20 L7.42,0.35 L6.79,0.54 L5.58,1.04 L4.45,1.69 L3.92,2.07 L3.41,2.49 L2.48,3.41 L2.07,3.92 L1.34,5.01 L1.03,5.58 L0.53,6.79 L0.19,8.06 L0.02,9.36 L0.00,10.01 L0.02,133.62 L0.19,134.91 L0.53,136.18 L0.76,136.79 L1.34,137.96 L1.68,138.52 L2.48,139.55 L3.40,140.48 L3.91,140.89 L4.99,141.62 L6.16,142.20 L7.40,142.62 L8.04,142.77 L8.68,142.88 L9.99,142.96 L24.94,142.99 L26.25,142.90 L27.53,142.65 L28.77,142.23 L29.95,141.65 L31.04,140.93 L32.02,140.06 L32.88,139.08 L33.61,137.99 L33.92,137.42 L34.42,136.21 L34.61,135.58 L34.87,134.30 L34.96,132.99 L35.00,57.83 L35.04,57.40 L35.19,56.83 L35.68,55.99 L36.41,55.34 L37.31,54.97 L38.08,54.89 L38.85,55.01 L39.57,55.33 L40.21,55.85 L64.01,82.58 L64.93,83.49 L65.43,83.90 L66.51,84.62 L67.09,84.92 L68.29,85.41 L68.91,85.60 L70.18,85.85 L71.47,85.93 L72.12,85.91 L73.40,85.75 L74.66,85.41 L75.26,85.19 L75.86,84.92 L76.98,84.28 L78.01,83.50 L78.49,83.06 L102.71,55.95 L103.12,55.55 L103.60,55.23 L104.15,55.01 L105.11,54.89 L105.69,54.97 L106.25,55.16 L106.75,55.45 L107.19,55.84 L107.55,56.30 L107.81,56.83 L107.96,57.40 L108.00,57.96 L108.00,132.95 L108.09,134.26 L108.19,134.90 L108.53,136.17 L108.76,136.78 L109.34,137.95 L110.07,139.04 L110.93,140.02 L111.41,140.47 L111.91,140.89 L113.00,141.61 L114.17,142.19 L115.41,142.61 L116.05,142.76 L117.34,142.93 L118.00,142.95 L259.97,143.00 L260.62,142.98 L261.92,142.81 L263.18,142.47 L264.39,141.97 L265.52,141.32 L266.56,140.52 L267.48,139.60 L268.28,138.56 L268.93,137.43 L269.43,136.23 L269.77,134.96 L269.95,133.67 L269.97,133.02 L269.97,119.08 L269.79,117.72 L269.63,117.05 L269.14,115.67 L269.02,115.07 L269.00,111.08 L269.04,110.51 L269.20,109.94 L269.46,109.42 L269.81,108.95 L270.59,108.36 L271.13,108.13 L271.71,108.02 L283.05,108.00 L285.75,107.93 L288.15,107.75 L290.78,107.43 L294.93,106.66 L297.50,106.01 L300.04,105.24 L302.30,104.43 L304.75,103.42 L308.55,101.57 L310.85,100.26 L313.09,98.84 L315.25,97.31 L317.34,95.68 L319.34,93.94 L321.26,92.11 L323.08,90.19 L324.81,88.18 L326.43,86.08 L327.96,83.91 L329.37,81.67 L330.67,79.36 L331.86,76.99 L332.93,74.57 L333.88,72.09 L334.70,69.58 L335.41,67.02 L335.98,64.43 L336.43,61.82 L336.72,59.43 L336.98,55.47 L336.94,51.49 L336.58,47.29 L335.94,43.36 L335.01,39.50 L334.24,36.96 L333.43,34.70 L331.87,31.04 L330.05,27.51 L327.98,24.12 L325.51,20.70 L322.94,17.66 L320.16,14.82 L318.19,13.04 L316.33,11.52 L313.12,9.18 L309.74,7.09 L307.19,5.72 L303.79,4.17 L301.32,3.21 L298.58,2.30 L294.97,1.34 L292.37,0.82 L289.51,0.40 L286.87,0.14 L282.95,0.00 L231.28,0.00 L228.35,0.18 L226.71,0.43 L225.12,0.82 L223.05,1.51 L222.13,1.89 L220.25,2.83 L219.21,3.45 L218.38,4.00 L216.71,5.30 L215.11,6.81 L213.73,8.40 L213.01,9.38 L212.45,10.21 L211.39,12.07 L210.53,14.00 L210.13,15.12 L209.44,17.71 L209.12,19.84 L209.00,22.21 L209.02,58.62 L209.09,59.27 L209.34,60.55 L209.76,61.79 L210.03,62.39 L210.68,63.52 L211.06,64.05 L211.48,64.56 L212.40,65.48 L213.44,66.28 L214.57,66.93 L215.16,67.20 L216.40,67.62 L217.68,67.88 L218.98,67.97 L229.98,67.99 L231.29,67.90 L232.57,67.65 L233.20,67.46 L234.41,66.96 L234.99,66.65 L236.08,65.93 L236.59,65.51 L237.51,64.59 L237.93,64.08 L238.31,63.55 L238.97,62.42 L239.24,61.82 L239.66,60.58 L239.91,59.29 L240.00,57.99 L240.00,40.08 L240.08,39.32 L240.46,38.42 L241.10,37.68 L241.94,37.20 L242.51,37.04 L242.95,37.00 L282.96,37.01 L284.71,37.16 L286.20,37.45 L287.70,37.90 L289.07,38.46 L290.54,39.25 L291.98,40.24 L293.17,41.26 L294.29,42.44 L295.35,43.83 L296.16,45.17 L296.85,46.64 L297.43,48.34 L297.78,49.93 L297.98,51.71 L297.98,53.34 L297.78,55.08 L297.42,56.71 L296.85,58.37 L296.18,59.78 L295.34,61.18 L294.28,62.57 L293.24,63.68 L292.06,64.70 L290.85,65.56 L289.49,66.33 L288.10,66.95 L286.66,67.43 L285.22,67.76 L283.94,67.93 L282.58,68.00 L249.35,68.02 L248.05,68.19 L247.41,68.34 L246.17,68.76 L245.58,69.03 L244.44,69.69 L243.91,70.07 L242.93,70.93 L242.48,71.41 L241.69,72.44 L241.03,73.58 L240.53,74.79 L240.34,75.41 L240.09,76.69 L240.00,78.00 L240.00,114.05 L239.87,114.87 L239.44,115.75 L238.90,116.32 L238.06,116.80 L237.49,116.96 L236.92,117.00 L146.08,117.00 L145.51,116.96 L144.59,116.64 L144.10,116.32 L143.68,115.90 L143.20,115.06 L143.04,114.49 L143.00,114.05 L142.98,9.38 L142.91,8.73 L142.66,7.45 L142.24,6.21 L141.97,5.62 L141.32,4.48 L140.94,3.95 L140.08,2.97 L139.60,2.52 L138.56,1.73 L137.43,1.07 L136.84,0.80 L136.22,0.57 L134.96,0.23 L133.67,0.06 L111.54,0.03 L110.24,0.20 L109.60,0.34 L108.36,0.76 L107.77,1.03 L106.63,1.69 L105.59,2.48 L105.12,2.93 L73.59,34.41 L73.08,34.80 L72.56,35.06 L71.99,35.21 L71.40,35.25 L70.82,35.18 L70.26,34.99 L69.75,34.69 L69.41,34.41 L37.96,2.96 L36.98,2.10 L35.89,1.37 L35.32,1.06 L34.11,0.56 L32.85,0.22 L31.55,0.05 L9.36,0.03Z"/></svg><b>Consulting</b></a>
-<p>Websites, automation, and practical AI for owner-run businesses. Irvine, California, working locally and nationwide.</p>
-</div>
-<nav aria-label="Footer"><a href="/#services">Services</a><a href="/#work">Work</a><a href="/how-it-works/">How it works</a><a href="/#about">About</a><a href="/#contact">Contact</a><a href="/workflows/">Workflows</a><a href="/referrals/" id="referrals">Referrals</a><a href="/privacy/">Privacy</a></nav>
-<div class="base"><span><a href="mailto:myles@mlpconsults.com">myles@mlpconsults.com</a></span><span>Know an owner who could use a hand? <a href="/referrals/">Explore referrals.</a></span><span>© 2026 MLP Consulting</span></div>
-</div>
-</footer>
-<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
-<div class="menu-top"><a class="mark" href="/" aria-label="MLP Consulting, home"><svg class="logo12" viewBox="0 0 337.0 143.0" width="60" height="26" aria-hidden="true"><path fill="currentColor" d="M182.98,8.41 L182.69,6.67 L182.07,5.02 L181.48,4.00 L180.36,2.64 L179.00,1.52 L177.44,0.69 L175.76,0.17 L174.59,0.02 L161.00,0.00 L159.83,0.08 L158.67,0.31 L157.56,0.69 L156.50,1.21 L155.07,2.23 L154.23,3.07 L153.52,4.00 L152.93,5.02 L152.48,6.11 L152.08,7.83 L152.00,9.00 L152.00,99.00 L152.17,100.76 L152.69,102.44 L153.21,103.50 L153.86,104.48 L155.07,105.77 L156.00,106.48 L157.02,107.07 L158.11,107.52 L159.24,107.83 L160.41,107.98 L222.00,108.00 L223.76,107.83 L225.44,107.31 L226.50,106.79 L227.93,105.77 L228.77,104.93 L229.48,104.00 L230.07,102.98 L230.52,101.89 L230.83,100.76 L230.98,99.59 L231.00,86.00 L230.83,84.24 L230.31,82.56 L229.48,81.00 L228.36,79.64 L227.00,78.52 L225.98,77.93 L224.89,77.48 L223.76,77.17 L222.59,77.02 L183.00,77.00 L182.98,8.41Z M9.36,0.03 L8.06,0.20 L7.42,0.35 L6.79,0.54 L5.58,1.04 L4.45,1.69 L3.92,2.07 L3.41,2.49 L2.48,3.41 L2.07,3.92 L1.34,5.01 L1.03,5.58 L0.53,6.79 L0.19,8.06 L0.02,9.36 L0.00,10.01 L0.02,133.62 L0.19,134.91 L0.53,136.18 L0.76,136.79 L1.34,137.96 L1.68,138.52 L2.48,139.55 L3.40,140.48 L3.91,140.89 L4.99,141.62 L6.16,142.20 L7.40,142.62 L8.04,142.77 L8.68,142.88 L9.99,142.96 L24.94,142.99 L26.25,142.90 L27.53,142.65 L28.77,142.23 L29.95,141.65 L31.04,140.93 L32.02,140.06 L32.88,139.08 L33.61,137.99 L33.92,137.42 L34.42,136.21 L34.61,135.58 L34.87,134.30 L34.96,132.99 L35.00,57.83 L35.04,57.40 L35.19,56.83 L35.68,55.99 L36.41,55.34 L37.31,54.97 L38.08,54.89 L38.85,55.01 L39.57,55.33 L40.21,55.85 L64.01,82.58 L64.93,83.49 L65.43,83.90 L66.51,84.62 L67.09,84.92 L68.29,85.41 L68.91,85.60 L70.18,85.85 L71.47,85.93 L72.12,85.91 L73.40,85.75 L74.66,85.41 L75.26,85.19 L75.86,84.92 L76.98,84.28 L78.01,83.50 L78.49,83.06 L102.71,55.95 L103.12,55.55 L103.60,55.23 L104.15,55.01 L105.11,54.89 L105.69,54.97 L106.25,55.16 L106.75,55.45 L107.19,55.84 L107.55,56.30 L107.81,56.83 L107.96,57.40 L108.00,57.96 L108.00,132.95 L108.09,134.26 L108.19,134.90 L108.53,136.17 L108.76,136.78 L109.34,137.95 L110.07,139.04 L110.93,140.02 L111.41,140.47 L111.91,140.89 L113.00,141.61 L114.17,142.19 L115.41,142.61 L116.05,142.76 L117.34,142.93 L118.00,142.95 L259.97,143.00 L260.62,142.98 L261.92,142.81 L263.18,142.47 L264.39,141.97 L265.52,141.32 L266.56,140.52 L267.48,139.60 L268.28,138.56 L268.93,137.43 L269.43,136.23 L269.77,134.96 L269.95,133.67 L269.97,133.02 L269.97,119.08 L269.79,117.72 L269.63,117.05 L269.14,115.67 L269.02,115.07 L269.00,111.08 L269.04,110.51 L269.20,109.94 L269.46,109.42 L269.81,108.95 L270.59,108.36 L271.13,108.13 L271.71,108.02 L283.05,108.00 L285.75,107.93 L288.15,107.75 L290.78,107.43 L294.93,106.66 L297.50,106.01 L300.04,105.24 L302.30,104.43 L304.75,103.42 L308.55,101.57 L310.85,100.26 L313.09,98.84 L315.25,97.31 L317.34,95.68 L319.34,93.94 L321.26,92.11 L323.08,90.19 L324.81,88.18 L326.43,86.08 L327.96,83.91 L329.37,81.67 L330.67,79.36 L331.86,76.99 L332.93,74.57 L333.88,72.09 L334.70,69.58 L335.41,67.02 L335.98,64.43 L336.43,61.82 L336.72,59.43 L336.98,55.47 L336.94,51.49 L336.58,47.29 L335.94,43.36 L335.01,39.50 L334.24,36.96 L333.43,34.70 L331.87,31.04 L330.05,27.51 L327.98,24.12 L325.51,20.70 L322.94,17.66 L320.16,14.82 L318.19,13.04 L316.33,11.52 L313.12,9.18 L309.74,7.09 L307.19,5.72 L303.79,4.17 L301.32,3.21 L298.58,2.30 L294.97,1.34 L292.37,0.82 L289.51,0.40 L286.87,0.14 L282.95,0.00 L231.28,0.00 L228.35,0.18 L226.71,0.43 L225.12,0.82 L223.05,1.51 L222.13,1.89 L220.25,2.83 L219.21,3.45 L218.38,4.00 L216.71,5.30 L215.11,6.81 L213.73,8.40 L213.01,9.38 L212.45,10.21 L211.39,12.07 L210.53,14.00 L210.13,15.12 L209.44,17.71 L209.12,19.84 L209.00,22.21 L209.02,58.62 L209.09,59.27 L209.34,60.55 L209.76,61.79 L210.03,62.39 L210.68,63.52 L211.06,64.05 L211.48,64.56 L212.40,65.48 L213.44,66.28 L214.57,66.93 L215.16,67.20 L216.40,67.62 L217.68,67.88 L218.98,67.97 L229.98,67.99 L231.29,67.90 L232.57,67.65 L233.20,67.46 L234.41,66.96 L234.99,66.65 L236.08,65.93 L236.59,65.51 L237.51,64.59 L237.93,64.08 L238.31,63.55 L238.97,62.42 L239.24,61.82 L239.66,60.58 L239.91,59.29 L240.00,57.99 L240.00,40.08 L240.08,39.32 L240.46,38.42 L241.10,37.68 L241.94,37.20 L242.51,37.04 L242.95,37.00 L282.96,37.01 L284.71,37.16 L286.20,37.45 L287.70,37.90 L289.07,38.46 L290.54,39.25 L291.98,40.24 L293.17,41.26 L294.29,42.44 L295.35,43.83 L296.16,45.17 L296.85,46.64 L297.43,48.34 L297.78,49.93 L297.98,51.71 L297.98,53.34 L297.78,55.08 L297.42,56.71 L296.85,58.37 L296.18,59.78 L295.34,61.18 L294.28,62.57 L293.24,63.68 L292.06,64.70 L290.85,65.56 L289.49,66.33 L288.10,66.95 L286.66,67.43 L285.22,67.76 L283.94,67.93 L282.58,68.00 L249.35,68.02 L248.05,68.19 L247.41,68.34 L246.17,68.76 L245.58,69.03 L244.44,69.69 L243.91,70.07 L242.93,70.93 L242.48,71.41 L241.69,72.44 L241.03,73.58 L240.53,74.79 L240.34,75.41 L240.09,76.69 L240.00,78.00 L240.00,114.05 L239.87,114.87 L239.44,115.75 L238.90,116.32 L238.06,116.80 L237.49,116.96 L236.92,117.00 L146.08,117.00 L145.51,116.96 L144.59,116.64 L144.10,116.32 L143.68,115.90 L143.20,115.06 L143.04,114.49 L143.00,114.05 L142.98,9.38 L142.91,8.73 L142.66,7.45 L142.24,6.21 L141.97,5.62 L141.32,4.48 L140.94,3.95 L140.08,2.97 L139.60,2.52 L138.56,1.73 L137.43,1.07 L136.84,0.80 L136.22,0.57 L134.96,0.23 L133.67,0.06 L111.54,0.03 L110.24,0.20 L109.60,0.34 L108.36,0.76 L107.77,1.03 L106.63,1.69 L105.59,2.48 L105.12,2.93 L73.59,34.41 L73.08,34.80 L72.56,35.06 L71.99,35.21 L71.40,35.25 L70.82,35.18 L70.26,34.99 L69.75,34.69 L69.41,34.41 L37.96,2.96 L36.98,2.10 L35.89,1.37 L35.32,1.06 L34.11,0.56 L32.85,0.22 L31.55,0.05 L9.36,0.03Z"/></svg><b>Consulting</b></a><button class="menu-x" type="button" id="menu-x">Close</button></div>
-<nav aria-label="Menu"><ol><li><a href="/#services"><i aria-hidden="true">01</i><span>Services</span></a></li><li><a href="/#work"><i aria-hidden="true">02</i><span>Work</span></a></li><li><a href="/how-it-works/"><i aria-hidden="true">03</i><span>How it works</span></a></li><li><a href="/#about"><i aria-hidden="true">04</i><span>About</span></a></li><li><a href="/#contact"><i aria-hidden="true">05</i><span>Contact</span></a></li><li><a href="/workflows/"><i aria-hidden="true">06</i><span>Workflows</span></a></li><li><a href="/referrals/"><i aria-hidden="true">07</i><span>Referrals</span></a></li><li><a href="/privacy/"><i aria-hidden="true">08</i><span>Privacy</span></a></li></ol></nav>
-</div>
-<script type="application/json" id="sites-data">[{"key": "jewelry-store", "name": "Halden", "href": "/work/jewelry/#shop", "img": "/assets/sites/jewelry-store.jpg"}, {"key": "brokerage-site", "name": "Boutique brokerage", "href": "/work/brokerage/site/", "img": "/assets/sites/brokerage-site.jpg"}, {"key": "site-birchway", "name": "Birchway Pediatrics", "href": "/work/sites/birchway/", "img": "/assets/sites/site-birchway.jpg"}, {"key": "site-camino", "name": "Osteria Camino", "href": "/work/sites/camino/", "img": "/assets/sites/site-camino.jpg"}, {"key": "site-paperwhale", "name": "Paperwhale Books", "href": "/work/sites/paperwhale/", "img": "/assets/sites/site-paperwhale.jpg"}, {"key": "site-quietwell", "name": "Quietwell Aesthetics", "href": "/work/sites/quietwell/", "img": "/assets/sites/site-quietwell.jpg"}, {"key": "site-little-orbit", "name": "Little Orbit Tea", "href": "/work/sites/little-orbit/", "img": "/assets/sites/site-little-orbit.jpg"}, {"key": "site-crestline", "name": "Crestline Design-Build", "href": "/work/sites/crestline/", "img": "/assets/sites/site-crestline.jpg"}, {"key": "site-cedarline", "name": "Cedarline Kitchen", "href": "/work/sites/cedarline/", "img": "/assets/sites/site-cedarline.jpg"}, {"key": "site-hollis", "name": "Hollis Flower House", "href": "/work/sites/hollis/", "img": "/assets/sites/site-hollis.jpg"}, {"key": "site-bellwood", "name": "Bellwood Family Dental", "href": "/work/sites/bellwood/", "img": "/assets/sites/site-bellwood.jpg"}, {"key": "site-coffee", "name": "Kestrel Hill Coffee Roasters", "href": "/work/sites/coffee/", "img": "/assets/sites/site-coffee.jpg"}, {"key": "site-marlow", "name": "Marlow & Rye Bakery", "href": "/work/sites/marlow/", "img": "/assets/sites/site-marlow.jpg"}, {"key": "site-salon", "name": "Ostrander Hair Studio", "href": "/work/sites/salon/", "img": "/assets/sites/site-salon.jpg"}, {"key": "site-pilates", "name": "Springline Reformer Studio", "href": "/work/sites/pilates/", "img": "/assets/sites/site-pilates.jpg"}, {"key": "site-boutique", "name": "Fig & Fennimore", "href": "/work/sites/boutique/", "img": "/assets/sites/site-boutique.jpg"}, {"key": "site-solace", "name": "Solace Studio Dental", "href": "/work/sites/solace/", "img": "/assets/sites/site-solace.jpg"}]</script>
-<script src="/assets/site.js"></script>
-<script src="/assets/inner.js"></script>
-</body>
-</html>
+<body>
+<header class="top"><div class="wrap">
+  <a class="mark" href="/" aria-label="Mailroom, home"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#4A2DB8" stroke-width="2.4"/><circle cx="16" cy="16" r="9.6" fill="none" stroke="#4A2DB8" stroke-width="1.2"/><path d="M10.6 20.4v-8.8l5.4 5.6 5.4-5.6v8.8" fill="none" stroke="#4A2DB8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></svg>Mailroom</a>
+  <a class="btn" href="/#write" style="margin-left:auto">Write to us</a>
+</div></header>
+<main class="wrap"><div class="doc">
+  <h1 class="h2">Privacy</h1>
+  <p>A plain description of what happens to information you share on this site.</p>
+  <h2>What you send us</h2>
+  <p>When you use the form, you share your name, your office, your email address and, if you choose, how much mail you get and a note about your inbox. We use it to reply to you and to prepare for the count.</p>
+  <h2>Where it goes</h2>
+  <p>Form submissions are delivered by a form-handling service to myles@mlpconsults.com. They are not added to a mailing list, and we do not sell your information.</p>
+  <h2>Booking a call</h2>
+  <p>The link to book thirty minutes opens a scheduling page run by a separate scheduling service. What you enter there is handled under that service&rsquo;s own policy.</p>
+  <h2>Cookies and analytics</h2>
+  <p>This site sets no tracking cookies. Fonts and images are served from this site. The site&rsquo;s host keeps standard server logs.</p>
+  <h2>Your choices</h2>
+  <p>To ask what we hold about you, or to have it removed, email <a class="link" href="mailto:myles@mlpconsults.com">myles@mlpconsults.com</a>.</p>
+</div></main>
+<footer class="site"><div class="wrap"><div class="legal" style="margin-top:0;border-top:0;padding-top:0"><span>&copy; 2026 Mailroom</span><span><a href="/">Home</a></span></div></div></footer>
+</body></html>
