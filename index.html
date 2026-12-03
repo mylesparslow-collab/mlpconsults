@@ -2,333 +2,856 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta property="og:title" content="MLP Consulting | Websites, Automation &amp; AI | Irvine">
-<meta property="og:description" content="Practical websites, automation, and AI for owner-run businesses. Work directly with Myles Parslow in Irvine, serving Southern California and clients nationwide.">
-<meta property="og:url" content="https://mlpconsults.com/">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://mlpconsults.com/img/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://mlpconsults.com/img/og.png">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" sizes="48x48" href="/img/logo-12/favicon-48.png">
-<link rel="icon" type="image/png" sizes="96x96" href="/img/logo-12/favicon-96.png">
-<link rel="icon" type="image/png" sizes="32x32" href="/img/logo-12/favicon-32.png">
-<link rel="icon" type="image/png" sizes="192x192" href="/img/logo-12/icon-192.png">
-<link rel="apple-touch-icon" href="/img/logo-12/apple-touch-icon.png">
-<title>MLP Consulting | Websites, Automation &amp; AI | Irvine</title>
-<meta name="description" content="Practical websites, automation, and AI for owner-run businesses. Work directly with Myles Parslow in Irvine, serving Southern California and clients nationwide.">
-<link rel="canonical" href="https://mlpconsults.com/">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
-{"@type":"WebSite","@id":"https://mlpconsults.com/#website","url":"https://mlpconsults.com/","name":"MLP Consulting","alternateName":"MLP Consults","publisher":{"@id":"https://mlpconsults.com/#org"}},
-{"@type":"ProfessionalService","@id":"https://mlpconsults.com/#org","name":"MLP Consulting","alternateName":"MLP Consults","url":"https://mlpconsults.com/","logo":"https://mlpconsults.com/img/logo-12/icon-192.png","image":"https://mlpconsults.com/img/og.png","description":"Websites, automation, and practical AI for owner-run businesses.","email":"myles@mlpconsults.com","telephone":"+1-518-306-9403","areaServed":["Southern California","United States"],"address":{"@type":"PostalAddress","addressLocality":"Irvine","addressRegion":"CA","addressCountry":"US"},"founder":{"@id":"https://mlpconsults.com/#myles"},"sameAs":["https://www.linkedin.com/company/mlpconsults","https://mylesparslow.com"]},
-{"@type":"Person","@id":"https://mlpconsults.com/#myles","name":"Myles Parslow","jobTitle":"Founder","url":"https://mylesparslow.com","worksFor":{"@id":"https://mlpconsults.com/#org"}}
-]}
-</script>
-<meta name="theme-color" content="#0e0d0c">
-<link rel="preload" href="/assets/fonts/FunnelDisplay.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="preload" href="/assets/fonts/FunnelSans.ttf" as="font" type="font/ttf" crossorigin>
-<script type="importmap">{"imports": {"three": "/assets/vendor/three.module.js", "postprocessing": "/assets/vendor/postprocessing.js"}}</script>
-<script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="/assets/site.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  Alternate site F: "Mailroom". Preview only, not for main.
+  Invented for the demo and to be confirmed or replaced before any launch:
+  - The brand name "Mailroom" and every price on the rate card (count $1,500, installation $6,500 per inbox,
+    60 cents a piece, $350 monthly minimum, 45 cents above 5,000 pieces, 30 days' notice).
+  - The three sample offices (Whitlow & Reyes Insurance, Calloway Property Management, Tern Industrial Supply),
+    every person, company, address, amount and email in the sample mail.
+  - The four-week schedule and the "one business day" reply promise.
+  Real: the two work examples, the screenshots, the bio, the press quote, the two photographs and their credits.
+-->
+<title>Mailroom | We work your office's shared inbox</title>
+<meta name="description" content="Mailroom reads every email that lands in your office's shared inbox, files it, drafts the reply in your voice and sends the routine ones. Priced by the piece. Irvine, California.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Mailroom. Somebody has to open the mail.">
+<meta property="og:description" content="We work your office's shared inbox: sorted, answered, and the rest on the right desk with the lookup done. 60 cents a piece.">
+<meta property="og:image" content="/assets/mailroom/og.png">
+<meta name="theme-color" content="#E4CF9E">
+<link rel="icon" href="/assets/mailroom/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/mailroom/besley.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/mailroom/instrument.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Besley";src:url("/assets/mailroom/besley.woff2") format("woff2");font-weight:400 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Besley";src:url("/assets/mailroom/besley-italic.woff2") format("woff2");font-weight:400 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("/assets/mailroom/instrument.woff2") format("woff2");font-weight:400 700;font-stretch:75% 100%;font-style:normal;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("/assets/mailroom/instrument-italic.woff2") format("woff2");font-weight:400 700;font-stretch:75% 100%;font-style:italic;font-display:swap}
+
+:root{
+  --manila:#E4CF9E; --manila-deep:#D6BD84; --paper:#FCF8EE; --ink:#1B1712; --ink-soft:#4C4334; --rule:rgba(27,23,18,.24);
+  --violet:#4A2DB8; --red:#B02E18; --green:#1C6644; --blue:#1A50BA; --amber:#855600; --grey:#6A6252;
+  --serif:"Besley",Georgia,"Times New Roman",serif; --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --out:cubic-bezier(.19,1,.22,1);
+  --wrap:1240px; --gut:clamp(20px,4vw,48px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--manila) url("/assets/mailroom/grain.png");color:var(--ink);font:400 17px/1.55 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px;border-radius:2px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:100;background:var(--ink);color:var(--paper);padding:10px 14px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* type */
+.display{font:800 clamp(46px,7.6vw,112px)/.96 var(--serif);letter-spacing:-.035em}
+.h2{font:800 clamp(34px,4.6vw,62px)/1.02 var(--serif);letter-spacing:-.03em;max-width:18ch}
+.mid{font:500 clamp(19px,1.7vw,23px)/1.42 var(--sans)}
+.small{font-size:13.5px;line-height:1.45}
+.window{font:italic 500 17px/1.2 var(--serif);color:var(--violet);display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.window::after{content:"";height:10px;width:86px;background:var(--wave) repeat-x;opacity:.8}
+:root{--wave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='10'%3E%3Cpath d='M0 5 Q7 0 14 5 T28 5' fill='none' stroke='%234A2DB8' stroke-width='1.6'/%3E%3C/svg%3E");
+      --wave-ink:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='10'%3E%3Cpath d='M0 5 Q7 0 14 5 T28 5' fill='none' stroke='%231B1712' stroke-width='1.4'/%3E%3C/svg%3E")}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 22px;border:2px solid var(--ink);border-radius:3px;background:var(--ink);color:var(--paper);font:600 16px/1 var(--sans);text-decoration:none;cursor:pointer;transition:background .25s var(--out),color .25s var(--out),transform .25s var(--out)}
+.btn:hover{background:var(--violet);border-color:var(--violet)}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.link{font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.link:hover{color:var(--violet)}
+
+/* stamp labels */
+.stamp{--c:var(--violet);display:inline-block;border:2px solid var(--c);color:var(--c);padding:3px 8px 2px;border-radius:2px;font:700 12.5px/1.2 var(--sans);font-stretch:78%;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;background:color-mix(in srgb,var(--c) 6%,transparent)}
+.stamp[data-c=red]{--c:var(--red)} .stamp[data-c=green]{--c:var(--green)} .stamp[data-c=blue]{--c:var(--blue)} .stamp[data-c=amber]{--c:var(--amber)} .stamp[data-c=grey]{--c:var(--grey)}
+
+/* header */
+.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--manila) 94%,transparent);backdrop-filter:blur(6px);border-bottom:2px solid var(--ink)}
+.top .wrap{display:flex;align-items:center;gap:28px;min-height:64px}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 25px/1 var(--serif);letter-spacing:-.03em}
+.mark svg{width:30px;height:30px;flex:none}
+.nav{display:flex;gap:26px;margin-left:auto;font-weight:500;font-size:15.5px}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--ink)}
+.top .btn{padding:11px 16px;font-size:15px}
+@media (max-width:980px){.nav{display:none}.top .btn{margin-left:auto}}
+
+/* hero */
+.hero{padding:clamp(36px,5.5vw,76px) 0 clamp(20px,2.5vw,36px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(28px,4.5vw,72px);align-items:end}
+.who{font:italic 500 clamp(17px,1.5vw,20px)/1.3 var(--serif);margin-bottom:22px}
+.hero .mid{max-width:34em;margin-top:28px;color:var(--ink-soft)}
+.hero .mid b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.print{position:relative;background:var(--paper);padding:10px 10px 0;border:2px solid var(--ink);border-radius:3px}
+.print .ph{background:var(--manila);overflow:hidden}
+.print img{width:100%;aspect-ratio:5/6;object-fit:cover;object-position:38% 50%;mix-blend-mode:multiply;filter:contrast(1.06)}
+.print figcaption{padding:10px 4px 11px;font:italic 400 14.5px/1.35 var(--serif);color:var(--ink-soft)}
+.postmark{position:absolute;right:-18px;top:-34px;width:clamp(104px,10vw,138px);height:auto;color:var(--violet);mix-blend-mode:multiply;pointer-events:none}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(40px,5vw,68px);border-top:2px solid var(--ink)}
+.facts li{padding:18px 24px 0 0}
+.facts li+li{padding-left:24px;border-left:1px solid var(--rule)}
+.facts b{display:block;font:800 clamp(26px,2.8vw,38px)/1.05 var(--serif);letter-spacing:-.03em}
+.facts span{display:block;margin-top:6px;color:var(--ink-soft);font-size:15.5px;max-width:26em}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .postmark{right:-6px;top:-30px}
+  .hero .print img{aspect-ratio:1100/744}
+  .facts{grid-template-columns:1fr}.facts li,.facts li+li{padding:16px 0;border-left:0;border-bottom:1px solid var(--rule)}.facts li:last-child{border-bottom:0}
+}
+
+/* sections */
+section{padding:clamp(52px,7vw,96px) 0}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(20px,4vw,64px);align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.sec-head p{color:var(--ink-soft);max-width:34em}
+@media (max-width:860px){.sec-head{grid-template-columns:1fr}}
+
+/* the morning's mail */
+.desk{background:var(--paper);border:2px solid var(--ink);border-radius:4px;overflow:hidden}
+.desk-bar{display:flex;flex-wrap:wrap;align-items:stretch;border-bottom:2px solid var(--ink);background:var(--manila-deep)}
+.tabs{display:flex;flex-wrap:wrap}
+.tab{appearance:none;border:0;border-right:2px solid var(--ink);background:transparent;padding:13px 20px 12px;text-align:left;cursor:pointer;line-height:1.2}
+.tab b{display:block;font:700 16px/1.2 var(--serif);letter-spacing:-.01em}
+.tab span{font-size:13px;color:var(--ink-soft)}
+.tab[aria-selected=true]{background:var(--paper);box-shadow:0 2px 0 var(--paper)}
+.tab:hover:not([aria-selected=true]){background:color-mix(in srgb,var(--paper) 45%,transparent)}
+.clock{margin-left:auto;padding:13px 20px;display:flex;flex-direction:column;justify-content:center;text-align:right;font-size:13px;color:var(--ink-soft)}
+.clock b{font:700 16px/1.2 var(--serif);color:var(--ink)}
+.desk-body{display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr);min-height:560px}
+.pile{border-right:2px solid var(--ink)}
+.piece{display:block;border-bottom:1px solid var(--rule)}
+.piece>button{appearance:none;border:0;background:transparent;width:100%;text-align:left;display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:4px 12px;padding:14px 18px 13px;cursor:pointer;opacity:0;transform:translateY(-10px);transition:opacity .5s var(--out),transform .6s var(--out),background .2s}
+.piece.in>button{opacity:1;transform:none}
+.piece>button:hover{background:color-mix(in srgb,var(--manila) 38%,transparent)}
+.piece.on>button{background:var(--manila);box-shadow:inset 5px 0 0 var(--ink)}
+.p-time{font-size:13.5px;color:var(--ink-soft);font-variant-numeric:tabular-nums;padding-top:2px}
+.p-from{font-weight:600;font-size:15.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.p-subj{grid-column:2;font-size:15px;color:var(--ink-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.p-tag{grid-row:1/3;grid-column:3;display:flex;flex-direction:column;align-items:flex-end;gap:5px;min-width:112px}
+.p-tag .stamp{opacity:0;transform:scale(1.5);transition:opacity .12s linear,transform .45s var(--out)}
+.p-tag{position:relative}
+.p-tag .wait{position:absolute;right:0;top:3px;font-size:12.5px;color:var(--grey);font-style:italic;white-space:nowrap}
+.p-out{font-size:12.5px;color:var(--ink-soft);opacity:0;transition:opacity .4s .25s}
+.piece.stamped .stamp{opacity:1;transform:none}
+.piece.stamped .p-out{opacity:1}
+.piece.stamped .wait{display:none}
+.reader{padding:26px clamp(18px,2.6vw,34px) 30px;min-width:0}
+.r-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px}
+.r-subj{font:700 clamp(21px,2vw,27px)/1.15 var(--serif);letter-spacing:-.02em;margin-bottom:6px}
+.r-meta{font-size:14px;color:var(--ink-soft)}
+.r-att{display:inline-flex;align-items:center;gap:7px;margin-top:10px;padding:5px 10px;border:1px solid var(--rule);border-radius:3px;font-size:13.5px;background:#fff}
+.r-att svg{width:13px;height:13px}
+.r-body{margin-top:16px;padding:16px 18px;background:#fff;border:1px solid var(--rule);border-radius:3px;font-size:16px;white-space:pre-line}
+.r-h{font:italic 500 15.5px/1.2 var(--serif);color:var(--violet);margin:24px 0 10px}
+.r-did li{position:relative;padding:0 0 9px 30px;font-size:15.5px}
+.r-did li::before{content:"";position:absolute;left:2px;top:4px;width:15px;height:15px;border:2px solid var(--ink);border-radius:50%}
+.r-did li::after{content:"";position:absolute;left:10px;top:21px;bottom:-2px;border-left:2px dotted var(--rule)}
+.r-did li:last-child::after{display:none}
+.r-reply{padding:16px 18px;border:2px solid var(--ink);border-radius:3px;background:var(--manila);font-size:16px;white-space:pre-line}
+.r-note{padding:14px 18px;border-left:5px solid var(--red);background:#fff;font-size:15.5px}
+.r-end{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px;font-size:14.5px;color:var(--ink-soft)}
+.tally{display:flex;flex-wrap:wrap;gap:0;border-top:2px solid var(--ink);background:var(--manila-deep)}
+.tally div{padding:12px 20px 11px;border-right:1px solid var(--rule);font-size:13px;color:var(--ink-soft);line-height:1.25}
+.tally b{display:block;font:800 22px/1.1 var(--serif);color:var(--ink);letter-spacing:-.02em}
+.tally .post{margin-left:auto;border-right:0;border-left:2px solid var(--ink);background:var(--ink);color:var(--manila)}
+.tally .post b{color:var(--paper)}
+.desk-note{margin-top:14px;color:var(--ink-soft);font-size:15px;max-width:60em}
+@media (max-width:900px){
+  .desk-body{grid-template-columns:1fr;min-height:0}
+  .pile{border-right:0}
+  .reader{border-bottom:1px solid var(--rule);background:#fffdf6}
+  .tab{flex:1 1 33%;padding:11px 12px 10px;min-width:0}.tab:last-child{border-right:0}
+  .tab b{font-size:14.5px}.tab span{display:none}
+  .clock{display:none}
+  .piece>button{grid-template-columns:44px minmax(0,1fr);padding:13px 14px}
+  .p-tag .wait{right:auto;left:0;top:5px}
+  .p-tag{grid-row:auto;grid-column:2;flex-direction:row;align-items:center;justify-content:flex-start;gap:10px;min-width:0;margin-top:3px}
+  .tally div{flex:1 1 25%;padding:10px 12px;min-width:0}.tally div:nth-child(4){border-right:0}.tally .post{flex:1 1 100%;border-left:0;border-top:2px solid var(--ink)}
+}
+
+/* sorting case */
+.case-wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.case{display:grid;grid-template-columns:repeat(2,1fr);border:3px solid var(--ink);background:var(--ink);gap:3px;border-radius:3px}
+.slot{background:var(--paper);padding:20px 20px 22px;display:flex;flex-direction:column;gap:9px;min-height:178px;transition:background .3s var(--out)}
+.slot:hover{background:#fff}
+.slot h3{font:700 21px/1.15 var(--serif);letter-spacing:-.02em}
+.slot p{font-size:15.5px;color:var(--ink-soft)}
+.slot .stamp{align-self:flex-start;margin-top:auto}
+.case-photo{position:sticky;top:96px}
+.case-photo .print img{object-position:100% 50%}
+.case-photo p{margin-top:22px;color:var(--ink-soft);max-width:30em}
+@media (max-width:900px){.case-wrap{grid-template-columns:1fr}.case-photo{position:static;order:-1}.case-photo .print img{aspect-ratio:1100/767}}
+@media (max-width:520px){.case{grid-template-columns:1fr}.slot{min-height:0}}
+
+/* route */
+.route{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink);counter-reset:r}
+.route li{padding:24px 26px 0 0;position:relative}
+.route li+li{padding-left:26px;border-left:1px solid var(--rule)}
+.route .when{display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--violet);color:var(--violet);border-radius:999px;padding:5px 13px 4px;font:700 13px/1.2 var(--sans);font-stretch:80%;letter-spacing:.06em;text-transform:uppercase}
+.route h3{font:700 24px/1.12 var(--serif);letter-spacing:-.02em;margin:16px 0 10px}
+.route p{color:var(--ink-soft);font-size:16px}
+@media (max-width:900px){.route{grid-template-columns:1fr 1fr}.route li{padding:22px 20px 22px 0}.route li:nth-child(3){padding-left:0;border-left:0}.route li:nth-child(n+3){border-top:1px solid var(--rule)}}
+@media (max-width:560px){.route{grid-template-columns:1fr}.route li,.route li+li{padding:20px 0;border-left:0;border-top:1px solid var(--rule)}.route li:first-child{border-top:0}}
+
+/* rate card */
+.rates{background:var(--ink);color:var(--manila)}
+.rates .window{color:var(--manila)}
+.rates .window::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='10'%3E%3Cpath d='M0 5 Q7 0 14 5 T28 5' fill='none' stroke='%23E4CF9E' stroke-width='1.6'/%3E%3C/svg%3E")}
+.rates .h2{color:var(--paper)}
+.rates .sec-head p{color:#cdbb92}
+.rate{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,.7fr) minmax(0,1.4fr);gap:clamp(16px,3vw,48px);padding:30px 0;border-top:1px solid rgba(228,207,158,.35);align-items:start}
+.rate:first-of-type{border-top:2px solid var(--manila)}
+.rate h3{font:700 clamp(24px,2.4vw,32px)/1.1 var(--serif);letter-spacing:-.02em;color:var(--paper)}
+.rate h3 small{display:block;margin-top:8px;font:500 15px/1.35 var(--sans);letter-spacing:0;color:#cdbb92}
+.price{font:800 clamp(40px,5vw,72px)/.95 var(--serif);letter-spacing:-.04em;color:var(--paper);white-space:nowrap}
+.price small{display:block;margin-top:10px;font:500 15px/1.35 var(--sans);letter-spacing:0;color:#cdbb92;white-space:normal}
+.rate p{color:#e6d8b6;font-size:16.5px}
+.rate p+p{margin-top:10px}
+.sums{margin-top:8px;border-top:2px solid var(--manila);padding-top:28px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2.1fr);gap:clamp(16px,3vw,48px)}
+.sums h3{font:700 22px/1.2 var(--serif);color:var(--paper);letter-spacing:-.02em}
+.sums p{color:#cdbb92;font-size:15.5px;margin-top:8px;max-width:22em}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:12px 16px 11px 0;border-bottom:1px solid rgba(228,207,158,.28);font-size:16px;vertical-align:baseline}
+th{font-weight:500;font-size:14px;color:#cdbb92}
+td:last-child,th:last-child{text-align:right;padding-right:0}
+td b{font:700 20px/1 var(--serif);color:var(--paper)}
+@media (max-width:860px){.rate{grid-template-columns:1fr;gap:12px}.sums{grid-template-columns:1fr}th:nth-child(2),td:nth-child(2){display:none}}
+
+/* work */
+.shot{appearance:none;border:0;padding:0;background:#fff;cursor:zoom-in;display:block;position:relative;overflow:hidden;width:100%}
+.shot img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;transition:transform .8s var(--out)}
+.shot:hover img{transform:scale(1.025)}
+.shot span{position:absolute;right:10px;bottom:10px;background:var(--ink);color:var(--paper);font-size:12.5px;font-weight:600;padding:5px 9px;border-radius:2px}
+.job{background:var(--paper);border:2px solid var(--ink);border-radius:4px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.job .shot{border-right:2px solid var(--ink);height:100%}
+.job .shot img{height:100%;aspect-ratio:auto;min-height:420px}
+.job-t{padding:clamp(22px,3vw,40px)}
+.job-t .stamp{margin-bottom:14px}
+.job h3{font:700 clamp(24px,2.4vw,32px)/1.12 var(--serif);letter-spacing:-.02em;margin-bottom:14px}
+.job p{color:var(--ink-soft)}
+.job p+p{margin-top:12px}
+.also{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2.1fr);gap:clamp(16px,3vw,48px);padding:28px 0;border-bottom:2px solid var(--ink);align-items:start}
+.also h3{font:700 clamp(21px,2vw,26px)/1.15 var(--serif);letter-spacing:-.02em}
+.also .stamp{margin-bottom:12px}
+.also p{color:var(--ink-soft);max-width:44em}
+.also p+p{margin-top:12px}
+.more{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.4vw,32px);margin-top:clamp(28px,4vw,48px)}
+.more .shot{border:2px solid var(--ink);border-radius:4px}
+.more figcaption{margin-top:12px;font-size:15.5px;color:var(--ink-soft)}
+.more figcaption b{display:block;color:var(--ink);font:700 19px/1.2 var(--serif);letter-spacing:-.01em;margin-bottom:4px}
+@media (max-width:860px){.job{grid-template-columns:1fr}.job .shot{border-right:0;border-bottom:2px solid var(--ink)}.job .shot img{min-height:0;aspect-ratio:16/10;height:auto}.also{grid-template-columns:1fr}.more{grid-template-columns:1fr}}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:clamp(24px,5vw,80px);align-items:start}
+.about .print img{aspect-ratio:2/3;mix-blend-mode:normal;filter:none;object-position:center top}
+.about .print .ph{background:none}
+.about-t p{max-width:36em;font-size:18px}
+.about-t p+p{margin-top:16px}
+.about-t .h2{margin-bottom:26px;max-width:16ch}
+blockquote{margin:34px 0 0;padding:22px 0 0;border-top:2px solid var(--ink);font:italic 500 clamp(21px,2.1vw,28px)/1.3 var(--serif);letter-spacing:-.01em;max-width:28em}
+blockquote footer{margin-top:14px;font:400 15px/1.4 var(--sans);font-style:normal;letter-spacing:0;color:var(--ink-soft)}
+@media (max-width:760px){.about{grid-template-columns:1fr}.about .print{max-width:300px}}
+
+/* questions */
+.qa{border-top:2px solid var(--ink);max-width:980px}
+.qa details{border-bottom:1px solid var(--rule)}
+.qa summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:20px 0;font:700 clamp(19px,1.8vw,23px)/1.25 var(--serif);letter-spacing:-.015em}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";font:400 26px/1 var(--sans);color:var(--violet);flex:none}
+.qa details[open] summary::after{content:"\2212"}
+.qa summary:hover{color:var(--violet)}
+.qa p{padding:0 0 22px;max-width:40em;color:var(--ink-soft)}
+
+/* write to us */
+.write{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,80px);align-items:start}
+.write .mid{color:var(--ink-soft);margin-top:20px;max-width:26em}
+.ways{margin-top:28px;display:grid;gap:10px;font-size:17px}
+.letter{background:var(--paper);border:2px solid var(--ink);border-radius:4px;position:relative}
+.letter::before{content:"";display:block;height:12px;background:repeating-linear-gradient(90deg,var(--violet) 0 22px,transparent 22px 34px,var(--red) 34px 56px,transparent 56px 68px);border-bottom:2px solid var(--ink)}
+.letter form{padding:clamp(20px,3vw,34px);display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:1/-1}
+.f label{font-weight:600;font-size:15px}
+.f label i{font-weight:400;font-style:normal;color:var(--ink-soft)}
+.f input,.f select,.f textarea{font:400 17px/1.4 var(--sans);color:var(--ink);background:#fff;border:1.5px solid var(--ink);border-radius:3px;padding:12px 13px;width:100%}
+.f textarea{min-height:120px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{outline:3px solid var(--violet);outline-offset:1px}
+.send{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.send p{color:var(--ink-soft);font-size:15px}
+.done{padding:clamp(28px,4vw,48px);text-align:left}
+.done .stamp{font-size:20px;padding:8px 14px 6px;border-width:3px;margin-bottom:18px;animation:press .6s var(--out) both}
+.done h3{font:700 28px/1.15 var(--serif);letter-spacing:-.02em;margin-bottom:8px}
+.err{color:var(--red);font-weight:600;font-size:15px}
+@keyframes press{from{opacity:0;transform:scale(1.7)}to{opacity:1;transform:none}}
+@media (max-width:860px){.write{grid-template-columns:1fr}}
+@media (max-width:520px){.letter form{grid-template-columns:1fr}}
+
+/* footer */
+footer.site{border-top:2px solid var(--ink);padding:36px 0 26px}
+.foot{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:flex-start;justify-content:space-between}
+.foot p{color:var(--ink-soft);max-width:26em;margin-top:10px;font-size:15.5px}
+.foot nav{display:grid;grid-template-columns:repeat(2,auto);gap:8px 36px;font-size:15.5px}
+.foot nav a{text-decoration:none}.foot nav a:hover{text-decoration:underline}
+.legal{margin-top:34px;padding-top:16px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:14px;color:var(--ink-soft)}
+.credits{margin-top:18px;font-size:11.5px;line-height:1.5;color:rgba(27,23,18,.5);max-width:none}
+.credits a{color:inherit}
+
+/* lightbox */
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(1400px,94vw);max-height:94vh;color:var(--paper)}
+dialog.lb::backdrop{background:rgba(20,16,10,.88)}
+.lb img{max-height:80vh;width:auto;max-width:100%;margin:0 auto;border:2px solid var(--paper);background:#fff}
+.lb p{margin-top:12px;font-size:16px;text-align:center}
+.lb button{position:fixed;top:14px;right:16px;appearance:none;border:2px solid var(--paper);background:transparent;color:var(--paper);font:600 15px/1 var(--sans);padding:10px 14px;border-radius:3px;cursor:pointer}
+
+/* settle on scroll */
+.rise{opacity:0;transform:translateY(18px);transition:opacity .8s var(--out),transform .9s var(--out)}
+.rise.seen{opacity:1;transform:none}
+.no-js .rise,.no-js .piece>button{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rise,.piece>button,.p-tag .stamp,.p-out{opacity:1!important;transform:none!important;transition:none!important}
+  .done .stamp{animation:none}
+  .shot img{transition:none}
+}
+</style>
 </head>
-<body>
+<body class="no-js">
+<script>document.body.classList.remove('no-js')</script>
 <a class="skip" href="#main">Skip to content</a>
-<canvas id="scene" aria-hidden="true"></canvas>
-<header class="chrome">
-<a class="mark" href="#top" aria-label="MLP Consulting, home"><svg class="logo12" viewBox="0 0 337.0 143.0" width="60" height="26" aria-hidden="true"><path fill="currentColor" d="M182.98,8.41 L182.69,6.67 L182.07,5.02 L181.48,4.00 L180.36,2.64 L179.00,1.52 L177.44,0.69 L175.76,0.17 L174.59,0.02 L161.00,0.00 L159.83,0.08 L158.67,0.31 L157.56,0.69 L156.50,1.21 L155.07,2.23 L154.23,3.07 L153.52,4.00 L152.93,5.02 L152.48,6.11 L152.08,7.83 L152.00,9.00 L152.00,99.00 L152.17,100.76 L152.69,102.44 L153.21,103.50 L153.86,104.48 L155.07,105.77 L156.00,106.48 L157.02,107.07 L158.11,107.52 L159.24,107.83 L160.41,107.98 L222.00,108.00 L223.76,107.83 L225.44,107.31 L226.50,106.79 L227.93,105.77 L228.77,104.93 L229.48,104.00 L230.07,102.98 L230.52,101.89 L230.83,100.76 L230.98,99.59 L231.00,86.00 L230.83,84.24 L230.31,82.56 L229.48,81.00 L228.36,79.64 L227.00,78.52 L225.98,77.93 L224.89,77.48 L223.76,77.17 L222.59,77.02 L183.00,77.00 L182.98,8.41Z M9.36,0.03 L8.06,0.20 L7.42,0.35 L6.79,0.54 L5.58,1.04 L4.45,1.69 L3.92,2.07 L3.41,2.49 L2.48,3.41 L2.07,3.92 L1.34,5.01 L1.03,5.58 L0.53,6.79 L0.19,8.06 L0.02,9.36 L0.00,10.01 L0.02,133.62 L0.19,134.91 L0.53,136.18 L0.76,136.79 L1.34,137.96 L1.68,138.52 L2.48,139.55 L3.40,140.48 L3.91,140.89 L4.99,141.62 L6.16,142.20 L7.40,142.62 L8.04,142.77 L8.68,142.88 L9.99,142.96 L24.94,142.99 L26.25,142.90 L27.53,142.65 L28.77,142.23 L29.95,141.65 L31.04,140.93 L32.02,140.06 L32.88,139.08 L33.61,137.99 L33.92,137.42 L34.42,136.21 L34.61,135.58 L34.87,134.30 L34.96,132.99 L35.00,57.83 L35.04,57.40 L35.19,56.83 L35.68,55.99 L36.41,55.34 L37.31,54.97 L38.08,54.89 L38.85,55.01 L39.57,55.33 L40.21,55.85 L64.01,82.58 L64.93,83.49 L65.43,83.90 L66.51,84.62 L67.09,84.92 L68.29,85.41 L68.91,85.60 L70.18,85.85 L71.47,85.93 L72.12,85.91 L73.40,85.75 L74.66,85.41 L75.26,85.19 L75.86,84.92 L76.98,84.28 L78.01,83.50 L78.49,83.06 L102.71,55.95 L103.12,55.55 L103.60,55.23 L104.15,55.01 L105.11,54.89 L105.69,54.97 L106.25,55.16 L106.75,55.45 L107.19,55.84 L107.55,56.30 L107.81,56.83 L107.96,57.40 L108.00,57.96 L108.00,132.95 L108.09,134.26 L108.19,134.90 L108.53,136.17 L108.76,136.78 L109.34,137.95 L110.07,139.04 L110.93,140.02 L111.41,140.47 L111.91,140.89 L113.00,141.61 L114.17,142.19 L115.41,142.61 L116.05,142.76 L117.34,142.93 L118.00,142.95 L259.97,143.00 L260.62,142.98 L261.92,142.81 L263.18,142.47 L264.39,141.97 L265.52,141.32 L266.56,140.52 L267.48,139.60 L268.28,138.56 L268.93,137.43 L269.43,136.23 L269.77,134.96 L269.95,133.67 L269.97,133.02 L269.97,119.08 L269.79,117.72 L269.63,117.05 L269.14,115.67 L269.02,115.07 L269.00,111.08 L269.04,110.51 L269.20,109.94 L269.46,109.42 L269.81,108.95 L270.59,108.36 L271.13,108.13 L271.71,108.02 L283.05,108.00 L285.75,107.93 L288.15,107.75 L290.78,107.43 L294.93,106.66 L297.50,106.01 L300.04,105.24 L302.30,104.43 L304.75,103.42 L308.55,101.57 L310.85,100.26 L313.09,98.84 L315.25,97.31 L317.34,95.68 L319.34,93.94 L321.26,92.11 L323.08,90.19 L324.81,88.18 L326.43,86.08 L327.96,83.91 L329.37,81.67 L330.67,79.36 L331.86,76.99 L332.93,74.57 L333.88,72.09 L334.70,69.58 L335.41,67.02 L335.98,64.43 L336.43,61.82 L336.72,59.43 L336.98,55.47 L336.94,51.49 L336.58,47.29 L335.94,43.36 L335.01,39.50 L334.24,36.96 L333.43,34.70 L331.87,31.04 L330.05,27.51 L327.98,24.12 L325.51,20.70 L322.94,17.66 L320.16,14.82 L318.19,13.04 L316.33,11.52 L313.12,9.18 L309.74,7.09 L307.19,5.72 L303.79,4.17 L301.32,3.21 L298.58,2.30 L294.97,1.34 L292.37,0.82 L289.51,0.40 L286.87,0.14 L282.95,0.00 L231.28,0.00 L228.35,0.18 L226.71,0.43 L225.12,0.82 L223.05,1.51 L222.13,1.89 L220.25,2.83 L219.21,3.45 L218.38,4.00 L216.71,5.30 L215.11,6.81 L213.73,8.40 L213.01,9.38 L212.45,10.21 L211.39,12.07 L210.53,14.00 L210.13,15.12 L209.44,17.71 L209.12,19.84 L209.00,22.21 L209.02,58.62 L209.09,59.27 L209.34,60.55 L209.76,61.79 L210.03,62.39 L210.68,63.52 L211.06,64.05 L211.48,64.56 L212.40,65.48 L213.44,66.28 L214.57,66.93 L215.16,67.20 L216.40,67.62 L217.68,67.88 L218.98,67.97 L229.98,67.99 L231.29,67.90 L232.57,67.65 L233.20,67.46 L234.41,66.96 L234.99,66.65 L236.08,65.93 L236.59,65.51 L237.51,64.59 L237.93,64.08 L238.31,63.55 L238.97,62.42 L239.24,61.82 L239.66,60.58 L239.91,59.29 L240.00,57.99 L240.00,40.08 L240.08,39.32 L240.46,38.42 L241.10,37.68 L241.94,37.20 L242.51,37.04 L242.95,37.00 L282.96,37.01 L284.71,37.16 L286.20,37.45 L287.70,37.90 L289.07,38.46 L290.54,39.25 L291.98,40.24 L293.17,41.26 L294.29,42.44 L295.35,43.83 L296.16,45.17 L296.85,46.64 L297.43,48.34 L297.78,49.93 L297.98,51.71 L297.98,53.34 L297.78,55.08 L297.42,56.71 L296.85,58.37 L296.18,59.78 L295.34,61.18 L294.28,62.57 L293.24,63.68 L292.06,64.70 L290.85,65.56 L289.49,66.33 L288.10,66.95 L286.66,67.43 L285.22,67.76 L283.94,67.93 L282.58,68.00 L249.35,68.02 L248.05,68.19 L247.41,68.34 L246.17,68.76 L245.58,69.03 L244.44,69.69 L243.91,70.07 L242.93,70.93 L242.48,71.41 L241.69,72.44 L241.03,73.58 L240.53,74.79 L240.34,75.41 L240.09,76.69 L240.00,78.00 L240.00,114.05 L239.87,114.87 L239.44,115.75 L238.90,116.32 L238.06,116.80 L237.49,116.96 L236.92,117.00 L146.08,117.00 L145.51,116.96 L144.59,116.64 L144.10,116.32 L143.68,115.90 L143.20,115.06 L143.04,114.49 L143.00,114.05 L142.98,9.38 L142.91,8.73 L142.66,7.45 L142.24,6.21 L141.97,5.62 L141.32,4.48 L140.94,3.95 L140.08,2.97 L139.60,2.52 L138.56,1.73 L137.43,1.07 L136.84,0.80 L136.22,0.57 L134.96,0.23 L133.67,0.06 L111.54,0.03 L110.24,0.20 L109.60,0.34 L108.36,0.76 L107.77,1.03 L106.63,1.69 L105.59,2.48 L105.12,2.93 L73.59,34.41 L73.08,34.80 L72.56,35.06 L71.99,35.21 L71.40,35.25 L70.82,35.18 L70.26,34.99 L69.75,34.69 L69.41,34.41 L37.96,2.96 L36.98,2.10 L35.89,1.37 L35.32,1.06 L34.11,0.56 L32.85,0.22 L31.55,0.05 L9.36,0.03Z"/></svg><b>Consulting</b></a>
-<div class="acts">
-<a class="btn go" href="#contact" data-interest="Free assessment"><span class="cta-l">Get a free assessment</span><span class="cta-s">Free assessment</span></a>
-<button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
-</div>
-<noscript><nav class="nojs-nav" aria-label="Main"><a href="#services">Services</a><a href="#work">Work</a><a href="/how-it-works/">How it works</a><a href="#about">About</a><a href="#contact">Contact</a><a href="/workflows/">Workflows</a><a href="/referrals/">Referrals</a><a href="/privacy/">Privacy</a></nav></noscript>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Mailroom, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#4A2DB8" stroke-width="2.4"/><circle cx="16" cy="16" r="9.6" fill="none" stroke="#4A2DB8" stroke-width="1.2"/><path d="M10.6 20.4v-8.8l5.4 5.6 5.4-5.6v8.8" fill="none" stroke="#4A2DB8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      Mailroom
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#morning">This morning&rsquo;s mail</a>
+      <a href="#case">What gets sorted</a>
+      <a href="#rates">Rate card</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="btn" href="#write">Write to us</a>
+  </div>
 </header>
-<div class="counter" id="counter" aria-hidden="true"><span id="cn">01 / 07</span> <span class="dot">·</span> <span id="cl">Welcome</span></div>
-<div class="scrim" data-scene-through aria-hidden="true"></div>
-<main id="main" tabindex="-1">
-<section class="ch" data-scene-through id="top" aria-labelledby="hero-title">
-<div class="col">
-<p class="kicker"><span>Websites, automation and practical AI</span><span>Irvine, California</span></p>
-<h1 id="hero-title"><span class="ln">More customers.</span><span class="ln">Fewer late nights.</span></h1>
-<p class="lead">I work with owner-run businesses on the things that slip when you’re busy: a website that takes bookings, quotes that get a follow-up on day two, invoices that get chased before they’re two months old. I set it up, train your team, and keep it running.</p>
-<div class="cta">
-<a class="btn go" href="#contact" data-interest="Free assessment">Get a free assessment</a>
-<a class="tlink" href="#services">See services and prices</a>
-</div>
-<p class="reassure">Send me your website and I’ll send back three things worth fixing, within one business day. Serving Southern California and businesses nationwide.</p>
-<dl class="facts"><div><dt>17</dt><dd>working websites you can open and try</dd></div><div><dt>1 day</dt><dd>from your message to a written assessment</dd></div><div><dt>$500</dt><dd>fixes the first thing, inside a week</dd></div></dl>
-</div>
-</section>
-<section class="ch" data-scene-through id="assessment" aria-labelledby="sheet-t">
-<div class="col">
-<h2 id="sheet-t">What a free assessment looks like <small>Examples</small></h2>
-<div class="tabs" role="tablist" aria-label="Kind of business" id="tabs"><button type="button" role="tab" id="tab-dental" aria-selected="true" aria-controls="sheet-panel" data-t="dental">Dental office</button><button type="button" role="tab" id="tab-restaurant" aria-selected="false" aria-controls="sheet-panel" data-t="restaurant" tabindex="-1">Restaurant</button><button type="button" role="tab" id="tab-contractor" aria-selected="false" aria-controls="sheet-panel" data-t="contractor" tabindex="-1">Contractor</button><button type="button" role="tab" id="tab-salon" aria-selected="false" aria-controls="sheet-panel" data-t="salon" tabindex="-1">Salon</button></div>
-<div id="sheet-panel" role="tabpanel" aria-labelledby="tab-dental" aria-live="polite"><ol id="sheet-list"><li><i>1</i><span class="k">Website</span><span class="d">On a phone, the booking button is three screens down.</span><span class="v"><b>Fix:</b> put it at the top of every page.</span></li><li><i>2</i><span class="k">Insurance</span><span class="d">New patients can’t tell whether you take their plan without calling.</span><span class="v"><b>Fix:</b> list the plans you take, and what a cleaning costs without one.</span></li><li><i>3</i><span class="k">After hours</span><span class="d">A call at 5:40 rings out, and that patient books somewhere else.</span><span class="v"><b>Fix:</b> a text back inside a minute, with a link to book.</span></li></ol></div>
-<div class="ex-all"><div class="ex"><h3>Dental office</h3><ol><li><i>1</i><span class="k">Website</span><span class="d">On a phone, the booking button is three screens down.</span><span class="v"><b>Fix:</b> put it at the top of every page.</span></li><li><i>2</i><span class="k">Insurance</span><span class="d">New patients can’t tell whether you take their plan without calling.</span><span class="v"><b>Fix:</b> list the plans you take, and what a cleaning costs without one.</span></li><li><i>3</i><span class="k">After hours</span><span class="d">A call at 5:40 rings out, and that patient books somewhere else.</span><span class="v"><b>Fix:</b> a text back inside a minute, with a link to book.</span></li></ol></div><div class="ex"><h3>Restaurant</h3><ol><li><i>1</i><span class="k">Menu</span><span class="d">The menu is a PDF from last spring. On a phone it has to be pinched to read.</span><span class="v"><b>Fix:</b> put tonight’s menu on the page as text, with prices.</span></li><li><i>2</i><span class="k">Hours</span><span class="d">Google says you close at 9. The door says 10 on Fridays and Saturdays.</span><span class="v"><b>Fix:</b> match your hours everywhere customers look.</span></li><li><i>3</i><span class="k">Private dining</span><span class="d">Requests for the back room land in a shared inbox and wait for whoever sees them.</span><span class="v"><b>Fix:</b> a short form that goes to one person, with a reply the same minute.</span></li></ol></div><div class="ex"><h3>Contractor</h3><ol><li><i>1</i><span class="k">Portfolio</span><span class="d">Your best kitchen is the ninth photo in a gallery with no captions.</span><span class="v"><b>Fix:</b> lead with three finished jobs, each with the scope and how long it took.</span></li><li><i>2</i><span class="k">Estimate form</span><span class="d">The form asks eleven questions before anyone can say what they need.</span><span class="v"><b>Fix:</b> cut it to a name, a phone number and the job.</span></li><li><i>3</i><span class="k">Quotes</span><span class="d">A quote goes out and nobody checks back.</span><span class="v"><b>Fix:</b> a follow-up on day two and day seven, written the way you talk.</span></li></ol></div><div class="ex"><h3>Salon</h3><ol><li><i>1</i><span class="k">Prices</span><span class="d">Your prices are on Instagram but not on the site.</span><span class="v"><b>Fix:</b> one price list on the site, kept current.</span></li><li><i>2</i><span class="k">Hours</span><span class="d">Google says you’re closed Saturdays. Your site says open until 2.</span><span class="v"><b>Fix:</b> match your hours everywhere customers look.</span></li><li><i>3</i><span class="k">No-shows</span><span class="d">A missed appointment costs a chair for an hour, and nobody got a reminder.</span><span class="v"><b>Fix:</b> a text the day before, with one tap to confirm or move.</span></li></ol></div></div>
-<p class="foot-note">Yours is written about your business, in plain English, with what to fix first.</p>
-</div>
-</section>
-<section class="ch" data-scene-through id="services" aria-labelledby="services-t">
-<div class="col">
-<p class="seclbl">Services</p>
-<h2 id="services-t">Three ways to start.</h2>
-<p class="lead">Fix one thing for $500, rebuild the website, or connect the tools you already pay for.</p>
-<div class="prices">
-<article class="svc" id="quick-win">
-<div class="svc-top"><h3><i>A</i> Quick Win</h3></div>
-<p class="price">$500</p>
-<p class="note">Fixed scope. Credited toward a larger build when you continue.</p>
-<div class="what"><p>One thing fixed and working inside a week: online booking, replies to new inquiries, a text back after a missed call, or review requests.</p><p>A focused one-week setup once access and content are ready.</p></div>
-<ul><li>One clearly defined workflow.</li><li>Setup using your existing tools where practical.</li><li>Approved messaging and a guided handoff.</li></ul>
-<p class="go-line"><a class="tlink" href="#contact" data-interest="Quick Win">Find my Quick Win</a></p>
-</article>
-<article class="svc" id="website">
-<div class="svc-top"><h3><i>B</i> Website &amp; Inquiry Setup</h3></div>
-<p class="price">From $2,000</p>
-<p class="note">A written scope and price before anything starts.</p>
-<div class="what"><p>A site that shows what you do, what it costs and how to book, with every inquiry landing somewhere it gets answered.</p><p><a href="#work">Seventeen of them are below.</a> Open one and use it the way a customer would.</p></div>
-<ul><li>A website designed around your services and customers.</li><li>Clear contact or booking paths.</li><li>Inquiry routing and a practical follow-up process.</li><li>Mobile-friendly pages and a straightforward handoff.</li></ul>
-<p class="go-line"><a class="tlink" href="#contact" data-interest="Website &amp; Inquiry Setup">Discuss my website</a></p>
-</article>
-<article class="svc" id="workflows-ai">
-<div class="svc-top"><h3><i>C</i> Connected Workflows &amp; AI</h3></div>
-<p class="price word">Scoped</p>
-<p class="note">Priced to the job, in writing, with any software costs named up front.</p>
-<div class="what"><p>Connect the tools you already use and take the retyping out of the work between them: estimates, document drafts, customer follow-up and a weekly report.</p><p><a href="/workflows/">Six workflows worth having in a busy business.</a></p></div>
-<ul><li>A focused review of the workflow you want to improve.</li><li>Automation and AI configured for the task.</li><li>Clear approvals and useful reporting.</li><li>Team training and written handoff guidance.</li></ul>
-<p class="go-line"><a class="tlink" href="#contact" data-interest="Connected Workflows &amp; AI">Discuss my workflow</a></p>
-</article>
-</div>
-<div class="also" id="automations"><div><b>Growth Plan, from $1,000</b><p>For larger projects: workflow research, priorities and a tailored solution preview. The planning fee is credited toward the build.</p></div><div><b>Website care, from $200 a month</b><p>Hosting, backups, security updates and agreed content changes, so the site stays current after launch.</p></div><div><b>Founding-client pricing</b><p>Available for the first five businesses, with the scope and rate confirmed in your proposal.</p></div></div>
-</div>
-</section>
-<section class="ch" data-scene-through id="work" aria-labelledby="work-t">
-<div class="col">
-<p class="seclbl">Work</p>
-<h2 id="work-t">Open one and try it.</h2>
-<p class="lead">Seventeen working websites and the follow-up systems that run behind them. Book a table, order a drink, design a ring.</p>
-<div id="case-sites">
-<ol class="sites" aria-label="Seventeen working websites">
-<li data-key="jewelry-store">
-<a class="row" href="/work/jewelry/#shop" target="_blank" rel="noopener"><span class="n">01</span><span class="nm">Halden</span><span class="tr">Jewelry store, 3D ring designer</span><img class="th" src="/assets/sites/jewelry-store.jpg" width="400" height="640" alt="" loading="lazy" decoding="async"><span class="vh"> (opens in a new tab)</span></a>
-<div class="detail"><p>Engagement rings with prices on every card, and a 3D ring designer: pick the setting, the metal and the stone, and turn the ring to see it from any side.</p><a class="more" href="/work/jewelry/builder.html" target="_blank" rel="noopener">Open the ring designer ↗</a></div>
-</li>
-<li data-key="brokerage-site">
-<a class="row" href="/work/brokerage/site/" target="_blank" rel="noopener"><span class="n">02</span><span class="nm">Boutique brokerage</span><span class="tr">Real estate</span><img class="th" src="/assets/sites/brokerage-site.jpg" width="400" height="640" alt="" loading="lazy" decoding="async"><span class="vh"> (opens in a new tab)</span></a>
-<div class="detail"><p>The new home page for a boutique real estate brokerage, with listing search up front. Names and photos changed.</p></div>
-</li>
-<li data-key="site-birchway">
-<a class="row" href="/work/sites/birchway/" target="_blank" rel="noopener"><span class="n">03</span><span class="nm">Birchway Pediatrics</span><span class="tr">Pediatric office</span><img class="th" src="/assets/sites/site-birchway.jpg" width="400" height="640" alt="" loading="lazy" decoding="async"><span class="vh"> (opens in a new tab)</span></a>
-<div class="detail"><p>Request a visit by age and reason, see the morning sick-visit slots, and open the staff side: a front desk inbox, reminder and recall automations, and a private assistant that runs on the practice’s own equipment.</p><a class="more" href="/work/sites/birchway/#staff" target="_blank" rel="noopener">Open the staff side ↗</a></div>
-</li>
-<li data-key="site-camino">
-<a class="row" href="/work/sites/camino/" target="_blank" rel="noopener"><span class="n">04</span><span class="nm">Osteria Camino</span><span class="tr">Italian restaurant</span><img class="th" src="/assets/sites/site-camino.jpg" width="400" height="640" alt="" loading="lazy" decoding="async"><span class="vh"> (opens in a new tab)</span></a>
-<div class="detail"><p>Reserve a table, browse tonight’s menu, and ask about the back room. The staff side holds the reservation book, review replies waiting for approval, and a pre-shift brief.</p><a class="more" href="/work/sites/camino/#staff" target="_blank" rel="noopener">Open the staff side ↗</a></div>
-</li>
-<li data-key="site-paperwhale">
-<a class="row" href="/work/sites/paperwhale/" target="_blank" rel="noopener"><span class="n">05</span><span class="nm">Paperwhale Books</span><span class="tr">Bookstore</span><img class="th" src="/assets/sites/site-paperwhale.jpg" width="400" height="640" alt="" loading="lazy" decoding="async"><span class="vh"> (opens in a new tab)</span></a>
-<div class="detail"><p>Shop real titles with pickup in about two hours, staff picks and events. The staff side shows orders, special requests, newsletter drafts and a weekly brief for the owner.</p><a class="more" href="/work/sites/paperwhale/#staff" target="_blank" rel="noopener">Open the staff side ↗</a></div>
-</li>
-<li data-key="site-quietwell">
-<a class="row" href="/work/sites/quietwell/" target="_blank" rel="noopener"><span class="n">06</span><span class="nm">Quietwell Aesthetics</span><span class="tr">Med spa</span><img class="th" src="/assets/sites/site-quietwell.jpg" width="400" height="640" alt="" loading="lazy" decoding="async"><span class="vh"> (opens in a new tab)</span></a>
-<div class="detail"><p>Book in under a minute, a treatment menu with prices on it, a membership plan, and a text line for clients who would rather not call.</p></div>
-</li>
-<li data-key="site-little-orbit">
-<a class="row" href="/work/sites/little-orbit/" target="_blank" rel="noopener"><span class="n">07</span><span class="nm">Little Orbit Tea</span><span class="tr">Boba shop</span><img class="th" src="/assets/sites/site-little-orbit.jpg" width="400" height="640" alt="" loading="lazy" decoding="async"><span class="vh"> (opens in a new tab)</span></a>
-<div class="detail"><p>Real online ordering: build a drink, choose pickup or delivery, check out and follow the order, plus a rewards card.</p></div>
-</li>
-<li data-key="site-crestline">
-<a class="row" href="/work/sites/crestline/" target="_blank" rel="noopener"><span class="n">08</span><span class="nm">Crestline Design-Build</span><span class="tr">Remodeling company</span><img class="th" src="/assets/sites/site-crestline.jpg" width="400" height="640" alt="" loading="lazy" decoding="async"><span class="vh"> (opens in a new tab)</span></a>
-<div class="detail"><p>A cost estimator that returns a real price range in seconds, a text-back with the itemized breakdown, finished projects with timelines, and plain-English permit and cost guides.</p></div>
-</li>
-<li data-key="site-cedarline">
-<a class="row" href="/work/sites/cedarline/" target="_blank" rel="noopener"><span class="n">09</span><span class="nm">Cedarline Kitchen</span><span class="tr">Restaurant</span><img class="th" src="/assets/sites/site-cedarline.jpg" width="400" height="640" alt="" loading="lazy" decoding="async"><span class="vh"> (opens in a new tab)</span></a>
-<div class="detail"><p>Table reservations, tonight’s menu, and a private dining inquiry for rehearsal dinners, offsites and birthdays.</p></div>
-</li>
-<li data-key="site-hollis">
-<a class="row" href="/work/sites/hollis/" target="_blank" rel="noopener"><span class="n">10</span><span class="nm">Hollis Flower House</span><span class="tr">Florist</span><img class="th" src="/assets/sites/site-hollis.jpg" width="400" height="640" alt="" loading="lazy" decoding="async"><span class="vh"> (opens in a new tab)</span></a>
-<div class="detail"><p>Same-day delivery with a ZIP check and order cutoff, weekly flower subscriptions, and wedding inquiries.</p></div>
-</li>
-<li data-key="site-bellwood">
-<a class="row" href="/work/sites/bellwood/" target="_blank" rel="noopener"><span class="n">11</span><span class="nm">Bellwood Family Dental</span><span class="tr">Dental office</span><img class="th" src="/assets/sites/site-bellwood.jpg" width="400" height="640" alt="" loading="lazy" decoding="async"><span class="vh"> (opens in a new tab)</span></a>
-<div class="detail"><p>Next open appointments right on the home page, an insurance check, clear prices for patients without insurance, and a same-day emergency line.</p></div>
-</li>
-<li data-key="site-coffee">
-<a class="row" href="/work/sites/coffee/" target="_blank" rel="noopener"><span class="n">12</span><span class="nm">Kestrel Hill Coffee Roasters</span><span class="tr">Coffee roaster</span><img class="th" src="/assets/sites/site-coffee.jpg" width="400" height="640" alt="" loading="lazy" decoding="async"><span class="vh"> (opens in a new tab)</span></a>
-<div class="detail"><p>Order ahead to skip the line, a bean club subscription for fresh bags, and live open hours in the header.</p></div>
-</li>
-<li data-key="site-marlow">
-<a class="row" href="/work/sites/marlow/" target="_blank" rel="noopener"><span class="n">13</span><span class="nm">Marlow &amp; Rye Bakery</span><span class="tr">Bakery</span><img class="th" src="/assets/sites/site-marlow.jpg" width="400" height="640" alt="" loading="lazy" decoding="async"><span class="vh"> (opens in a new tab)</span></a>
-<div class="detail"><p>Today’s bake counted down live as it sells, a four-step cake builder, and weekly standing orders for bread.</p></div>
-</li>
-<li data-key="site-salon">
-<a class="row" href="/work/sites/salon/" target="_blank" rel="noopener"><span class="n">14</span><span class="nm">Ostrander Hair Studio</span><span class="tr">Hair salon</span><img class="th" src="/assets/sites/site-salon.jpg" width="400" height="640" alt="" loading="lazy" decoding="async"><span class="vh"> (opens in a new tab)</span></a>
-<div class="detail"><p>Pick a service, then a stylist and a time, with straightforward pricing, a texting line and a first-visit offer.</p></div>
-</li>
-<li data-key="site-pilates">
-<a class="row" href="/work/sites/pilates/" target="_blank" rel="noopener"><span class="n">15</span><span class="nm">Springline Reformer Studio</span><span class="tr">Pilates studio</span><img class="th" src="/assets/sites/site-pilates.jpg" width="400" height="640" alt="" loading="lazy" decoding="async"><span class="vh"> (opens in a new tab)</span></a>
-<div class="detail"><p>A live class schedule with spots left, intro packs, and membership plans, with an app-style tab bar on phones.</p></div>
-</li>
-<li data-key="site-boutique">
-<a class="row" href="/work/sites/boutique/" target="_blank" rel="noopener"><span class="n">16</span><span class="nm">Fig &amp; Fennimore</span><span class="tr">Clothing boutique</span><img class="th" src="/assets/sites/site-boutique.jpg" width="400" height="640" alt="" loading="lazy" decoding="async"><span class="vh"> (opens in a new tab)</span></a>
-<div class="detail"><p>A seasonal lookbook, new arrivals with a cart, a fitting room you can book with a stylist, and an early-look email list.</p></div>
-</li>
-<li data-key="site-solace">
-<a class="row" href="/work/sites/solace/" target="_blank" rel="noopener"><span class="n">17</span><span class="nm">Solace Studio Dental</span><span class="tr">Dental studio</span><img class="th" src="/assets/sites/site-solace.jpg" width="400" height="640" alt="" loading="lazy" decoding="async"><span class="vh"> (opens in a new tab)</span></a>
-<div class="detail"><p>Pick a visit type and a real open time, see what your insurance covers before you arrive, and get intake forms by text.</p></div>
-</li>
-</ol>
-</div>
-<p class="note">Every site is live: open one and book, order or browse like a customer would. Screens use sample data; business names and details are fictional.</p>
-</div>
-</section>
-<section class="ch wide" data-scene-through id="case-automations" aria-labelledby="flows-t">
-<div class="col">
-<h2 id="flows-t">Workflows that handle the routine</h2>
-<p class="lead">Inbox replies, lead follow-up, reminders, reviews and invoice chasing, working in the background while you run the business.</p>
-<div class="flows" data-grp><figure><button class="shot" type="button" data-title="Email automation: inbox" data-cap="A new inquiry arrives, gets sorted, and a reply is drafted in your voice, ready for one tap. Sample automation." aria-label="View larger: Email automation: inbox"><img decoding="async" src="/img/email-automation.webp" width="1600" height="1000" alt="Inbox with a new inquiry and a drafted reply ready to approve" loading="lazy"></button><figcaption><h3>An inbox that answers itself</h3><p>Routine emails get an instant reply; personal ones wait as a draft for you to approve.</p></figcaption></figure><figure><button class="shot" type="button" data-title="Inquiries acknowledged right away" data-cap="An inquiry gets an instant text and a follow-up plan runs on schedule; a customer reply pauses that sequence and alerts the right person." aria-label="View larger: Inquiries acknowledged right away"><img decoding="async" src="/img/auto-follow-up.webp" width="1600" height="1000" alt="A text conversation beside a follow-up timeline" loading="lazy"></button><figcaption><h3>Inquiries acknowledged right away</h3><p>Every inquiry gets an instant acknowledgment and a friendly follow-up schedule.</p></figcaption></figure><figure><button class="shot" type="button" data-title="Appointments that show up" data-cap="The week’s calendar with every confirmation tracked, a missed visit already being rebooked, and a reminder text for anyone who has not replied." aria-label="View larger: Appointments that show up"><img decoding="async" src="/img/auto-reminders.webp" width="1600" height="1000" alt="A weekly calendar of appointments with confirmation status" loading="lazy"></button><figcaption><h3>Appointments that show up</h3><p>Reminders and easy rescheduling by text cut no-shows.</p></figcaption></figure><figure><button class="shot" type="button" data-title="Feedback that is easy to give" data-cap="Your rating, the reviews coming in, and the month’s requests, with a clear route for your team to respond." aria-label="View larger: Feedback that is easy to give"><img decoding="async" src="/img/auto-reviews.webp" width="1600" height="1000" alt="A rating summary with new customer reviews" loading="lazy"></button><figcaption><h3>Feedback that is easy to give</h3><p>A consistent request after every completed job or visit, with a clear route for your team to respond.</p></figcaption></figure><figure><button class="shot" type="button" data-title="Invoices that chase themselves" data-cap="What is owed and how old it is, with each invoice’s next step queued and a payment link in every message." aria-label="View larger: Invoices that chase themselves"><img decoding="async" src="/img/auto-invoices.webp" width="1600" height="1000" alt="An overdue summary and a table of open invoices" loading="lazy"></button><figcaption><h3>Invoices that chase themselves</h3><p>Polite reminders with a payment link, stopping once you are paid.</p></figcaption></figure><figure><button class="shot" type="button" data-title="Owner command center" data-cap="Overnight emails sorted, new leads graded, and drafted replies waiting for the owner’s approval, next to live job profit. Nothing goes out until you approve. Sample data." aria-label="View larger: Owner command center"><img decoding="async" src="/img/site-command-center.webp" width="1600" height="1000" alt="Owner command center with an approval queue and live job profit" loading="lazy"></button><figcaption><h3>An owner’s morning view</h3><p>An approval queue and live job profit in one place.</p></figcaption></figure></div>
-</div>
-</section>
-<section class="ch wide" data-scene-through id="systems" aria-labelledby="cases-t">
-<div class="col">
-<h2 id="cases-t">Larger systems</h2>
-<p class="lead">Three bigger builds, each with the need, what was built and screens you can open.</p>
-<div class="cases">
-<details class="case" id="case-remodeler">
-<summary><span class="tag">Client project · Home services</span><h3>A connected toolkit for a remodeling business</h3><p>A public website, an office workspace, a job tracker for crews and a set of video ads, in place of a spreadsheet and a crowded inbox.</p></summary>
-<div class="case-body">
-<div><h4>The business need</h4><p>A design-build crew doing kitchens, baths and decks needed one organized place for inquiries, estimates, payments, job costs and marketing, so nothing lives only in someone’s head.</p></div><div><h4>The solution</h4><ul><li>A public website with service pages and 57 plain-spoken local remodeling guides</li><li>An office workspace for inbox review, estimates, payments and job details</li><li>A mobile layout designed for crews in the field, tracking hours, costs and what each job really earns</li><li>Short video ads in six styles, queued on a weekly posting schedule</li></ul></div><div><h4>How it supports the team</h4><ul><li>Larger text and five clear groups make the office workspace easy for the owner to use every day</li><li>Customer data stays on the owner’s computer</li><li>The AI drafts and organizes; nothing reaches the books or a customer until the owner approves it</li><li>Careful checks against representative business data before delivery</li></ul></div>
-<div class="gal" data-grp><figure><button class="shot" type="button" data-title="Office app: job page" data-cap="Each job’s stage, next step, payments and real profit once crew hours are counted. Sample job." aria-label="View larger: Office app: job page"><img decoding="async" src="/img/remodel-job.webp" width="1024" height="754" alt="Job page with stages and profit" loading="lazy"></button><figcaption>A job’s stage and real profit.</figcaption></figure><figure><button class="shot" type="button" data-title="Office app: inbox review" data-cap="Receipts, payments and new leads read from the business inbox, each waiting for the owner’s approval. Sample data." aria-label="View larger: Office app: inbox review"><img decoding="async" src="/img/remodel-inbox.webp" width="1280" height="800" alt="Inbox items to review" loading="lazy"></button><figcaption>Receipts and leads waiting for approval.</figcaption></figure><figure><button class="shot" type="button" data-title="Video ad studio" data-cap="Short vertical ads for TikTok, Reels and Facebook in claymation and 3D blueprint styles, rendered from the client’s real projects." aria-label="View larger: Video ad studio"><img decoding="async" src="/img/ad-studio.webp" width="1280" height="800" alt="Claymation and blueprint video ads" loading="lazy"></button><figcaption>Claymation and blueprint video ads.</figcaption></figure><figure><button class="shot" type="button" data-title="Office app: today’s list" data-cap="What needs the owner’s attention today, pulled automatically from the business inbox and job list. Sample data." aria-label="View larger: Office app: today’s list"><img decoding="async" src="/img/remodel-office.webp" width="1280" height="800" alt="Office workspace showing today’s list" loading="lazy"></button><figcaption>Office workspace: today’s list.</figcaption></figure></div>
-<p class="fine">Screens use sample data.</p>
-</div>
-</details>
-<details class="case" id="case-brokerage">
-<summary><span class="tag">Custom solution showcase · Real estate</span><h3>A modern website and AI workspace for real estate</h3><p>A rebuilt website and an agent workspace that handle lead follow-up, listing campaigns, market reports and content approvals in one place.</p></summary>
-<div class="case-body">
-<div><h4>The business need</h4><p>An independent boutique brokerage wanted a website that matched the quality of its listings, plus a consistent way to follow up with leads and launch every new listing.</p></div><div><h4>The solution</h4><ul><li>The existing site rebuilt page for page, with an optional modern redesign and listing search</li><li>A 24/7 lead responder, listing launch kit and review engine</li><li>Social and video tools, plus monthly market reports</li><li>A Team Hub that brings eight AI tools together for agents</li></ul></div><div><h4>How it supports the team</h4><p>Agents work from one place and approve every lead reply, post and email before it goes out, so the brokerage’s voice stays consistent across every channel.</p></div><div class="kv"><div><b>8</b><span>AI tools for agents</span></div><div><b>48</b><span>Buyer and area guides</span></div></div>
-<div class="gal" data-grp><figure><button class="shot" type="button" data-title="Brokerage website redesign" data-cap="The new home page for a boutique real estate brokerage, with listing search up front. Names and photos changed." data-x="Open website|/work/brokerage/site/" aria-label="View larger: Brokerage website redesign"><img decoding="async" src="/img/brokerage-site.webp" width="1600" height="1000" alt="The redesigned brokerage website" loading="lazy"></button><figcaption>The redesigned website, with listing search.</figcaption></figure><figure><button class="shot" type="button" data-title="Listing launch kit" data-cap="One short form produces the listing page, social posts, an email blast and print pieces for a new listing." data-x="Open launch kit|/work/brokerage/launch/" aria-label="View larger: Listing launch kit"><img decoding="async" src="/img/launch-kit.webp" width="1280" height="800" alt="Listing launch kit" loading="lazy"></button><figcaption>A full listing campaign from one form.</figcaption></figure><figure><button class="shot" type="button" data-title="Monthly market reports" data-cap="Neighborhood prices and trends, drafted each month for agents to review and send to their clients." data-x="Open reports|/work/brokerage/reports/" aria-label="View larger: Monthly market reports"><img decoding="async" src="/img/market-reports.webp" width="1280" height="800" alt="Market reports" loading="lazy"></button><figcaption>Monthly market reports.</figcaption></figure></div>
-<div class="demos"><span>Try the live demos</span><a href="/work/brokerage/site/" target="_blank" rel="noopener">Redesigned website ↗</a><a href="/work/brokerage/hub/" target="_blank" rel="noopener">Team Hub ↗</a><a href="/work/brokerage/responder/" target="_blank" rel="noopener">Lead responder ↗</a><a href="/work/brokerage/reviews/" target="_blank" rel="noopener">Review engine ↗</a><a href="/work/brokerage/launch/" target="_blank" rel="noopener">Listing launch kit ↗</a><a href="/work/brokerage/social/" target="_blank" rel="noopener">Content engine ↗</a><a href="/work/brokerage/ads/" target="_blank" rel="noopener">Listing ads ↗</a><a href="/work/brokerage/staging/" target="_blank" rel="noopener">Virtual staging ↗</a><a href="/work/brokerage/nurture/" target="_blank" rel="noopener">Home value notes ↗</a><a href="/work/brokerage/reports/" target="_blank" rel="noopener">Market reports ↗</a><a href="/work/brokerage/security/" target="_blank" rel="noopener">Site protection ↗</a></div><p class="fine">Screens use sample data.</p>
-</div>
-</details>
-<details class="case" id="case-permits">
-<summary><span class="tag">Tool · Contractors</span><h3>A lead map built from new building permits</h3><p>Public permit data from four Southern California cities becomes a lead list for the trades that come after the permit, worked right on the map.</p></summary>
-<div class="case-body">
-<div><h4>The business need</h4><p>The trade that pulls a permit already has the job. Countertop, cabinet, fencing and landscaping companies come next, and they rarely hear about it in time.</p></div><div><h4>The solution</h4><ul><li>New permits from Los Angeles, Anaheim, Newport Beach and Costa Mesa, refreshed from each city’s public data</li><li>Each permit sorted by what follows it: a kitchen remodel means countertops and cabinets, a pool means fencing and landscaping</li><li>Leads worked on the map: status, notes, follow-up dates and directions</li><li>A postcard preview for each address, as one possible next step</li></ul></div><div><h4>How it’s used</h4><p>Open the map, filter to your trade and city, and work the list: mark who you’ve contacted, add a note, set a follow-up date and pull up directions.</p></div><div class="kv"><div><b>11,506</b><span>Permits in the last 45 days</span></div><div><b>2,473</b><span>Of them point to countertop work</span></div></div>
-<div class="gal" data-grp><figure><button class="shot" type="button" data-title="Permit lead map" data-cap="New building permits from four Southern California cities, sorted by the trade that comes next and worked right on the map." data-x="Open the permit lead map|/work/permits/" aria-label="View larger: Permit lead map"><img decoding="async" src="/img/permit-map.webp" width="1600" height="1000" alt="A map of Los Angeles with new building permits marked as leads around Santa Monica" loading="lazy"></button><figcaption>New permits around Santa Monica, marked as leads.</figcaption></figure></div>
-<div class="demos"><span>Try the live demo</span><a href="/work/permits/" target="_blank" rel="noopener">Permit lead map ↗</a></div>
-</div>
-</details>
-</div>
-<div class="about" id="about">
-<p class="seclbl">Meet Myles</p>
-<h2>The person doing the work.</h2>
-<figure class="portrait"><img decoding="async" src="/img/myles.webp" width="720" height="1080" alt="Myles Parslow" loading="lazy"><figcaption>Myles Parslow · Founder</figcaption></figure>
-<div class="body"><p>I’m Myles Parslow. I started MLP Consulting to build the websites and behind-the-scenes systems that owner-run businesses rarely have time to set up for themselves.</p><p>I studied philosophy at USC, and I build things. A remodeling company’s office system that reads the inbox, tracks job costs and shows what each job really earned. A real estate website with eight AI tools for its agents. A lead map drawn from more than 11,000 city building permits. The seventeen sites in the work section above.</p><p>My background is in law-firm conflicts and risk, where a missed detail has consequences and nothing goes out unchecked. I run projects the same way: the scope is written down, you approve what customers see, and the handoff is documented. I’m based in Irvine.</p></div>
-<blockquote class="quote"><p>“The money is usually leaking somewhere else, like quotes nobody followed up on or invoices that sat for two months before anyone asked.”</p><footer>Myles Parslow in Peekwire · <a href="https://peekwire.com/article/the-automation-advice-that-misses-the-mark-an-interview-with-myles-parslow-of-mlp-consulting" target="_blank" rel="noopener">Read the interview</a></footer></blockquote>
-</div>
-</div>
-</section>
-<section class="ch" data-scene-through id="contact" aria-labelledby="contact-t">
-<div class="col">
-<p class="seclbl">Contact</p>
-<h2 id="contact-t">What would make your business easier to run?</h2>
-<p class="avail">Now booking projects for December.</p>
-<p class="lead">Tell me what the business does and what’s eating your time. I’ll look at your website and how customers reach you, then send back three things worth fixing first. Questions first? <a href="/how-it-works/">See how a project runs.</a></p>
-<p class="cal"><a class="tlink" href="https://cal.com/mlpconsults/free-check-up" target="_blank" rel="noopener">Prefer to talk? Book a free 30-minute call ↗</a></p>
-<div class="direct">
-<div class="mailrow"><a class="addr" id="addr" href="mailto:myles@mlpconsults.com">myles@mlpconsults.com</a><button class="btn line sm" type="button" id="copy">Copy</button></div>
-<div class="mailrow"><a class="addr" href="tel:+15183069403">(518) 306-9403</a></div>
-</div>
-<form id="intake" novalidate>
-      <input type="hidden" id="f-interest" name="interest" value="Free assessment">
-      <p class="interest" id="interest-line" hidden>Interested in: <b id="interest-val"></b></p>
-      <div class="row2">
-        <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required></label>
-        <label for="f-biz">Business name<input id="f-biz" name="business" autocomplete="organization" required></label>
+
+<main id="main">
+<div id="top"></div>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="who">For insurance agencies, property managers, distributors and every other office that runs on a shared inbox.</p>
+        <h1 class="display">Somebody has to open the mail.</h1>
+        <p class="mid">The day&rsquo;s work arrives at service@ and quotes@: certificate requests, purchase orders, invoices, &ldquo;where&rsquo;s my order.&rdquo; <b>Mailroom reads every piece as it lands, files it, writes the reply the way your office writes, and sends the routine ones.</b> Everything else is waiting on the right desk with the lookup already done.</p>
+        <div class="cta">
+          <a class="btn" href="#write">Have your mail counted</a>
+          <a class="btn ghost" href="#morning">Watch a morning get sorted</a>
+        </div>
       </div>
-      <div class="row2">
-        <label for="f-contact">Email<input id="f-contact" name="email" type="email" autocomplete="email" required></label>
-        <label for="f-site"><span>Website <small>(optional)</small></span><input id="f-site" name="website" inputmode="url" placeholder="yourbusiness.com"></label>
-      </div>
-      <div class="row2">
-        <label for="f-when"><span>When do you need it? <small>(optional)</small></span><select id="f-when" name="timing"><option value="">Choose one</option><option>As soon as possible</option><option>In the next month</option><option>In 1–3 months</option><option>Just exploring</option></select></label>
-        <label for="f-budget"><span>Rough budget <small>(optional)</small></span><select id="f-budget" name="budget"><option value="">Choose one</option><option>Under $500</option><option>$500–$2,000</option><option>$2,000–$5,000</option><option>$5,000 or more</option><option>Not sure yet</option></select></label>
-      </div>
-      <label for="f-pain"><span>What would you like to improve? <small>(optional)</small></span><textarea id="f-pain" name="goal"></textarea></label>
-      <details class="refd"><summary>Were you referred by someone?</summary>
-        <label for="f-ref"><span class="vh">Referred by</span><input id="f-ref" name="referrer" placeholder="Name of the person who sent you"></label>
-      </details>
-      <button class="btn solid" type="submit" style="justify-self:start">Get my free assessment</button>
-      <div class="done" id="done" role="status" aria-live="polite" hidden></div>
-    </form>
+      <figure class="print">
+        <svg class="postmark" viewBox="0 0 140 140" aria-hidden="true">
+          <defs><path id="pm-arc" d="M70 70 m-50 0 a50 50 0 1 1 100 0 a50 50 0 1 1 -100 0"/></defs>
+          <circle cx="70" cy="70" r="66" fill="none" stroke="currentColor" stroke-width="3"/>
+          <circle cx="70" cy="70" r="39" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <text font-family="Instrument Sans, sans-serif" font-size="13.5" font-weight="700" letter-spacing="2.6" fill="currentColor"><textPath href="#pm-arc" startOffset="2%">MAILROOM &#183; IRVINE, CALIF. &#183; RECEIVED &#183;</textPath></text>
+          <text id="pm-day" x="70" y="67" text-anchor="middle" font-family="Besley, serif" font-size="19" font-weight="800" fill="currentColor">DEC 3</text>
+          <text id="pm-time" x="70" y="85" text-anchor="middle" font-family="Instrument Sans, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2" fill="currentColor">8 AM</text>
+        </svg>
+        <div class="ph">
+          <img src="/assets/mailroom/photo/ny-sorting-1100.jpg" srcset="/assets/mailroom/photo/ny-sorting-1100.jpg 1100w, /assets/mailroom/photo/ny-sorting.jpg 2200w" sizes="(max-width:860px) 92vw, 44vw" width="1100" height="744" alt="Eight postal clerks around a sorting table piled with letters, a cart of mail sacks in front of them and an empty pigeonhole case behind.">
+        </div>
+        <figcaption>The morning&rsquo;s mail at the New York Post Office, about 1914. Same job, more hands.</figcaption>
+      </figure>
+    </div>
+    <ul class="facts">
+      <li><b>60&cent; a piece</b><span>You pay for mail that got worked. Junk rides free.</span></li>
+      <li><b>Under a minute</b><span>From an email landing to its reply, for the kinds you&rsquo;ve cleared to send.</span></li>
+      <li><b>Your rules</b><span>Complaints, cancellations and anything over your dollar limit always go to a person.</span></li>
+    </ul>
+  </div>
 </div>
+
+<section id="morning" aria-labelledby="h-morning">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="window">Window 1</p>
+        <h2 class="h2" id="h-morning">This morning&rsquo;s mail, at three offices.</h2>
+      </div>
+      <p>Pick an office and open any piece. You&rsquo;ll see the email as it arrived, what Mailroom looked up, the reply it wrote, and whether it sent or waited for a person.</p>
+    </div>
+
+    <div class="desk rise" id="desk">
+      <div class="desk-bar">
+        <div class="tabs" role="tablist" aria-label="Sample offices">
+          <button class="tab" role="tab" id="t-ins" aria-selected="true" aria-controls="pile" data-o="ins"><b>Insurance agency</b><span>14 people &middot; service@</span></button>
+          <button class="tab" role="tab" id="t-pm" aria-selected="false" aria-controls="pile" data-o="pm" tabindex="-1"><b>Property manager</b><span>240 doors &middot; office@</span></button>
+          <button class="tab" role="tab" id="t-sup" aria-selected="false" aria-controls="pile" data-o="sup" tabindex="-1"><b>Parts distributor</b><span>22 people &middot; sales@</span></button>
+        </div>
+        <div class="clock"><b id="clock">9:00 a.m.</b><span id="office-name">Whitlow &amp; Reyes Insurance</span></div>
+      </div>
+      <div class="desk-body">
+        <ul class="pile" id="pile" role="tabpanel" aria-labelledby="t-ins"></ul>
+        <div class="reader" id="reader" aria-live="polite"></div>
+      </div>
+      <div class="tally" aria-live="off">
+        <div><b id="n-in">0</b>pieces in</div>
+        <div><b id="n-sent">0</b>answered</div>
+        <div><b id="n-held">0</b>on a desk, drafted</div>
+        <div><b id="n-junk">0</b>junk, free</div>
+        <div class="post"><b id="n-post">$0.00</b>postage this morning</div>
+      </div>
+    </div>
+    <noscript><p class="desk-note">With scripts on, this panel shows sixteen sample emails across three offices, each with the lookup Mailroom did and the reply it drafted.</p></noscript>
+    <p class="desk-note">Sample mail, written to show the kinds of pieces these offices get every day. The offices and the people in them are made up.</p>
+  </div>
+</section>
+
+<section id="case" aria-labelledby="h-case">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="window">Window 2</p>
+        <h2 class="h2" id="h-case">Eight slots. Every piece goes in one.</h2>
+      </div>
+      <p>A sorting case is a wall of pigeonholes with a label under each. Yours gets built from ninety days of your real mail, so the labels are the ones your office already uses out loud.</p>
+    </div>
+    <div class="case-wrap">
+      <div class="case rise">
+        <div class="slot"><h3>Quotes and RFQs</h3><p>Reads the spreadsheet or the PDF, matches the part numbers, prices each line at that customer&rsquo;s rate.</p><span class="stamp">Drafted, on a desk</span></div>
+        <div class="slot"><h3>Orders and POs</h3><p>Checks every line against the quote. Clean ones go in. One wrong price and it stops.</p><span class="stamp">Drafted, on a desk</span></div>
+        <div class="slot"><h3>Bills and invoices</h3><p>Matches the invoice to its work order, codes it, and queues it for the next pay run if it&rsquo;s under your limit.</p><span class="stamp" data-c="green">Handled on its own</span></div>
+        <div class="slot"><h3>Certificates and forms</h3><p>Fills the form from what&rsquo;s on file and holds it for the licensed person to sign off.</p><span class="stamp">Drafted, on a desk</span></div>
+        <div class="slot"><h3>&ldquo;Where&rsquo;s my&hellip;&rdquo;</h3><p>Looks it up and answers with the tracking number, the posted payment or the appointment time.</p><span class="stamp" data-c="green">Sends on its own</span></div>
+        <div class="slot"><h3>Scheduling</h3><p>Offers the times that are actually open, books the one they pick, sends the reminder.</p><span class="stamp" data-c="green">Sends on its own</span></div>
+        <div class="slot"><h3>Complaints</h3><p>Never answered by a machine. Lands on the owner&rsquo;s desk with every earlier email attached.</p><span class="stamp" data-c="red">Always a person</span></div>
+        <div class="slot"><h3>Junk</h3><p>Webinar invitations, cold pitches, &ldquo;quick question&rdquo; from strangers. Filed out of sight.</p><span class="stamp" data-c="grey">No postage</span></div>
+      </div>
+      <div class="case-photo rise">
+        <figure class="print">
+          <div class="ph"><img loading="lazy" src="/assets/mailroom/photo/dc-sorting-room-1100.jpg" srcset="/assets/mailroom/photo/dc-sorting-room-1100.jpg 1100w, /assets/mailroom/photo/dc-sorting-room.jpg 2200w" sizes="(max-width:900px) 92vw, 50vw" width="1100" height="767" alt="A long, skylit post office sorting room. A clerk in a suit stands at a wall of pigeonhole cases, filing letters one at a time."></div>
+          <figcaption>Sorting room, U.S. Post Office, Washington, D.C. One clerk, one case, one letter at a time.</figcaption>
+        </figure>
+        <p>Which slots send on their own is your call, kind by kind, and you can move one back to &ldquo;on a desk&rdquo; any morning you like.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="route" aria-labelledby="h-route" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="window">Window 3</p>
+        <h2 class="h2" id="h-route">Four weeks from first look to first send.</h2>
+      </div>
+      <p>Your staff keep answering mail the whole time. Nothing changes for a customer until you say a kind of mail is ready.</p>
+    </div>
+    <ol class="route rise">
+      <li><span class="when">Days 1 to 10</span><h3>The count</h3><p>We read the last ninety days of the inbox, every piece, and sort it into kinds. You get the tally: how many of each, how long each kind waits for an answer, and who ends up answering it.</p></li>
+      <li><span class="when">Week 2</span><h3>The rules</h3><p>Kind by kind, you choose: sends on its own, waits for a person, or hands off. The replies are written from your own sent mail, so they sound like Dana, because Dana has already written that email four hundred times.</p></li>
+      <li><span class="when">Week 3</span><h3>Side by side</h3><p>Mailroom sorts and drafts. Your people read each draft and press send. Every edit they make becomes part of how the next one is written.</p></li>
+      <li><span class="when">Week 4</span><h3>On its own</h3><p>The kinds you cleared start sending. The rest arrive on the right desk with the policy pulled, the invoice matched or the tracking number found. Every Monday you get the week&rsquo;s tally.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="rates" class="rates" aria-labelledby="h-rates">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="window">Window 4</p>
+        <h2 class="h2" id="h-rates">The rate card.</h2>
+      </div>
+      <p>Three prices, all of them on this page. No hourly billing, no seat licences, and no contract past thirty days&rsquo; notice.</p>
+    </div>
+
+    <div class="rate">
+      <h3>The count<small>Ten working days</small></h3>
+      <div class="price">$1,500<small>flat, credited in full toward installation</small></div>
+      <div><p>We read ninety days of one shared inbox and hand you a written tally: what arrives, how many of each kind, how long each sits, and which kinds can be worked without a person.</p><p>It&rsquo;s yours to keep whether or not you go further.</p></div>
+    </div>
+    <div class="rate">
+      <h3>Installation<small>Four weeks, per shared inbox</small></h3>
+      <div class="price">$6,500<small>flat, per inbox</small></div>
+      <div><p>The sorting case, replies written from your own sent mail, connections to the places the answers live, your approval rules, and training for everyone whose desk the held mail lands on.</p><p>A second inbox in the same office is $3,500.</p></div>
+    </div>
+    <div class="rate">
+      <h3>Postage<small>Monthly, from the first send</small></h3>
+      <div class="price">60&cent;<small>a piece, $350 monthly minimum</small></div>
+      <div><p>A piece is one incoming email that Mailroom filed, answered, or put on a desk with a draft. Junk rides free. So does anything it couldn&rsquo;t place, which goes to a person untouched.</p><p>Postage covers rule changes, new kinds of reply, and the Monday tally. Past 5,000 pieces a month the rate is 45&cent;.</p></div>
+    </div>
+
+    <div class="sums">
+      <div><h3>What that comes to</h3><p>Count the mail your shared inbox gets in a working day, leave out the junk, and find your row.</p></div>
+      <table>
+        <thead><tr><th scope="col">The office</th><th scope="col">Pieces a day</th><th scope="col">Pieces a month</th><th scope="col">Postage</th></tr></thead>
+        <tbody>
+          <tr><td>A six-person agency</td><td>about 30</td><td>650</td><td><b>$390</b></td></tr>
+          <tr><td>A property manager with 240 doors</td><td>about 70</td><td>1,500</td><td><b>$900</b></td></tr>
+          <tr><td>A distributor with four inside-sales desks</td><td>about 180</td><td>4,000</td><td><b>$2,400</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="work" aria-labelledby="h-work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="window">Window 5</p>
+        <h2 class="h2" id="h-work">Inboxes already being worked.</h2>
+      </div>
+      <p>Two systems built for real offices, and three of the routines that run inside them. Click any screen to see it full size.</p>
+    </div>
+    <article class="job rise">
+      <button class="shot" data-full="/img/remodel-inbox.jpg" data-cap="A remodeling company&rsquo;s review screen. A supplier receipt and a new deck inquiry, both found in the inbox, each waiting for one button."><img loading="lazy" src="/img/remodel-inbox.webp" width="1280" height="800" alt="A review screen listing a hardware store receipt matched to a job and a new lead, each with an approve button."><span>Enlarge</span></button>
+      <div class="job-t">
+        <span class="stamp" data-c="green">Home services</span>
+        <h3>A remodeling company whose receipts and leads arrive in the same inbox.</h3>
+        <p>Supplier receipts, permit notices and &ldquo;can you quote a deck&rdquo; all land in one email account. The system reads each piece, works out which job a receipt belongs to from the job number written in it, and builds the lead record from the inquiry.</p>
+        <p>Nothing reaches the books or a customer until the owner presses the green button, and the customer data never leaves the owner&rsquo;s own computer.</p>
+      </div>
+    </article>
+    <div class="also rise">
+      <div><span class="stamp" data-c="blue">Real estate</span><h3>A brokerage where every inquiry gets an answer the minute it arrives.</h3></div>
+      <div>
+        <p>Designed for an independent real estate brokerage: a responder that answers new inquiries at any hour in the brokerage&rsquo;s voice, sorted by what the person is asking, with an agent approving anything about price before it goes. It sits beside seven other tools the agents use from one screen, from listing launches to monthly market reports.</p>
+        <p><a class="link" href="/work/brokerage/responder/" target="_blank" rel="noopener">Try the responder yourself</a></p>
+      </div>
+    </div>
+    <div class="more">
+      <figure class="rise">
+        <button class="shot" data-full="/img/email-automation.jpg" data-cap="An inquiry sorted as a pricing question, with the reply drafted and waiting for approval. Routine notes send; anything personal waits."><img loading="lazy" src="/img/email-automation.webp" width="1600" height="1000" alt="An inbox with a new inquiry sorted by type and a drafted reply with Approve and send and Edit buttons."><span>Enlarge</span></button>
+        <figcaption><b>An inbox that answers itself.</b> Booking confirmations and receipts send. Pricing questions wait as a draft with one button.</figcaption>
+      </figure>
+      <figure class="rise">
+        <button class="shot" data-full="/img/auto-invoices.jpg" data-cap="Invoice follow-up: what is owed by age, and the next note each customer gets. Reminders stop the day the payment posts."><img loading="lazy" src="/img/auto-invoices.webp" width="1600" height="1000" alt="A receivables screen showing outstanding invoices by age and the next reminder for each customer."><span>Enlarge</span></button>
+        <figcaption><b>Invoices that chase themselves.</b> A reminder with a payment link at the right age, and a thank-you when it&rsquo;s paid.</figcaption>
+      </figure>
+      <figure class="rise">
+        <button class="shot" data-full="/img/auto-follow-up.jpg" data-cap="Follow-up on quotes that went quiet: day two, day seven, written the way the owner talks."><img loading="lazy" src="/img/auto-follow-up.webp" width="1600" height="1000" alt="A text conversation in which a new inquiry is answered, followed up two days later and booked."><span>Enlarge</span></button>
+        <figcaption><b>Quotes that don&rsquo;t go quiet.</b> A check-in on day two and day seven, stopped the moment the customer replies.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="about" aria-labelledby="h-about" style="padding-top:0">
+  <div class="wrap">
+    <div class="about">
+      <figure class="print rise">
+        <div class="ph"><img loading="lazy" src="/img/myles.webp" width="800" height="1200" alt="Myles Parslow, in a jacket and tie."></div>
+        <figcaption>Myles Parslow, founder.</figcaption>
+      </figure>
+      <div class="about-t">
+        <p class="window">Window 6</p>
+        <h2 class="h2" id="h-about">The person who reads your mail first.</h2>
+        <p>I&rsquo;m Myles Parslow. I studied philosophy at USC, and I build things: an office system for a remodeling company that reads the inbox, tracks job costs and shows what each job really earned. A set of eight tools for a real estate brokerage&rsquo;s agents. A lead map drawn from more than 11,000 city building permits.</p>
+        <p>My background is in risk work, where a missed detail has consequences and nothing goes out unchecked. Mailroom runs the same way. You decide what sends, a person sees everything else, and every rule is written down where your office can read it.</p>
+        <p>I do the count myself. If your inbox has a kind of mail I can&rsquo;t make faster, the tally will say so.</p>
+        <blockquote>&ldquo;The money is usually leaking somewhere else, like quotes nobody followed up on or invoices that sat for two months before anyone asked.&rdquo;
+          <footer>Myles Parslow, interviewed in <a class="link" href="https://peekwire.com/article/the-automation-advice-that-misses-the-mark-an-interview-with-myles-parslow-of-mlp-consulting" target="_blank" rel="noopener">Peekwire</a></footer>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="questions" aria-labelledby="h-q" style="padding-top:0">
+  <div class="wrap">
+    <p class="window">Window 7</p>
+    <h2 class="h2" id="h-q" style="margin-bottom:clamp(24px,3vw,40px)">What offices ask first.</h2>
+    <div class="qa">
+      <details><summary>Does it send anything we haven&rsquo;t seen?</summary><p>Only the kinds of mail you&rsquo;ve put on the &ldquo;sends on its own&rdquo; list, and every kind spends week three as a draft your staff approve by hand first. Complaints, cancellations, legal notices and anything over your dollar limit never go on that list.</p></details>
+      <details><summary>Where does our mail go?</summary><p>Nowhere. It stays in the email account you already have, and Mailroom works inside it with access you can switch off yourself. For offices that can&rsquo;t let client information leave the building, the same system runs on a computer that sits in your office.</p></details>
+      <details><summary>What happens when it files one wrong?</summary><p>Whoever notices moves it to the right slot, which takes one click, and that correction becomes a rule. The Monday tally lists every piece that was moved or rewritten, so you can see the number fall.</p></details>
+      <details><summary>Our answers live in an old system. Does that matter?</summary><p>If a person in your office can look the answer up, it can almost always be connected or read: a management system, a spreadsheet, a shared drive of PDFs. The count tells you which, before you&rsquo;ve paid for installation.</p></details>
+      <details><summary>Do we have to change how customers reach us?</summary><p>No. Same addresses, same signatures, same email account. Customers get faster answers from the people they already know.</p></details>
+      <details><summary>What if we get less mail than we thought?</summary><p>Then you pay less. Postage is counted by the piece each month, down to the $350 minimum, and you can stop with thirty days&rsquo; notice.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="write" aria-labelledby="h-write" style="padding-top:0">
+  <div class="wrap">
+    <div class="write">
+      <div>
+        <p class="window">Window 8</p>
+        <h2 class="h2" id="h-write">Write to us. We answer our mail.</h2>
+        <p class="mid">Tell us which inbox is the problem and roughly how much lands in it. You&rsquo;ll hear back within one business day with a date to start the count.</p>
+        <div class="ways">
+          <a class="link" href="mailto:myles@mlpconsults.com">myles@mlpconsults.com</a>
+          <a class="link" href="https://cal.com/mlpconsults/free-check-up" target="_blank" rel="noopener">Or book thirty minutes to talk it through</a>
+        </div>
+      </div>
+      <div class="letter rise" id="letter">
+        <form id="form" novalidate>
+          <div class="f"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div class="f"><label for="f-office">Your office</label><input id="f-office" name="office" autocomplete="organization" required></div>
+          <div class="f"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="f"><label for="f-vol">Mail a day <i>(a guess is fine)</i></label>
+            <select id="f-vol" name="volume"><option value="">Choose one</option><option>Under 25</option><option>25 to 75</option><option>75 to 200</option><option>More than 200</option><option>No idea, please count it</option></select></div>
+          <div class="f full"><label for="f-inbox">Which inbox, and what piles up in it?</label><textarea id="f-inbox" name="message" placeholder="service@ gets about forty certificate requests a week and they wait until Dana is free."></textarea></div>
+          <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+          <div class="send">
+            <button class="btn" type="submit" id="send">Send it</button>
+            <p id="form-note">Goes straight to Myles. Nothing is added to a list.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
 </section>
 </main>
-<footer class="foot">
-<div class="foot-in">
-<div>
-<a class="mark" href="#top" aria-label="MLP Consulting, home"><svg class="logo12" viewBox="0 0 337.0 143.0" width="60" height="26" aria-hidden="true"><path fill="currentColor" d="M182.98,8.41 L182.69,6.67 L182.07,5.02 L181.48,4.00 L180.36,2.64 L179.00,1.52 L177.44,0.69 L175.76,0.17 L174.59,0.02 L161.00,0.00 L159.83,0.08 L158.67,0.31 L157.56,0.69 L156.50,1.21 L155.07,2.23 L154.23,3.07 L153.52,4.00 L152.93,5.02 L152.48,6.11 L152.08,7.83 L152.00,9.00 L152.00,99.00 L152.17,100.76 L152.69,102.44 L153.21,103.50 L153.86,104.48 L155.07,105.77 L156.00,106.48 L157.02,107.07 L158.11,107.52 L159.24,107.83 L160.41,107.98 L222.00,108.00 L223.76,107.83 L225.44,107.31 L226.50,106.79 L227.93,105.77 L228.77,104.93 L229.48,104.00 L230.07,102.98 L230.52,101.89 L230.83,100.76 L230.98,99.59 L231.00,86.00 L230.83,84.24 L230.31,82.56 L229.48,81.00 L228.36,79.64 L227.00,78.52 L225.98,77.93 L224.89,77.48 L223.76,77.17 L222.59,77.02 L183.00,77.00 L182.98,8.41Z M9.36,0.03 L8.06,0.20 L7.42,0.35 L6.79,0.54 L5.58,1.04 L4.45,1.69 L3.92,2.07 L3.41,2.49 L2.48,3.41 L2.07,3.92 L1.34,5.01 L1.03,5.58 L0.53,6.79 L0.19,8.06 L0.02,9.36 L0.00,10.01 L0.02,133.62 L0.19,134.91 L0.53,136.18 L0.76,136.79 L1.34,137.96 L1.68,138.52 L2.48,139.55 L3.40,140.48 L3.91,140.89 L4.99,141.62 L6.16,142.20 L7.40,142.62 L8.04,142.77 L8.68,142.88 L9.99,142.96 L24.94,142.99 L26.25,142.90 L27.53,142.65 L28.77,142.23 L29.95,141.65 L31.04,140.93 L32.02,140.06 L32.88,139.08 L33.61,137.99 L33.92,137.42 L34.42,136.21 L34.61,135.58 L34.87,134.30 L34.96,132.99 L35.00,57.83 L35.04,57.40 L35.19,56.83 L35.68,55.99 L36.41,55.34 L37.31,54.97 L38.08,54.89 L38.85,55.01 L39.57,55.33 L40.21,55.85 L64.01,82.58 L64.93,83.49 L65.43,83.90 L66.51,84.62 L67.09,84.92 L68.29,85.41 L68.91,85.60 L70.18,85.85 L71.47,85.93 L72.12,85.91 L73.40,85.75 L74.66,85.41 L75.26,85.19 L75.86,84.92 L76.98,84.28 L78.01,83.50 L78.49,83.06 L102.71,55.95 L103.12,55.55 L103.60,55.23 L104.15,55.01 L105.11,54.89 L105.69,54.97 L106.25,55.16 L106.75,55.45 L107.19,55.84 L107.55,56.30 L107.81,56.83 L107.96,57.40 L108.00,57.96 L108.00,132.95 L108.09,134.26 L108.19,134.90 L108.53,136.17 L108.76,136.78 L109.34,137.95 L110.07,139.04 L110.93,140.02 L111.41,140.47 L111.91,140.89 L113.00,141.61 L114.17,142.19 L115.41,142.61 L116.05,142.76 L117.34,142.93 L118.00,142.95 L259.97,143.00 L260.62,142.98 L261.92,142.81 L263.18,142.47 L264.39,141.97 L265.52,141.32 L266.56,140.52 L267.48,139.60 L268.28,138.56 L268.93,137.43 L269.43,136.23 L269.77,134.96 L269.95,133.67 L269.97,133.02 L269.97,119.08 L269.79,117.72 L269.63,117.05 L269.14,115.67 L269.02,115.07 L269.00,111.08 L269.04,110.51 L269.20,109.94 L269.46,109.42 L269.81,108.95 L270.59,108.36 L271.13,108.13 L271.71,108.02 L283.05,108.00 L285.75,107.93 L288.15,107.75 L290.78,107.43 L294.93,106.66 L297.50,106.01 L300.04,105.24 L302.30,104.43 L304.75,103.42 L308.55,101.57 L310.85,100.26 L313.09,98.84 L315.25,97.31 L317.34,95.68 L319.34,93.94 L321.26,92.11 L323.08,90.19 L324.81,88.18 L326.43,86.08 L327.96,83.91 L329.37,81.67 L330.67,79.36 L331.86,76.99 L332.93,74.57 L333.88,72.09 L334.70,69.58 L335.41,67.02 L335.98,64.43 L336.43,61.82 L336.72,59.43 L336.98,55.47 L336.94,51.49 L336.58,47.29 L335.94,43.36 L335.01,39.50 L334.24,36.96 L333.43,34.70 L331.87,31.04 L330.05,27.51 L327.98,24.12 L325.51,20.70 L322.94,17.66 L320.16,14.82 L318.19,13.04 L316.33,11.52 L313.12,9.18 L309.74,7.09 L307.19,5.72 L303.79,4.17 L301.32,3.21 L298.58,2.30 L294.97,1.34 L292.37,0.82 L289.51,0.40 L286.87,0.14 L282.95,0.00 L231.28,0.00 L228.35,0.18 L226.71,0.43 L225.12,0.82 L223.05,1.51 L222.13,1.89 L220.25,2.83 L219.21,3.45 L218.38,4.00 L216.71,5.30 L215.11,6.81 L213.73,8.40 L213.01,9.38 L212.45,10.21 L211.39,12.07 L210.53,14.00 L210.13,15.12 L209.44,17.71 L209.12,19.84 L209.00,22.21 L209.02,58.62 L209.09,59.27 L209.34,60.55 L209.76,61.79 L210.03,62.39 L210.68,63.52 L211.06,64.05 L211.48,64.56 L212.40,65.48 L213.44,66.28 L214.57,66.93 L215.16,67.20 L216.40,67.62 L217.68,67.88 L218.98,67.97 L229.98,67.99 L231.29,67.90 L232.57,67.65 L233.20,67.46 L234.41,66.96 L234.99,66.65 L236.08,65.93 L236.59,65.51 L237.51,64.59 L237.93,64.08 L238.31,63.55 L238.97,62.42 L239.24,61.82 L239.66,60.58 L239.91,59.29 L240.00,57.99 L240.00,40.08 L240.08,39.32 L240.46,38.42 L241.10,37.68 L241.94,37.20 L242.51,37.04 L242.95,37.00 L282.96,37.01 L284.71,37.16 L286.20,37.45 L287.70,37.90 L289.07,38.46 L290.54,39.25 L291.98,40.24 L293.17,41.26 L294.29,42.44 L295.35,43.83 L296.16,45.17 L296.85,46.64 L297.43,48.34 L297.78,49.93 L297.98,51.71 L297.98,53.34 L297.78,55.08 L297.42,56.71 L296.85,58.37 L296.18,59.78 L295.34,61.18 L294.28,62.57 L293.24,63.68 L292.06,64.70 L290.85,65.56 L289.49,66.33 L288.10,66.95 L286.66,67.43 L285.22,67.76 L283.94,67.93 L282.58,68.00 L249.35,68.02 L248.05,68.19 L247.41,68.34 L246.17,68.76 L245.58,69.03 L244.44,69.69 L243.91,70.07 L242.93,70.93 L242.48,71.41 L241.69,72.44 L241.03,73.58 L240.53,74.79 L240.34,75.41 L240.09,76.69 L240.00,78.00 L240.00,114.05 L239.87,114.87 L239.44,115.75 L238.90,116.32 L238.06,116.80 L237.49,116.96 L236.92,117.00 L146.08,117.00 L145.51,116.96 L144.59,116.64 L144.10,116.32 L143.68,115.90 L143.20,115.06 L143.04,114.49 L143.00,114.05 L142.98,9.38 L142.91,8.73 L142.66,7.45 L142.24,6.21 L141.97,5.62 L141.32,4.48 L140.94,3.95 L140.08,2.97 L139.60,2.52 L138.56,1.73 L137.43,1.07 L136.84,0.80 L136.22,0.57 L134.96,0.23 L133.67,0.06 L111.54,0.03 L110.24,0.20 L109.60,0.34 L108.36,0.76 L107.77,1.03 L106.63,1.69 L105.59,2.48 L105.12,2.93 L73.59,34.41 L73.08,34.80 L72.56,35.06 L71.99,35.21 L71.40,35.25 L70.82,35.18 L70.26,34.99 L69.75,34.69 L69.41,34.41 L37.96,2.96 L36.98,2.10 L35.89,1.37 L35.32,1.06 L34.11,0.56 L32.85,0.22 L31.55,0.05 L9.36,0.03Z"/></svg><b>Consulting</b></a>
-<p>Websites, automation, and practical AI for owner-run businesses. Irvine, California, working locally and nationwide.</p>
-</div>
-<nav aria-label="Footer"><a href="#services">Services</a><a href="#work">Work</a><a href="/how-it-works/">How it works</a><a href="#about">About</a><a href="#contact">Contact</a><a href="/workflows/">Workflows</a><a href="/referrals/" id="referrals">Referrals</a><a href="/privacy/">Privacy</a></nav>
-<div class="base"><span><a href="mailto:myles@mlpconsults.com">myles@mlpconsults.com</a></span><span>Know an owner who could use a hand? <a href="/referrals/">Explore referrals.</a></span><span>© 2026 MLP Consulting</span></div>
-</div>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="mark" href="#top">Mailroom</a>
+        <p>We work the shared inbox for offices that run on one. Irvine, California, serving offices nationwide.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#morning">This morning&rsquo;s mail</a><a href="#rates">Rate card</a>
+        <a href="#case">What gets sorted</a><a href="#work">Work</a>
+        <a href="#route">Four weeks</a><a href="#about">About</a>
+        <a href="#questions">Questions</a><a href="#write">Write to us</a>
+      </nav>
+    </div>
+    <div class="legal"><span>&copy; 2026 Mailroom</span><span><a href="/privacy/">Privacy</a></span></div>
+    <p class="credits">Photographs: &ldquo;N.Y. Post Office, assorting mail,&rdquo; Bain News Service, George Grantham Bain Collection, Library of Congress Prints and Photographs Division, LC-DIG-ggbain-17151, no known restrictions on publication. &ldquo;Mail sorting room, U.S. Post Office, Washington, D.C.,&rdquo; National Photo Company Collection, Library of Congress Prints and Photographs Division, LC-USZ62-100037, no known restrictions on publication. Both cropped and toned.</p>
+  </div>
 </footer>
-<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
-<div class="menu-top"><a class="mark" href="#top" aria-label="MLP Consulting, home"><svg class="logo12" viewBox="0 0 337.0 143.0" width="60" height="26" aria-hidden="true"><path fill="currentColor" d="M182.98,8.41 L182.69,6.67 L182.07,5.02 L181.48,4.00 L180.36,2.64 L179.00,1.52 L177.44,0.69 L175.76,0.17 L174.59,0.02 L161.00,0.00 L159.83,0.08 L158.67,0.31 L157.56,0.69 L156.50,1.21 L155.07,2.23 L154.23,3.07 L153.52,4.00 L152.93,5.02 L152.48,6.11 L152.08,7.83 L152.00,9.00 L152.00,99.00 L152.17,100.76 L152.69,102.44 L153.21,103.50 L153.86,104.48 L155.07,105.77 L156.00,106.48 L157.02,107.07 L158.11,107.52 L159.24,107.83 L160.41,107.98 L222.00,108.00 L223.76,107.83 L225.44,107.31 L226.50,106.79 L227.93,105.77 L228.77,104.93 L229.48,104.00 L230.07,102.98 L230.52,101.89 L230.83,100.76 L230.98,99.59 L231.00,86.00 L230.83,84.24 L230.31,82.56 L229.48,81.00 L228.36,79.64 L227.00,78.52 L225.98,77.93 L224.89,77.48 L223.76,77.17 L222.59,77.02 L183.00,77.00 L182.98,8.41Z M9.36,0.03 L8.06,0.20 L7.42,0.35 L6.79,0.54 L5.58,1.04 L4.45,1.69 L3.92,2.07 L3.41,2.49 L2.48,3.41 L2.07,3.92 L1.34,5.01 L1.03,5.58 L0.53,6.79 L0.19,8.06 L0.02,9.36 L0.00,10.01 L0.02,133.62 L0.19,134.91 L0.53,136.18 L0.76,136.79 L1.34,137.96 L1.68,138.52 L2.48,139.55 L3.40,140.48 L3.91,140.89 L4.99,141.62 L6.16,142.20 L7.40,142.62 L8.04,142.77 L8.68,142.88 L9.99,142.96 L24.94,142.99 L26.25,142.90 L27.53,142.65 L28.77,142.23 L29.95,141.65 L31.04,140.93 L32.02,140.06 L32.88,139.08 L33.61,137.99 L33.92,137.42 L34.42,136.21 L34.61,135.58 L34.87,134.30 L34.96,132.99 L35.00,57.83 L35.04,57.40 L35.19,56.83 L35.68,55.99 L36.41,55.34 L37.31,54.97 L38.08,54.89 L38.85,55.01 L39.57,55.33 L40.21,55.85 L64.01,82.58 L64.93,83.49 L65.43,83.90 L66.51,84.62 L67.09,84.92 L68.29,85.41 L68.91,85.60 L70.18,85.85 L71.47,85.93 L72.12,85.91 L73.40,85.75 L74.66,85.41 L75.26,85.19 L75.86,84.92 L76.98,84.28 L78.01,83.50 L78.49,83.06 L102.71,55.95 L103.12,55.55 L103.60,55.23 L104.15,55.01 L105.11,54.89 L105.69,54.97 L106.25,55.16 L106.75,55.45 L107.19,55.84 L107.55,56.30 L107.81,56.83 L107.96,57.40 L108.00,57.96 L108.00,132.95 L108.09,134.26 L108.19,134.90 L108.53,136.17 L108.76,136.78 L109.34,137.95 L110.07,139.04 L110.93,140.02 L111.41,140.47 L111.91,140.89 L113.00,141.61 L114.17,142.19 L115.41,142.61 L116.05,142.76 L117.34,142.93 L118.00,142.95 L259.97,143.00 L260.62,142.98 L261.92,142.81 L263.18,142.47 L264.39,141.97 L265.52,141.32 L266.56,140.52 L267.48,139.60 L268.28,138.56 L268.93,137.43 L269.43,136.23 L269.77,134.96 L269.95,133.67 L269.97,133.02 L269.97,119.08 L269.79,117.72 L269.63,117.05 L269.14,115.67 L269.02,115.07 L269.00,111.08 L269.04,110.51 L269.20,109.94 L269.46,109.42 L269.81,108.95 L270.59,108.36 L271.13,108.13 L271.71,108.02 L283.05,108.00 L285.75,107.93 L288.15,107.75 L290.78,107.43 L294.93,106.66 L297.50,106.01 L300.04,105.24 L302.30,104.43 L304.75,103.42 L308.55,101.57 L310.85,100.26 L313.09,98.84 L315.25,97.31 L317.34,95.68 L319.34,93.94 L321.26,92.11 L323.08,90.19 L324.81,88.18 L326.43,86.08 L327.96,83.91 L329.37,81.67 L330.67,79.36 L331.86,76.99 L332.93,74.57 L333.88,72.09 L334.70,69.58 L335.41,67.02 L335.98,64.43 L336.43,61.82 L336.72,59.43 L336.98,55.47 L336.94,51.49 L336.58,47.29 L335.94,43.36 L335.01,39.50 L334.24,36.96 L333.43,34.70 L331.87,31.04 L330.05,27.51 L327.98,24.12 L325.51,20.70 L322.94,17.66 L320.16,14.82 L318.19,13.04 L316.33,11.52 L313.12,9.18 L309.74,7.09 L307.19,5.72 L303.79,4.17 L301.32,3.21 L298.58,2.30 L294.97,1.34 L292.37,0.82 L289.51,0.40 L286.87,0.14 L282.95,0.00 L231.28,0.00 L228.35,0.18 L226.71,0.43 L225.12,0.82 L223.05,1.51 L222.13,1.89 L220.25,2.83 L219.21,3.45 L218.38,4.00 L216.71,5.30 L215.11,6.81 L213.73,8.40 L213.01,9.38 L212.45,10.21 L211.39,12.07 L210.53,14.00 L210.13,15.12 L209.44,17.71 L209.12,19.84 L209.00,22.21 L209.02,58.62 L209.09,59.27 L209.34,60.55 L209.76,61.79 L210.03,62.39 L210.68,63.52 L211.06,64.05 L211.48,64.56 L212.40,65.48 L213.44,66.28 L214.57,66.93 L215.16,67.20 L216.40,67.62 L217.68,67.88 L218.98,67.97 L229.98,67.99 L231.29,67.90 L232.57,67.65 L233.20,67.46 L234.41,66.96 L234.99,66.65 L236.08,65.93 L236.59,65.51 L237.51,64.59 L237.93,64.08 L238.31,63.55 L238.97,62.42 L239.24,61.82 L239.66,60.58 L239.91,59.29 L240.00,57.99 L240.00,40.08 L240.08,39.32 L240.46,38.42 L241.10,37.68 L241.94,37.20 L242.51,37.04 L242.95,37.00 L282.96,37.01 L284.71,37.16 L286.20,37.45 L287.70,37.90 L289.07,38.46 L290.54,39.25 L291.98,40.24 L293.17,41.26 L294.29,42.44 L295.35,43.83 L296.16,45.17 L296.85,46.64 L297.43,48.34 L297.78,49.93 L297.98,51.71 L297.98,53.34 L297.78,55.08 L297.42,56.71 L296.85,58.37 L296.18,59.78 L295.34,61.18 L294.28,62.57 L293.24,63.68 L292.06,64.70 L290.85,65.56 L289.49,66.33 L288.10,66.95 L286.66,67.43 L285.22,67.76 L283.94,67.93 L282.58,68.00 L249.35,68.02 L248.05,68.19 L247.41,68.34 L246.17,68.76 L245.58,69.03 L244.44,69.69 L243.91,70.07 L242.93,70.93 L242.48,71.41 L241.69,72.44 L241.03,73.58 L240.53,74.79 L240.34,75.41 L240.09,76.69 L240.00,78.00 L240.00,114.05 L239.87,114.87 L239.44,115.75 L238.90,116.32 L238.06,116.80 L237.49,116.96 L236.92,117.00 L146.08,117.00 L145.51,116.96 L144.59,116.64 L144.10,116.32 L143.68,115.90 L143.20,115.06 L143.04,114.49 L143.00,114.05 L142.98,9.38 L142.91,8.73 L142.66,7.45 L142.24,6.21 L141.97,5.62 L141.32,4.48 L140.94,3.95 L140.08,2.97 L139.60,2.52 L138.56,1.73 L137.43,1.07 L136.84,0.80 L136.22,0.57 L134.96,0.23 L133.67,0.06 L111.54,0.03 L110.24,0.20 L109.60,0.34 L108.36,0.76 L107.77,1.03 L106.63,1.69 L105.59,2.48 L105.12,2.93 L73.59,34.41 L73.08,34.80 L72.56,35.06 L71.99,35.21 L71.40,35.25 L70.82,35.18 L70.26,34.99 L69.75,34.69 L69.41,34.41 L37.96,2.96 L36.98,2.10 L35.89,1.37 L35.32,1.06 L34.11,0.56 L32.85,0.22 L31.55,0.05 L9.36,0.03Z"/></svg><b>Consulting</b></a><button class="menu-x" type="button" id="menu-x">Close</button></div>
-<nav aria-label="Menu"><ol><li><a href="#services"><i aria-hidden="true">01</i><span>Services</span></a></li><li><a href="#work"><i aria-hidden="true">02</i><span>Work</span></a></li><li><a href="/how-it-works/"><i aria-hidden="true">03</i><span>How it works</span></a></li><li><a href="#about"><i aria-hidden="true">04</i><span>About</span></a></li><li><a href="#contact"><i aria-hidden="true">05</i><span>Contact</span></a></li><li><a href="/workflows/"><i aria-hidden="true">06</i><span>Workflows</span></a></li><li><a href="/referrals/"><i aria-hidden="true">07</i><span>Referrals</span></a></li><li><a href="/privacy/"><i aria-hidden="true">08</i><span>Privacy</span></a></li></ol></nav>
-</div>
-<dialog class="lb" id="lb" aria-label="Screenshot viewer">
-<figure><img decoding="async" id="lbi" alt=""><figcaption><b id="lbt"></b><span id="lbc"></span><a id="lbl" target="_blank" rel="noopener" hidden></a>
-<span class="lbnav"><button class="lbp" type="button">Previous</button><span class="lbn" id="lbn"></span><button class="lbq" type="button">Next</button><button class="lbx" type="button">Close</button></span></figcaption></figure>
+
+<dialog class="lb" id="lb" aria-label="Enlarged screen">
+  <button type="button" id="lb-x">Close</button>
+  <img id="lb-img" alt="">
+  <p id="lb-cap"></p>
 </dialog>
-<script type="application/json" id="ex-data">{"dental": [["Website", "On a phone, the booking button is three screens down.", "put it at the top of every page."], ["Insurance", "New patients can’t tell whether you take their plan without calling.", "list the plans you take, and what a cleaning costs without one."], ["After hours", "A call at 5:40 rings out, and that patient books somewhere else.", "a text back inside a minute, with a link to book."]], "restaurant": [["Menu", "The menu is a PDF from last spring. On a phone it has to be pinched to read.", "put tonight’s menu on the page as text, with prices."], ["Hours", "Google says you close at 9. The door says 10 on Fridays and Saturdays.", "match your hours everywhere customers look."], ["Private dining", "Requests for the back room land in a shared inbox and wait for whoever sees them.", "a short form that goes to one person, with a reply the same minute."]], "contractor": [["Portfolio", "Your best kitchen is the ninth photo in a gallery with no captions.", "lead with three finished jobs, each with the scope and how long it took."], ["Estimate form", "The form asks eleven questions before anyone can say what they need.", "cut it to a name, a phone number and the job."], ["Quotes", "A quote goes out and nobody checks back.", "a follow-up on day two and day seven, written the way you talk."]], "salon": [["Prices", "Your prices are on Instagram but not on the site.", "one price list on the site, kept current."], ["Hours", "Google says you’re closed Saturdays. Your site says open until 2.", "match your hours everywhere customers look."], ["No-shows", "A missed appointment costs a chair for an hour, and nobody got a reminder.", "a text the day before, with one tap to confirm or move."]]}</script>
-<script src="/assets/site.js"></script>
+
 <script>
-/* The contact form handler, carried over unchanged from the live site: same fields, same destinations. */
 (function(){
-  /* ---- offer buttons preselect the inquiry subject; UTM/source kept for attribution ---- */
-  var qs=new URLSearchParams(location.search),interest=document.getElementById('f-interest'),iline=document.getElementById('interest-line'),ival=document.getElementById('interest-val');
-  function setInterest(t){if(!t)return;interest.value=t;ival.textContent=t;iline.hidden=(t==='Free assessment');}
-  document.querySelectorAll('[data-interest]').forEach(function(a){a.addEventListener('click',function(){setInterest(a.getAttribute('data-interest'));});});
-  setInterest(qs.get('interest'));
-  if(qs.get('ref'))document.getElementById('f-ref').value=qs.get('ref');
-  var src=['utm_source','utm_medium','utm_campaign'].map(function(k){return qs.get(k)?k+'='+qs.get(k):'';}).filter(Boolean).join('&');
-  /* ---- form: success is shown only after the server confirms receipt ---- */
-  var emailRe=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-  document.getElementById('intake').addEventListener('submit',function(e){
-    e.preventDefault();
-    var done=document.getElementById('done');done.hidden=true;done.className='done';
-    var need=['f-name','f-biz','f-contact'].map(function(id){return document.getElementById(id);}).filter(function(el){el.removeAttribute('aria-invalid');var ok=el.value.trim()&&(el.id!=='f-contact'||emailRe.test(el.value.trim()));return !ok;});
-    if(need.length){need.forEach(function(el){el.setAttribute('aria-invalid','true');});need[0].focus();done.className='done err';done.textContent='Please check the highlighted fields. A name, business name and valid email are needed.';done.hidden=false;return;}
-    var v=function(id){return document.getElementById(id).value.trim();};
-    var btn=e.target.querySelector('button[type=submit]'),label=btn.textContent;
-    var body='Name: '+v('f-name')+'\nBusiness: '+v('f-biz')+'\nEmail: '+v('f-contact')+'\nWebsite: '+v('f-site')+'\nInterested in: '+v('f-interest')+'\nTiming: '+v('f-when')+'\nBudget: '+v('f-budget')+'\nReferred by: '+v('f-ref')+'\nSource: '+(src||'direct')+'\n\nWhat they would like to improve:\n'+v('f-pain');
-    btn.disabled=true;btn.textContent='Sending...';
-    /* copy the lead into the HubSpot CRM (best effort; the email below is the source of truth) */
-    try{
-      var hutk=(document.cookie.match(/hubspotutk=([^;]+)/)||[])[1];
-      var hs=[['firstname',v('f-name')],['company',v('f-biz')],['website',v('f-site')],['email',v('f-contact')],['message','Interested in: '+v('f-interest')+'\nTiming: '+v('f-when')+'\nBudget: '+v('f-budget')+'\nReferred by: '+v('f-ref')+'\nSource: '+(src||'direct')+'\n\n'+v('f-pain')]]
-        .filter(function(x){return x[1];}).map(function(x){return {objectTypeId:'0-1',name:x[0],value:x[1]};});
-      var ctx={pageUri:location.href,pageName:document.title};if(hutk)ctx.hutk=hutk;
-      fetch('https://api.hsforms.com/submissions/integration/submit/247871007/41028eeb-eade-4ad2-af4f-d77729628ba6',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({fields:hs,context:ctx})}).catch(function(){});
-    }catch(err){}
-    /* also save the lead in the MLP database (best effort) */
-    try{
-      fetch('https://oardvirqbbawklqvwwxc.supabase.co/rest/v1/leads',{method:'POST',headers:{'Content-Type':'application/json',apikey:'sb_publishable_Ok4J_FZyuLzHinQ910ktjg_ZD6NgTKo',Prefer:'return=minimal'},body:JSON.stringify({name:v('f-name'),business:v('f-biz'),industry:'',website:v('f-site'),contact:v('f-contact'),referred_by:v('f-ref'),pain:('Interested in: '+v('f-interest')+(src?' ['+src+']':'')+(v('f-when')?'\nTiming: '+v('f-when'):'')+(v('f-budget')?'\nBudget: '+v('f-budget'):'')+'\n'+v('f-pain')).trim(),source:'website'})}).catch(function(){});
-    }catch(err){}
-    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:'c3cd3264-8d14-478c-ba2a-afb3df8e7b03',subject:'Free assessment: '+v('f-biz')+' ('+v('f-interest')+')',from_name:'MLP Consulting site',name:v('f-name'),email:v('f-contact'),message:body})})
-      .then(function(r){return r.json();})
-      .then(function(j){if(!j.success)throw new Error('fail');e.target.reset();setInterest('Free assessment');btn.textContent='Request sent';done.className='done';done.textContent='Thanks, your request is in. I’ll review your business and send your assessment within one business day.';done.hidden=false;})
-      .catch(function(){btn.disabled=false;btn.textContent=label;done.className='done err';done.innerHTML='That did not go through. Please email <a href="mailto:myles@mlpconsults.com">myles@mlpconsults.com</a> directly and I will pick it up from there.';done.hidden=false;});
+'use strict';
+var $=function(s){return document.getElementById(s)};
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* postmark carries today's date */
+try{
+  var d=new Date(),mo=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'][d.getMonth()];
+  $('pm-day').textContent=mo+' '+d.getDate();
+  var h=d.getHours();$('pm-time').textContent=(h%12||12)+' '+(h<12?'AM':'PM');
+}catch(e){}
+
+/* sample mail */
+var L={
+  cert:['Certificates','violet'],billing:['Billing','green'],uw:['Underwriting','blue'],change:['Policy changes','amber'],junk:['Junk','grey'],complaint:['Complaint','red'],
+  maint:['Maintenance','red'],bills:['Bills','green'],leasing:['Leasing','blue'],owners:['Owners','violet'],notice:['Notices','amber'],
+  quotes:['Quotes','violet'],orders:['Orders','blue'],status:['Order status','green'],supplier:['Suppliers','amber'],money:['Receivables','green']
+};
+var O={
+ins:{name:'Whitlow & Reyes Insurance',pieces:[
+ {t:'7:48',from:'Renee Aldana, Aldana Framing',subj:'need COI for Brookhollow job by 10',att:'Brookhollow insurance reqs.pdf',l:'cert',
+  body:'Morning. GC on the Brookhollow job won’t let my guys on site without a certificate naming them. What they want is in the attached. Need it by 10 if there’s any way.\nThanks, Renee',
+  did:['Read the contractor’s two-page requirements sheet: additional insured, waiver of subrogation, $2 million aggregate.','Checked all three against Aldana Framing’s policy. All three are on it.','Filled in the certificate and addressed a copy to the contractor’s compliance desk.'],
+  out:'held',who:'Dana',end:'Dana signed off at 7:53. Sent with the certificate attached.',
+  reply:'Hi Renee, the certificate for Brookhollow is attached. It names Hartline Builders as additional insured and includes the waiver they asked for. I sent a copy to their compliance desk too, so it’s on file before your crew gets there.\nDana'},
+ {t:'8:02',from:'Tom Brekke',subj:'did my payment go through??',l:'billing',
+  body:'paid the auto policy online last night and never got a confirmation. I do NOT want this to lapse',
+  did:['Matched the sender’s address to his auto policy.','Found the payment: $212.40, posted last night at 9:14.','Checked the next due date so the reply could include it.'],
+  out:'sent',end:'Sent at 8:03. Payment questions are cleared to send.',
+  reply:'Hi Tom, it went through. $212.40 posted last night at 9:14 and the policy is paid through March 3, so nothing lapses. The carrier’s confirmation emails have been running a day behind this week. Yours should show up by tonight.\nWhitlow & Reyes Insurance'},
+ {t:'8:15',from:'Midland Mutual, Underwriting',subj:'Okafor Bakery renewal: info needed',l:'uw',
+  body:'To bind the renewal we need three years of loss runs and confirmation that the hood suppression system has been serviced in the last six months. Please respond by Friday.',
+  did:['Pulled the loss runs for the last three years from the client file.','Looked for a service record for the hood system. There isn’t one on file, so that needs the client.','Drafted two notes: the loss runs to the underwriter, and a short ask to Mr. Okafor.'],
+  out:'held',who:'Priya',end:'Both drafts are on Priya’s desk. This is the one to the client.',
+  reply:'Hi Chidi, one quick thing for the bakery’s renewal. The carrier wants to see that the hood suppression system was serviced in the last six months. A photo of the service tag on the unit is all they need. Reply here with it and I’ll take care of the rest.\nPriya'},
+ {t:'8:31',from:'Linda Cho',subj:'Adding my daughter to our policy',att:'IMG_2291.jpg',l:'change',
+  body:'Hi! Hannah got her license Saturday!! Can you add her to our policy. Picture of her license attached. She’ll mostly drive the Corolla.',
+  did:['Read the license photo: name, date of birth, license number.','Filled in the add-a-driver change with Hannah on the 2017 Corolla.','Drafted a reply asking for the one thing the carrier wants: a report card, for the good-student discount.'],
+  out:'held',who:'Priya',end:'On Priya’s desk. Anything that changes a premium waits for a person.',
+  reply:'Hi Linda, congratulations to Hannah. I have her license and I’ve set her up as the main driver on the Corolla. If she has a B average or better, send me her latest report card and I’ll apply the good-student discount before the change goes through. You’ll have the new premium by the end of the day.\nPriya'},
+ {t:'8:40',from:'AgencyGrowth Summit',subj:'Last chance: 10 secrets to triple your book',l:'junk',
+  body:'Seats are filling fast for Thursday’s free webinar. Top producers reveal the ten secrets they don’t want you to know…',
+  did:['Recognized a bulk sender nobody in the office has ever replied to.','Filed it under Junk.'],
+  out:'junk',end:'Filed. No postage.'},
+ {t:'8:52',from:'Gary Pruitt',subj:'THIRD time asking about my claim',l:'complaint',
+  body:'I emailed on the 4th and the 12th about the water damage claim and nobody has called me back. I have been a customer for eleven years. Somebody call me today.',
+  did:['Found his emails from the 4th and the 12th. Neither one was answered.','Pulled the claim: an adjuster was assigned on the 6th and no inspection has been scheduled.','Wrote no reply. Complaints go to a person.'],
+  out:'held',who:'Marcus',end:'On Marcus’s desk, marked urgent.',
+  note:'Mailroom doesn’t answer complaints. Marcus had both earlier emails, the claim number and the adjuster’s name in front of him, and called Mr. Pruitt at 9:05.'}
+]},
+pm:{name:'Calloway Property Management',pieces:[
+ {t:'6:41',from:'Jasmine Ortega, 1180 Calloway #3B',subj:'water coming thru ceiling!!',att:'IMG_0412.jpg',l:'maint',
+  body:'There is water dripping from the bathroom ceiling, it started like 20 min ago and its getting worse. I put a bucket. Please send someone',
+  did:['Matched the sender to unit 3B and read the word “water.” Leaks are on the urgent list.','Texted the plumber on call and the property manager with the unit, the photo and the tenant’s phone number.','Answered the tenant so she knows someone is coming.'],
+  out:'sent',end:'Sent at 6:42, before anyone was in the office.',
+  reply:'Hi Jasmine, thank you for the photo. The plumber on call has your unit and your number and will phone you within 15 minutes. Please keep the bucket where it is and move rugs and anything that plugs in out of the bathroom. Tomás, your property manager, has this too.\nCalloway Property Management'},
+ {t:'7:15',from:'Ridgeline Plumbing',subj:'Invoice 4471',att:'INV-4471.pdf',l:'bills',
+  body:'Please find attached invoice for service at 1180 Calloway #2A. Net 15. Thank you for your business.',
+  did:['Read the invoice: $386.00, garbage disposal replaced in 2A.','Matched it to work order 2291, which the tenant confirmed as finished.','Coded it to the owner’s ledger for 1180 Calloway. It’s under the $500 limit, so it joined Thursday’s pay run.'],
+  out:'sent',end:'Queued and acknowledged at 7:16.',
+  reply:'Received, thank you. Invoice 4471 is approved and scheduled for payment this Thursday.\nAccounts payable, Calloway Property Management'},
+ {t:'7:52',from:'Devon Park',subj:'2 bed on Alder still available?',l:'leasing',
+  body:'Hi is the 2 bedroom on Alder St still available and do you allow cats. I could come see it Saturday',
+  did:['Checked the vacancy list: 414 Alder #6 is available on the 15th at $2,650.','Looked up the pet terms for that building: cats allowed, one-time $400 deposit.','Found the three Saturday showing times that are still open.'],
+  out:'sent',end:'Sent at 7:53.',
+  reply:'Hi Devon, yes, 414 Alder #6 is available from the 15th at $2,650 a month. Cats are welcome with a one-time $400 deposit. I have Saturday showings open at 10:00, 11:30 and 2:00. Reply with the one you’d like and I’ll hold it for you.\nLeasing, Calloway Property Management'},
+ {t:'8:10',from:'Harold Nakamura',subj:'need Sept and Oct statements for my CPA',l:'owners',
+  body:'Can you resend the owner statements for September and October, my accountant is asking. Thx Harold',
+  did:['Matched Mr. Nakamura to the two buildings he owns.','Pulled both months’ statements for each building. Four PDFs.','Sent them from the owners’ mailbox.'],
+  out:'sent',end:'Sent at 8:11 with four attachments.',
+  reply:'Hi Harold, the September and October statements for both buildings are attached, four files in all. If your accountant would rather have the year-to-date ledger as a spreadsheet, say the word and I’ll send that too.\nOwner services, Calloway Property Management'},
+ {t:'8:34',from:'Aisha Rahman, 77 Linden #12',subj:'Notice to vacate',l:'notice',
+  body:'Please accept this as my 30 day notice. Let me know about the walkthrough and my deposit.',
+  did:['Logged the notice with the date and time it arrived.','Checked the lease: thirty days is what it asks for. Counted out the last day.','Drafted the reply with the move-out checklist. Notices always wait for a person.'],
+  out:'held',who:'Tomás',end:'On Tomás’s desk with the lease page attached.',
+  reply:'Hi Aisha, we received your notice this morning and your thirty days start today. The move-out checklist is attached. I can do the walkthrough on either of your last two days at 9:00, so tell me which works. Your deposit statement follows within 21 days of move-out.\nTomás'}
+]},
+sup:{name:'Tern Industrial Supply',pieces:[
+ {t:'7:22',from:'Marco Bellini, Bellini Mechanical',subj:'RFQ - need pricing today pls',att:'Bellini RFQ 1203.xlsx',l:'quotes',
+  body:'Marco here. 40 lines attached for the hospital job, mostly stainless fittings. Need numbers by end of day, we bid tomorrow AM.',
+  did:['Opened the spreadsheet and read all 40 lines.','Matched 37 to part numbers in the catalog and priced them at Bellini’s contract rate.','Flagged the other three: two discontinued sizes with a suggested replacement, and one description too vague to guess at.'],
+  out:'held',who:'Luis',end:'On Luis’s desk at 7:24: 37 lines priced, 3 to check.',
+  reply:'Marco, quote attached for the hospital job. Thirty-seven lines are priced at your contract rate and in stock. Two sizes on your list were discontinued in the spring, so I quoted the replacement and marked them. Line 31 just says “adapter.” Can you send me the thread size? Everything else is good to bid.\nLuis'},
+ {t:'8:05',from:'Northgate Fabrication, Purchasing',subj:'PO 88213',att:'PO_88213.pdf',l:'orders',
+  body:'Please confirm receipt and ship date.',
+  did:['Read the purchase order: 12 lines, $9,418.50.','Compared each line with quote Q-5521. Eleven match.','Line 7 uses last year’s price, $4.10 instead of $4.38. Stopped there.'],
+  out:'held',who:'Luis',end:'On Luis’s desk with line 7 highlighted.',
+  reply:'Hi, PO 88213 received, thank you. Eleven lines match our quote Q-5521. Line 7 shows $4.10 each and the quoted price is $4.38. Could you send a revised PO, or confirm the quoted price by reply? The rest is picked and can ship tomorrow.\nLuis'},
+ {t:'8:31',from:'Kayla Dunn, Dunn Plumbing',subj:'tracking??',l:'status',
+  body:'where is the order from last wk, my guys are standing around',
+  did:['Found her open order, 60417, placed last Wednesday.','Checked with the carrier: out for delivery, due before noon.','Answered with the tracking link.'],
+  out:'sent',end:'Sent at 8:32.',
+  reply:'Hi Kayla, order 60417 is on the truck and due at your shop before noon today. The tracking link is below. If it hasn’t shown up by 12:30, reply here and this goes straight to a person.\nTern Industrial Supply'},
+ {t:'8:50',from:'Kessler Valve Co., Sales',subj:'Price increase effective January 1',att:'2027 price letter.pdf',l:'supplier',
+  body:'Dear valued distributor, due to rising material costs, list prices on our stainless ball valves will increase effective January 1. Please see the attached letter.',
+  did:['Read the letter: 6% on stainless ball valves, starting January 1.','Listed the 14 open quotes that include those valves and expire after that date.','Put the list on purchasing’s desk. Nothing was sent.'],
+  out:'held',who:'Elena',end:'On Elena’s desk with the 14 quotes.',
+  note:'No reply needed. Elena had the list of affected quotes in front of her before she’d finished reading the letter, and repriced nine of them before lunch.'},
+ {t:'9:12',from:'Westbrook HVAC, Accounts payable',subj:'Payment remittance',att:'Remit 1202.pdf',l:'money',
+  body:'Payment sent via ACH. Detail attached.',
+  did:['Read the remittance: $18,240.16 across four invoices.','Matched all four in the books. Three are paid in full.','Invoice 77102 came in $112.00 short. They left off the freight line.'],
+  out:'held',who:'the bookkeeper',end:'On the bookkeeper’s desk with the short payment marked.',
+  reply:'Hi, thank you, payment received and applied. One note: invoice 77102 came in $112.00 short, which is the freight line. Could you include it with your next run? A copy of the invoice is attached.\nAccounts receivable, Tern Industrial Supply'}
+]}
+};
+
+var pile=$('pile'),reader=$('reader'),timers=[],cur='ins',sel=0,played={},narrow=matchMedia('(max-width:900px)');
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function stamp(key){var s=el('span','stamp',L[key][0]);if(L[key][1]!=='violet')s.dataset.c=L[key][1];return s}
+function outText(p){return p.out==='sent'?'Answered':p.out==='junk'?'Free':'On '+(p.who==='the bookkeeper'?'a':p.who+'’s')+' desk'}
+
+function tally(n){
+  var ps=O[cur].pieces.slice(0,n),s=0,h=0,j=0;
+  ps.forEach(function(p){if(p.out==='sent')s++;else if(p.out==='junk')j++;else h++});
+  $('n-in').textContent=n;$('n-sent').textContent=s;$('n-held').textContent=h;$('n-junk').textContent=j;
+  $('n-post').textContent='$'+((s+h)*0.6).toFixed(2);
+  if(n>0)$('clock').textContent=ps[n-1].t+' a.m.';
+}
+function show(i,focus){
+  sel=i;var p=O[cur].pieces[i];
+  [].forEach.call(pile.querySelectorAll('.piece'),function(li,k){li.classList.toggle('on',k===i);li.firstChild.setAttribute('aria-current',k===i?'true':'false')});
+  reader.textContent='';
+  var head=el('div','r-head');head.appendChild(stamp(p.l));head.appendChild(el('span','r-meta',p.t+' a.m. · from '+p.from));reader.appendChild(head);
+  reader.appendChild(el('h3','r-subj',p.subj));
+  if(p.att){var a=el('span','r-att');a.innerHTML='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11 4.5v6.2a3 3 0 0 1-6 0V4a2 2 0 0 1 4 0v6.4a1 1 0 0 1-2 0V5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>';a.appendChild(document.createTextNode(p.att));reader.appendChild(a)}
+  reader.appendChild(el('div','r-body',p.body));
+  reader.appendChild(el('h4','r-h','What Mailroom did'));
+  var ul=el('ul','r-did');p.did.forEach(function(x){ul.appendChild(el('li',null,x))});reader.appendChild(ul);
+  if(p.reply){reader.appendChild(el('h4','r-h',p.out==='sent'?'The reply it sent':'The reply it drafted'));reader.appendChild(el('div','r-reply',p.reply))}
+  if(p.note){reader.appendChild(el('h4','r-h','What happened next'));reader.appendChild(el('div','r-note',p.note))}
+  var end=el('div','r-end');var st=el('span','stamp',p.out==='sent'?'Sent':p.out==='junk'?'Filed':'Held for a person');st.dataset.c=p.out==='sent'?'green':p.out==='junk'?'grey':'violet';if(p.out==='held')delete st.dataset.c;
+  end.appendChild(st);end.appendChild(el('span',null,p.end));reader.appendChild(end);
+  place();
+}
+function place(){
+  var desk=document.querySelector('.desk-body');
+  if(narrow.matches){var li=pile.querySelectorAll('.piece')[sel];if(li&&li.nextSibling!==reader)li.after(reader)}
+  else if(reader.parentNode!==desk)desk.appendChild(reader);
+}
+function build(key,animate){
+  timers.forEach(clearTimeout);timers=[];cur=key;
+  if(reader.parentNode===pile)document.querySelector('.desk-body').appendChild(reader);
+  pile.textContent='';$('office-name').textContent=O[key].name;
+  O[key].pieces.forEach(function(p,i){
+    var li=el('li','piece'),b=el('button');b.type='button';
+    b.appendChild(el('span','p-time',p.t));b.appendChild(el('span','p-from',p.from));
+    var tag=el('span','p-tag');tag.appendChild(el('span','wait','Sorting…'));tag.appendChild(stamp(p.l));tag.appendChild(el('span','p-out',outText(p)));b.appendChild(tag);
+    b.appendChild(el('span','p-subj',p.subj));
+    b.addEventListener('click',function(){show(i)});
+    li.appendChild(b);pile.appendChild(li);
   });
+  var lis=pile.querySelectorAll('.piece'),n=lis.length;
+  if(!animate||reduce){[].forEach.call(lis,function(li){li.classList.add('in','stamped')});tally(n);show(0);return}
+  tally(0);show(0);
+  var gap=played[key]?260:680;played[key]=1;
+  [].forEach.call(lis,function(li,i){
+    timers.push(setTimeout(function(){li.classList.add('in')},i*gap+80));
+    timers.push(setTimeout(function(){li.classList.add('stamped');tally(i+1)},i*gap+80+Math.min(520,gap*.65)));
+  });
+}
+var tabs=[].slice.call(document.querySelectorAll('.tab'));
+function pick(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1});pile.setAttribute('aria-labelledby',t.id);build(t.dataset.o,true)}
+tabs.forEach(function(t,i){
+  t.addEventListener('click',function(){pick(t)});
+  t.addEventListener('keydown',function(e){var k=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!k)return;e.preventDefault();var n=tabs[(i+k+tabs.length)%tabs.length];n.focus();pick(n)});
+});
+narrow.addEventListener('change',place);
+build('ins',false);
+[].forEach.call(pile.querySelectorAll('.piece'),function(li){li.classList.remove('in','stamped')});tally(0);
+var started=false;
+function start(){if(started)return;started=true;build('ins',true)}
+if('IntersectionObserver' in window&&!reduce){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){start();io.disconnect()}})},{threshold:.25});io.observe($('desk'));
+}else start();
+
+/* settle on scroll */
+var rises=[].slice.call(document.querySelectorAll('.rise'));
+if('IntersectionObserver' in window&&!reduce){
+  var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('seen');ro.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  rises.forEach(function(r){ro.observe(r)});
+}else rises.forEach(function(r){r.classList.add('seen')});
+
+/* enlarge screens */
+var lb=$('lb');
+[].forEach.call(document.querySelectorAll('.shot'),function(b){
+  b.setAttribute('aria-label','Enlarge: '+b.querySelector('img').alt);
+  b.addEventListener('click',function(){$('lb-img').src=b.dataset.full;$('lb-img').alt=b.querySelector('img').alt;$('lb-cap').innerHTML=b.dataset.cap;if(lb.showModal)lb.showModal();else window.open(b.dataset.full)});
+});
+$('lb-x').addEventListener('click',function(){lb.close()});
+lb.addEventListener('click',function(e){if(e.target===lb)lb.close()});
+
+/* the letter */
+var form=$('form');
+form.addEventListener('submit',function(e){
+  e.preventDefault();
+  var note=$('form-note'),v=function(n){return (form.elements[n].value||'').trim()};
+  if(form.elements.botcheck.checked)return;
+  if(!v('name')||!v('office')||!/^\S+@\S+\.\S+$/.test(v('email'))){note.textContent='Please add your name, your office and an email address we can answer.';note.className='err';return}
+  var btn=$('send');btn.disabled=true;btn.textContent='Sending…';
+  var body='Office: '+v('office')+'\nMail a day: '+(v('volume')||'not given')+'\n\n'+(v('message')||'(no note)');
+  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+    body:JSON.stringify({access_key:'c3cd3264-8d14-478c-ba2a-afb3df8e7b03',subject:'Mailroom: '+v('office'),from_name:'Mailroom site',name:v('name'),email:v('email'),message:body})})
+  .then(function(r){return r.json()}).then(function(j){
+    if(!j.success)throw new Error();
+    var box=$('letter');form.remove();
+    var d=el('div','done');d.setAttribute('role','status');d.appendChild(el('span','stamp','Received'));d.appendChild(el('h3',null,'Your letter is in.'));d.appendChild(el('p',null,'Myles will answer within one business day with a date to start the count.'));box.appendChild(d);
+  }).catch(function(){btn.disabled=false;btn.textContent='Send it';note.className='err';note.innerHTML='That didn’t go through. Please email <a href="mailto:myles@mlpconsults.com">myles@mlpconsults.com</a> instead.'});
+});
 })();
 </script>
-
-<!-- HubSpot: captures contact form submissions into the CRM -->
-<script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/247871007.js"></script>
 </body>
 </html>
