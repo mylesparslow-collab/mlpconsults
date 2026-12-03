@@ -93,28 +93,21 @@ h1 em{color:var(--clay);font-weight:400}
 .proof{margin-top:clamp(36px,4vw,56px);padding-top:22px;border-top:1px solid var(--rule);max-width:36em;color:var(--ink-2)}
 .proof b{color:var(--ink);font-weight:600}
 
-/* ledger estimator */
-.ledger{background:var(--paper-2);border:1px solid var(--rule);padding:clamp(22px,2.6vw,36px);position:relative}
-.ledger h2{font:500 var(--t-mid)/1.15 var(--serif);letter-spacing:-.01em}
-.ledger .sub{color:var(--ink-2);font-size:var(--t-ui);margin:8px 0 22px}
-.ctl{display:grid;grid-template-columns:1fr auto;gap:2px 12px;margin-bottom:16px;align-items:baseline}
-.ctl label{font-size:var(--t-ui);font-weight:600}
-.ctl output{font:500 1.15rem var(--serif);font-variant-numeric:tabular-nums;min-width:4.5ch;text-align:right}
-.ctl input[type=range]{grid-column:1/-1;width:100%;margin-top:6px}
-input[type=range]{-webkit-appearance:none;appearance:none;background:transparent;height:24px;cursor:pointer}
-input[type=range]::-webkit-slider-runnable-track{height:2px;background:var(--ink)}
-input[type=range]::-moz-range-track{height:2px;background:var(--ink)}
-input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:var(--paper);border:2px solid var(--ink);margin-top:-9px;transition:transform .2s}
-input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--paper);border:2px solid var(--ink)}
-input[type=range]:hover::-webkit-slider-thumb{transform:scale(1.15)}
-.res{margin-top:22px;padding-top:20px;border-top:1px solid var(--ink)}
+/* before / after */
+.ba{background:var(--paper-2);border:1px solid var(--rule);padding:clamp(22px,2.6vw,36px)}
+.ba h2{font:500 var(--t-mid)/1.15 var(--serif);letter-spacing:-.01em}
+.ba .sub{color:var(--ink-2);font-size:var(--t-ui);margin:8px 0 22px}
+.ba .cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2vw,28px)}
+.ba h3{font:italic 400 1.15rem var(--serif);color:var(--ink-2);padding-bottom:8px;border-bottom:1px solid var(--rule);margin-bottom:10px}
+.ba .after h3{color:var(--clay);border-color:var(--clay)}
+.ba ol{list-style:none;padding:0;counter-reset:b}
+.ba li{counter-increment:b;font-size:.9375rem;line-height:1.45;padding:8px 0 8px 26px;position:relative;color:var(--ink-2)}
+.ba li::before{content:counter(b);position:absolute;left:0;top:8px;font:italic 400 .95rem var(--serif);color:var(--ink-2)}
+.ba .after li{color:var(--ink)}.ba .after li::before{color:var(--clay)}
+.res{margin-top:22px;padding-top:18px;border-top:1px solid var(--ink)}
 .res .lbl{font-size:var(--t-ui);color:var(--ink-2)}
-.big{font:400 clamp(2.6rem,4.4vw,4rem)/1 var(--serif);letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:4px 0 14px}
-.res2{display:grid;grid-template-columns:1fr 1fr;gap:18px;border-top:1px solid var(--rule);padding-top:14px}
-.res2 .n{font:500 1.5rem/1.1 var(--serif);font-variant-numeric:tabular-nums}
-.res2 .lbl{display:block;margin-top:2px}
-.formula{margin-top:16px;font-size:.8125rem;color:var(--ink-2);line-height:1.5}
-.ledger .btn{margin-top:18px;width:100%;justify-content:center}
+.big{font:400 clamp(3.4rem,6vw,5.4rem)/1 var(--serif);letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:var(--clay);margin-bottom:4px}
+.ba .btn{margin-top:20px;width:100%;justify-content:center}
 
 /* sections */
 section{position:relative}
@@ -265,6 +258,7 @@ footer .fine{margin-top:48px;padding-top:20px;border-top:1px solid rgba(239,233,
   footer nav{justify-content:flex-start}
 }
 @media(max-width:820px){
+  .ba .cols{grid-template-columns:1fr}
   .mast nav,.mast .btn.hd{display:none}
   .menu-btn{display:block}
   .mast.open nav{display:flex;position:absolute;left:0;right:0;top:68px;background:var(--paper);flex-direction:column;gap:0;padding:8px var(--gut) 20px;border-bottom:1px solid var(--rule)}
@@ -317,26 +311,36 @@ footer .fine{margin-top:48px;padding-top:20px;border-top:1px solid rgba(239,233,
         <a class="btn" href="#contact" data-interest="Operating review">Start with an operating review</a>
         <a class="btn ghost" href="#practice">See what is covered</a>
       </div>
-      <p class="proof"><b>A conflict-waiver workflow built for a large law firm cut turnaround by 90%.</b> It’s the kind of change a good review finds: one slow, repeated handoff, rebuilt so the people who used to push it along can do work only they can do.</p>
     </div>
 
-    <aside class="ledger" aria-labelledby="lg-h">
-      <h2 id="lg-h">What the retyping costs you</h2>
-      <p class="sub">Move the sliders to match a process in your firm. The figures are yours; the arithmetic is below.</p>
-      <div class="ctl"><label for="p">People who touch the process</label><output id="p-o" for="p">25</output><input id="p" type="range" min="3" max="250" value="25"></div>
-      <div class="ctl"><label for="h">Hours each, per week, re-entering, chasing and reformatting</label><output id="h-o" for="h">3</output><input id="h" type="range" min="1" max="15" step=".5" value="3"></div>
-      <div class="ctl"><label for="r">Loaded cost of an hour</label><output id="r-o" for="r">$85</output><input id="r" type="range" min="40" max="300" step="5" value="85"></div>
-      <div class="ctl"><label for="s">Share you’d want back</label><output id="s-o" for="s">40%</output><input id="s" type="range" min="10" max="80" step="5" value="40"></div>
-      <div class="res" aria-live="polite">
-        <span class="lbl">That process costs you each year</span>
-        <div class="big" id="cost">$306,000</div>
-        <div class="res2">
-          <div><span class="n" id="back">$122,400</span><span class="lbl">returned a year at your share</span></div>
-          <div><span class="n" id="pay">about 3 months</span><span class="lbl">to repay a $28,000 implementation</span></div>
+    <aside class="ba" aria-labelledby="ba-h">
+      <h2 id="ba-h">One handoff, before and after</h2>
+      <p class="sub">A conflict-waiver request at a large law firm.</p>
+      <div class="cols">
+        <div class="col">
+          <h3>Before</h3>
+          <ol>
+            <li>The request arrives as an email.</li>
+            <li>Someone re-types it into the conflicts system.</li>
+            <li>A second person drafts the waiver from an old precedent.</li>
+            <li>It waits in an inbox for approval, then gets chased.</li>
+          </ol>
+        </div>
+        <div class="col after">
+          <h3>After</h3>
+          <ol>
+            <li>The request arrives as one form.</li>
+            <li>The check and the draft fill themselves from it.</li>
+            <li>The reviewer sees the draft and its sources together.</li>
+            <li>One approval. It goes out and is logged.</li>
+          </ol>
         </div>
       </div>
-      <p class="formula">People × hours × 48 working weeks × hourly cost. Hours returned a year at your share: <span id="hrs">1,440</span>.</p>
-      <a class="btn" href="#contact" data-interest="Operating review">Measure it properly: $7,500</a>
+      <div class="res">
+        <div class="big">90%</div>
+        <span class="lbl">shorter turnaround, from request to signed waiver.</span>
+      </div>
+      <a class="btn" href="#contact" data-interest="Operating review">Find your version: $7,500</a>
     </aside>
   </div>
 </section>
@@ -615,35 +619,9 @@ footer .fine{margin-top:48px;padding-top:20px;border-top:1px solid rgba(239,233,
     $$('.rv').forEach(function(el){io.observe(el)});
   }else{$$('.rv').forEach(function(el){el.classList.add('in')})}
 
-  // ledger
-  var P=$('#p'),H=$('#h'),R=$('#r'),S=$('#s');
-  var fmt=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
-  var shown={cost:0,back:0},raf;
-  function calc(){
-    var people=+P.value,hrs=+H.value,rate=+R.value,share=+S.value/100;
-    var cost=people*hrs*48*rate,back=cost*share,hours=people*hrs*48*share;
-    $('#p-o').textContent=people;$('#h-o').textContent=hrs;$('#r-o').textContent='$'+rate;$('#s-o').textContent=Math.round(share*100)+'%';
-    $('#hrs').textContent=Math.round(hours).toLocaleString('en-US');
-    var months=28000/(back/12),txt;
-    if(months<1)txt='under a month';else if(months>36)txt='over three years';else txt='about '+Math.round(months)+(Math.round(months)===1?' month':' months');
-    $('#pay').textContent=txt;
-    var from={cost:shown.cost,back:shown.back},t0=performance.now(),reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
-    cancelAnimationFrame(raf);
-    if(reduce){shown={cost:cost,back:back};$('#cost').textContent=fmt(cost);$('#back').textContent=fmt(back);return}
-    (function step(now){
-      var k=Math.min(1,(now-t0)/380),e=1-Math.pow(1-k,3);
-      shown.cost=from.cost+(cost-from.cost)*e;shown.back=from.back+(back-from.back)*e;
-      $('#cost').textContent=fmt(shown.cost);$('#back').textContent=fmt(shown.back);
-      if(k<1)raf=requestAnimationFrame(step);
-    })(t0);
-  }
-  [P,H,R,S].forEach(function(i){i.addEventListener('input',calc)});
-  shown={cost:25*3*48*85,back:25*3*48*85*.4};calc();
-
   // interest links prefill the form
   $$('[data-interest]').forEach(function(a){a.addEventListener('click',function(){var s=$('#f-int'),v=a.getAttribute('data-interest');for(var i=0;i<s.options.length;i++)if(s.options[i].text===v)s.selectedIndex=i})});
 
-  // open the work item named in the URL hash
   // screenshots
   var dlg=$('#dlg');
   $$('.shot').forEach(function(b){b.addEventListener('click',function(){
