@@ -13,12 +13,12 @@
 <meta property="og:image" content="/assets/quorum/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/quorum/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/assets/quorum/newsreader-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/quorum/albert-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/quorum/bodoni-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/quorum/franklin-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:"Newsreader";font-style:normal;font-weight:300 700;font-display:swap;src:url(/assets/quorum/newsreader-normal.woff2) format("woff2")}
-@font-face{font-family:"Newsreader";font-style:italic;font-weight:300 700;font-display:swap;src:url(/assets/quorum/newsreader-italic.woff2) format("woff2")}
-@font-face{font-family:"Albert Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/quorum/albert-normal.woff2) format("woff2")}
+@font-face{font-family:"Bodoni Moda";font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/quorum/bodoni-normal.woff2) format("woff2")}
+@font-face{font-family:"Bodoni Moda";font-style:italic;font-weight:400 700;font-display:swap;src:url(/assets/quorum/bodoni-italic.woff2) format("woff2")}
+@font-face{font-family:"Libre Franklin";font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/quorum/franklin-normal.woff2) format("woff2")}
 
 :root{
   --paper:#f2eee5;      /* page ground */
@@ -32,15 +32,15 @@
   --bone-2:#b9c3b8;     /* secondary on forest, 6.3:1 */
   --clay:#a8471f;       /* the one accent, 5.2:1 on paper */
   --clay-lt:#e08a62;    /* accent on forest */
-  --serif:"Newsreader",Georgia,"Times New Roman",serif;
-  --sans:"Albert Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Bodoni Moda","Bodoni 72",Didot,Georgia,serif;
+  --sans:"Libre Franklin","Franklin Gothic Medium",system-ui,-apple-system,"Segoe UI",sans-serif;
   --gut:clamp(20px,4.4vw,64px);
   --ease:cubic-bezier(.19,1,.22,1);
   /* four sizes, far apart */
   --t-ui:.875rem;
   --t-body:1.0625rem;
   --t-mid:clamp(1.5rem,2.3vw,2.1rem);
-  --t-display:clamp(2.7rem,6.6vw,6.4rem);
+  --t-display:clamp(2.6rem,6.2vw,6rem);
 }
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -108,6 +108,22 @@ h1 em{color:var(--clay);font-weight:400}
 .res .lbl{font-size:var(--t-ui);color:var(--ink-2)}
 .big{font:400 clamp(3.4rem,6vw,5.4rem)/1 var(--serif);letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:var(--clay);margin-bottom:4px}
 .ba .btn{margin-top:20px;width:100%;justify-content:center}
+
+
+/* photographs */
+.plate{margin:0}
+.plate img{width:100%;height:auto;display:block;filter:grayscale(1) contrast(1.06);background:var(--paper-2)}
+.plate figcaption{margin-top:12px;font-size:.8125rem;line-height:1.5;color:var(--ink-2);max-width:42em}
+.plate figcaption b{color:var(--ink);font-weight:600}
+.hero .plate .fr{overflow:hidden}
+.hero .plate img{aspect-ratio:1/1;object-fit:cover;transform:scale(1.2);transform-origin:50% 60%}
+.pair{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:start}
+.pair .plate img{aspect-ratio:4/5;object-fit:cover;object-position:35% 50%}
+.band{padding:0 0 clamp(64px,9vw,128px)}
+.band .plate{max-width:1360px;margin:0 auto;padding:0 var(--gut)}
+.band .plate .fr{overflow:hidden}
+.band .plate img{aspect-ratio:21/9;object-fit:cover;object-position:50% 55%;transform:scale(1.14)}
+.ba h3.t{font:500 var(--t-mid)/1.15 var(--serif)}
 
 /* sections */
 section{position:relative}
@@ -234,6 +250,7 @@ footer .grid p{color:var(--bone-2);margin-top:12px;max-width:26em;font-size:var(
 footer nav{display:flex;gap:28px;flex-wrap:wrap;justify-content:flex-end;font-size:var(--t-ui);align-self:end}
 footer nav a{text-decoration:none}
 footer nav a:hover{text-decoration:underline}
+footer .fine a{color:inherit}
 footer .fine{margin-top:48px;padding-top:20px;border-top:1px solid rgba(239,233,220,.2);font-size:.8125rem;color:var(--bone-2)}
 
 /* reveal */
@@ -242,6 +259,9 @@ footer .fine{margin-top:48px;padding-top:20px;border-top:1px solid rgba(239,233,
 .no-js .rv,.no-js .line>span{opacity:1;transform:none;animation:none}
 
 @media(max-width:1020px){
+  .pair{grid-template-columns:1fr}
+  .pair .plate img{aspect-ratio:4/3}
+  .band .plate img{aspect-ratio:3/2}
   .hero .grid,.contact .grid,footer .grid,.who{grid-template-columns:1fr}
   .sec-h,.idx li,.case,.work summary{grid-template-columns:1fr;gap:12px}
   .idx .two{grid-template-columns:1fr}
@@ -313,9 +333,34 @@ footer .fine{margin-top:48px;padding-top:20px;border-top:1px solid rgba(239,233,
       </div>
     </div>
 
-    <aside class="ba" aria-labelledby="ba-h">
-      <h2 id="ba-h">One handoff, before and after</h2>
-      <p class="sub">A conflict-waiver request at a large law firm.</p>
+    <figure class="plate">
+      <div class="fr"><img src="/assets/quorum/photo/drafting-room.jpg" alt="A long drafting room of architects bent over worktables under rows of pendant lamps" width="1024" height="751" fetchpriority="high"></div>
+      <figcaption><b>Every firm has had a room like this.</b> Architects’ drafting room, Washington, D.C., 1936. Library of Congress.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap"><b>Built for firms in</b><span>Law</span><span>Accounting and tax</span><span>Wealth advisory</span><span>Architecture and engineering</span><span>Medical groups</span><span>Real estate</span><span>Construction and trades</span><span>Distribution</span></div>
+</div>
+
+
+<section class="sec handoff" id="handoff">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <div class="no">i. A handoff, rebuilt</div>
+      <div>
+        <h2 class="d">The same request, <em>ninety percent</em> sooner.</h2>
+        <p class="intro">A conflict-waiver request at a large law firm, before and after Quorum’s way of working. The people did not change. The path did.</p>
+      </div>
+    </div>
+    <div class="pair rv">
+      <figure class="plate tall">
+        <img src="/assets/quorum/photo/accounting-office.jpg" alt="Two men reviewing a ledger at desks in a wood-paneled accounting department" width="1024" height="802" loading="lazy">
+        <figcaption>Office accounting department, Astoria, Long Island, 1956. Gottscho-Schleisner, Library of Congress.</figcaption>
+      </figure>
+      <aside class="ba" aria-labelledby="ba-h">
+      <h3 class="t" id="ba-h">One handoff, before and after</h3><p class="sub">A conflict-waiver request at a large law firm.</p>
       <div class="cols">
         <div class="col">
           <h3>Before</h3>
@@ -342,17 +387,14 @@ footer .fine{margin-top:48px;padding-top:20px;border-top:1px solid rgba(239,233,
       </div>
       <a class="btn" href="#contact" data-interest="Operating review">Find your version: $7,500</a>
     </aside>
+    </div>
   </div>
 </section>
-
-<div class="strip">
-  <div class="wrap"><b>Built for firms in</b><span>Law</span><span>Accounting and tax</span><span>Wealth advisory</span><span>Architecture and engineering</span><span>Medical groups</span><span>Real estate</span><span>Construction and trades</span><span>Distribution</span></div>
-</div>
 
 <section class="sec" id="practice">
   <div class="wrap">
     <div class="sec-h rv">
-      <div class="no">i. The practice</div>
+      <div class="no">ii. The practice</div>
       <div>
         <h2 class="d">Six places the hours <em>quietly</em> disappear.</h2>
         <p class="intro">Established firms rarely have a technology problem. They have a few dozen handoffs that were set up when the firm was half the size and have been carried by good people ever since. These are the ones that come up first.</p>
@@ -405,10 +447,18 @@ footer .fine{margin-top:48px;padding-top:20px;border-top:1px solid rgba(239,233,
   </div>
 </section>
 
+
+<section class="band" aria-label="Photograph">
+  <figure class="plate wide">
+    <div class="fr"><img src="/assets/quorum/photo/accounting-room-1919.jpg" alt="A crowded accounting room with clerks at small tables and adding machines" width="1024" height="745" loading="lazy"></div>
+    <figcaption>The accounting department, American Red Cross, Paris, about 1919. Library of Congress.</figcaption>
+  </figure>
+</section>
+
 <section class="sec dark on-dark" id="engagements">
   <div class="wrap">
     <div class="sec-h rv">
-      <div class="no">ii. Engagements</div>
+      <div class="no">iii. Engagements</div>
       <div>
         <h2 class="d">Four ways to work together, <em>priced</em> before anything begins.</h2>
         <p class="intro">Every engagement has a written scope, a fixed fee and a named deliverable. Software costs are listed separately in the proposal, at what the vendor charges.</p>
@@ -455,7 +505,7 @@ footer .fine{margin-top:48px;padding-top:20px;border-top:1px solid rgba(239,233,
 <section class="sec" id="method">
   <div class="wrap">
     <div class="sec-h rv">
-      <div class="no">iii. Method</div>
+      <div class="no">iv. Method</div>
       <div>
         <h2 class="d">A review, a plan, a build, and a <em>handover</em> you can run.</h2>
       </div>
@@ -477,7 +527,7 @@ footer .fine{margin-top:48px;padding-top:20px;border-top:1px solid rgba(239,233,
 <section class="sec work" id="work" style="padding-top:0">
   <div class="wrap">
     <div class="sec-h rv">
-      <div class="no">iv. Selected work</div>
+      <div class="no">v. Selected work</div>
       <div>
         <h2 class="d">Systems in use, <em>shown</em> as they run.</h2>
         <p class="intro">Three engagements, described by what was needed and what now exists. Names are withheld; the screens are real.</p>
@@ -545,7 +595,7 @@ footer .fine{margin-top:48px;padding-top:20px;border-top:1px solid rgba(239,233,
       <figcaption>Myles Parslow, principal</figcaption>
     </figure>
     <div class="rv">
-      <div class="no" style="margin-bottom:26px;max-width:14em">v. The principal</div>
+      <div class="no" style="margin-bottom:26px;max-width:14em">vi. The principal</div>
       <h2>The person who scopes the work is the person who builds it.</h2>
       <p>I’m Myles Parslow. I studied philosophy at USC, in the Thematic Option program, which is where I learned to ask what a process is for before improving it. Since then I’ve built things: a fifteen-tool legal AI portfolio, conflict-checking software, a remodeling company’s office system, a brokerage’s agent workspace.</p>
       <p>My day work is in law-firm conflicts and risk, where a missed detail has consequences and nothing goes out unchecked. I lead AI implementation there. That habit shapes how Quorum works: the scope is written down, a person approves what leaves the building, and the handover is documented well enough for someone else to run.</p>
@@ -557,7 +607,7 @@ footer .fine{margin-top:48px;padding-top:20px;border-top:1px solid rgba(239,233,
 <section class="sec contact" id="contact">
   <div class="wrap grid">
     <div class="side rv">
-      <div class="no" style="font:italic 400 1.1rem var(--serif);color:var(--clay);margin-bottom:26px">vi. Correspondence</div>
+      <div class="no" style="font:italic 400 1.1rem var(--serif);color:var(--clay);margin-bottom:26px">vii. Correspondence</div>
       <h2 class="d">Tell me which process you’d fix first.</h2>
       <p>A few lines is enough. You’ll hear back from me, not from an assistant, within one business day, with either a time to talk or a question that sharpens the scope.</p>
       <div class="way">
@@ -593,7 +643,7 @@ footer .fine{margin-top:48px;padding-top:20px;border-top:1px solid rgba(239,233,
       <div><span class="word">Quorum<i>.</i></span><p>Operations and AI engagements for established firms.</p></div>
       <nav aria-label="Footer"><a href="#practice">Practice</a><a href="#engagements">Engagements</a><a href="#method">Method</a><a href="#work">Work</a><a href="#contact">Correspondence</a><a href="/privacy/">Privacy</a></nav>
     </div>
-    <p class="fine">© 2026 Quorum</p>
+    <p class="fine">© 2026 Quorum. Archival photographs from the Library of Congress Prints and Photographs Division, which records no known restrictions on publication: <a href="https://www.loc.gov/pictures/item/2017714859/">Architects’ drafting room</a> (Farm Security Administration / Office of War Information), <a href="https://www.loc.gov/pictures/item/2018728428/">Office accounting department</a> (Gottscho-Schleisner Collection), <a href="https://www.loc.gov/pictures/item/2017680671/">Accounting Department, American Red Cross</a>.</p>
   </div>
 </footer>
 
