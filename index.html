@@ -7,14 +7,14 @@
 <meta name="description" content="Doorbell runs the phone-and-paperwork side of shops, trades, restaurants and salons. Missed calls get a text back in seconds, invoices get chased, happy customers get asked for reviews. One flat monthly price.">
 <meta name="theme-color" content="#F6EFE1">
 <link rel="icon" href="/favicon.ico">
-<link rel="preload" href="/doorbell/fonts/BricolageGrotesque.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/doorbell/fonts/DMSans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/doorbell/fonts/YoungSerif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/doorbell/fonts/PublicSans.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:"Bricolage";src:url(/doorbell/fonts/BricolageGrotesque.woff2) format("woff2");font-weight:400 800;font-display:swap}
-@font-face{font-family:"DMSans";src:url(/doorbell/fonts/DMSans.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"YoungSerif";src:url(/doorbell/fonts/YoungSerif.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"PublicSans";src:url(/doorbell/fonts/PublicSans.woff2) format("woff2");font-weight:400 700;font-display:swap}
 :root{
   --paper:#F6EFE1; --paper2:#EDE3CF; --ink:#1C1A16; --tomato:#E5432A; --pine:#1D4B38; --cream:#FFF9EC;
-  --display:"Bricolage","Arial Black",system-ui,sans-serif; --body:"DMSans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --display:"YoungSerif",Georgia,serif; --body:"PublicSans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --out:cubic-bezier(.19,1,.22,1); --gut:clamp(20px,4vw,56px);
 }
 *{box-sizing:border-box;margin:0}
@@ -26,7 +26,7 @@ a{color:inherit}
 .skip:focus{left:8px}
 :focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:6px}
 .wrap{max-width:1240px;margin:0 auto;padding:0 var(--gut)}
-h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.035em;line-height:.95;font-variation-settings:"opsz" 96}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:-.025em;line-height:1}
 h1{font-size:clamp(46px,7.2vw,108px)}
 h2{font-size:clamp(38px,6vw,88px)}
 h3{font-size:clamp(24px,2.4vw,32px);letter-spacing:-.02em;line-height:1.05}
@@ -43,7 +43,7 @@ h3{font-size:clamp(24px,2.4vw,32px);letter-spacing:-.02em;line-height:1.05}
 /* top bar */
 .bar{position:sticky;top:0;z-index:40;background:var(--paper);border-bottom:2px solid var(--ink)}
 .bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 28px/1 var(--display);letter-spacing:-.04em}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 28px/1 var(--display);letter-spacing:-.02em}
 .logo svg{width:32px;height:32px}
 .bar nav{display:flex;gap:26px;font-weight:700;font-size:16px}
 .bar nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
@@ -66,7 +66,7 @@ h3{font-size:clamp(24px,2.4vw,32px);letter-spacing:-.02em;line-height:1.05}
 .screen{background:var(--cream);border-radius:34px;height:560px;overflow:hidden;display:flex;flex-direction:column;position:relative}
 .sbar{display:flex;justify-content:space-between;padding:14px 22px 6px;font:700 13px var(--body)}
 .who{padding:8px 18px 12px;border-bottom:2px solid var(--paper2);display:flex;align-items:center;gap:10px}
-.av{width:38px;height:38px;border-radius:50%;background:var(--pine);color:var(--cream);display:grid;place-items:center;font:800 16px var(--display)}
+.av{width:38px;height:38px;border-radius:50%;background:var(--pine);color:var(--cream);display:grid;place-items:center;font:400 16px var(--display)}
 .who b{display:block;font-size:15px;line-height:1.2}.who small{font-size:12.5px;opacity:.7}
 .thread{flex:1;padding:14px;display:flex;flex-direction:column;gap:9px;overflow:hidden;justify-content:flex-end}
 .js .msg{opacity:0;transform:translateY(10px)}
@@ -84,7 +84,7 @@ h3{font-size:clamp(24px,2.4vw,32px);letter-spacing:-.02em;line-height:1.05}
 .ring h3{font-size:30px}
 .ring p{opacity:.75;font-size:16px}
 .ring .miss{background:var(--tomato);padding:8px 16px;border-radius:99px;font-weight:700;font-size:15px;margin-top:8px}
-.bell{display:inline-flex;align-items:center;gap:12px;font:800 20px var(--display);letter-spacing:-.02em;background:var(--tomato);color:#fff;border:2px solid var(--ink);padding:14px 24px 14px 16px;border-radius:99px;cursor:pointer;transition:transform .3s var(--out)}
+.bell{display:inline-flex;align-items:center;gap:12px;font:400 20px var(--display);letter-spacing:-.02em;background:var(--tomato);color:#fff;border:2px solid var(--ink);padding:14px 24px 14px 16px;border-radius:99px;cursor:pointer;transition:transform .3s var(--out)}
 .bell:hover{transform:translateY(-3px)}
 .bell:active{transform:translateY(1px)}
 .bell svg{width:30px;height:30px}
@@ -105,7 +105,7 @@ h3{font-size:clamp(24px,2.4vw,32px);letter-spacing:-.02em;line-height:1.05}
 .slips{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .slip{background:var(--cream);color:var(--ink);border-radius:26px;padding:30px 28px 32px;display:flex;flex-direction:column;gap:14px;border:2px solid var(--ink);transition:transform .5s var(--out)}
 .slip:hover{transform:translateY(-6px)}
-.slip .n{font:800 64px/1 var(--display);letter-spacing:-.05em;color:var(--tomato)}
+.slip .n{font:400 64px/1 var(--display);letter-spacing:-.02em;color:var(--tomato)}
 .slip p{font-size:17px}
 .slip .fix{margin-top:auto;padding-top:14px;border-top:2px solid var(--paper2);font-weight:700;font-size:16px}
 @media(max-width:900px){.slips{grid-template-columns:1fr}}
@@ -116,13 +116,17 @@ h3{font-size:clamp(24px,2.4vw,32px);letter-spacing:-.02em;line-height:1.05}
 .card{background:var(--cream);color:var(--ink);border-radius:30px;padding:clamp(24px,3.4vw,44px);border:2px solid var(--cream)}
 .field{margin-bottom:26px}
 .field label{display:flex;justify-content:space-between;font-weight:700;font-size:17px;margin-bottom:12px;gap:14px}
-.field output{font:800 22px/1 var(--display);color:var(--tomato);white-space:nowrap}
+.field output{font:400 22px/1 var(--display);color:var(--tomato);white-space:nowrap}
 input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:12px;border-radius:99px;background:var(--paper2);border:2px solid var(--ink);outline-offset:6px}
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:32px;border-radius:50%;background:var(--tomato);border:3px solid var(--ink);cursor:grab}
 input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--tomato);border:3px solid var(--ink);cursor:grab}
-.result{border-top:2px solid var(--ink);padding-top:22px}
+.rows{list-style:none;padding:0;margin:22px 0 26px}
+.rows li{display:flex;justify-content:space-between;gap:18px;padding:14px 0;border-top:2px solid var(--paper2);font-size:17px}
+.rows li:last-child{border-bottom:2px solid var(--ink);font-weight:700}
+.rows b{font:400 22px/1.2 var(--display);white-space:nowrap;text-align:right}
+.result{padding-top:22px}
 .result small{display:block;font-weight:700;font-size:16px;margin-bottom:6px}
-.result .big{font:800 clamp(54px,7vw,92px)/.95 var(--display);letter-spacing:-.045em;color:var(--tomato)}
+.result .big{font:400 clamp(54px,7vw,92px)/.95 var(--display);letter-spacing:-.02em;color:var(--tomato)}
 .result p{margin-top:12px;font-size:16px}
 @media(max-width:900px){.math{grid-template-columns:1fr}}
 
@@ -131,7 +135,7 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
 .plan{border:2px solid var(--ink);border-radius:30px;padding:32px 30px;display:flex;flex-direction:column;gap:18px;background:var(--cream)}
 .plan.pick{background:var(--ink);color:var(--cream)}
 .plan .tag{align-self:flex-start;font-size:14px}
-.plan .price{font:800 clamp(56px,6vw,84px)/.9 var(--display);letter-spacing:-.05em}
+.plan .price{font:400 clamp(56px,6vw,84px)/.9 var(--display);letter-spacing:-.02em}
 .plan .price span{font:600 20px var(--body);letter-spacing:0;margin-left:4px;opacity:.7}
 .plan ul{list-style:none;padding:0;display:grid;gap:11px;font-size:17px}
 .plan li{padding-left:30px;position:relative}
@@ -141,9 +145,9 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
 .plan.pick .btn{background:var(--cream);color:var(--ink);border-color:var(--cream)}
 .sub{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
 .strip{border:2px solid var(--ink);border-radius:26px;padding:26px 30px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:var(--paper)}
-.strip b{font:800 28px/1.05 var(--display);letter-spacing:-.03em;display:block;margin-bottom:6px}
+.strip b{font:400 28px/1.05 var(--display);letter-spacing:-.02em;display:block;margin-bottom:6px}
 .strip p{font-size:16.5px;max-width:26em}
-.strip .p{font:800 38px/1 var(--display);letter-spacing:-.04em}
+.strip .p{font:400 38px/1 var(--display);letter-spacing:-.02em}
 .promise{margin-top:28px;font-weight:700;font-size:17px;text-align:center}
 @media(max-width:900px){.plans,.sub{grid-template-columns:1fr}}
 
@@ -153,7 +157,7 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
 .shot:hover{transform:translateY(-6px)}
 .shot img{width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;background:#E9EAE6}
 .shot span{display:block;padding:16px 18px 18px;font-size:15.5px;line-height:1.35}
-.shot b{display:block;font:800 21px/1.1 var(--display);letter-spacing:-.02em;margin-bottom:4px}
+.shot b{display:block;font:400 21px/1.1 var(--display);letter-spacing:-.02em;margin-bottom:4px}
 @media(max-width:900px){.sites{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.sites{grid-template-columns:1fr}}
 dialog{border:0;background:transparent;max-width:min(1200px,94vw);width:100%;padding:0;color:var(--cream);margin:auto}
@@ -165,7 +169,7 @@ dialog button,dialog a{font:700 16px var(--body);background:var(--cream);color:v
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,4vw,56px);counter-reset:s}
 .step{border-top:3px solid var(--cream);padding-top:22px}
-.step::before{counter-increment:s;content:counter(s);display:block;font:800 clamp(70px,8vw,120px)/.9 var(--display);letter-spacing:-.05em;margin-bottom:16px}
+.step::before{counter-increment:s;content:counter(s);display:block;font:400 clamp(70px,8vw,120px)/.9 var(--display);letter-spacing:-.02em;margin-bottom:16px}
 .step h3{margin-bottom:10px}
 .step p{font-size:17.5px}
 @media(max-width:900px){.steps{grid-template-columns:1fr}}
@@ -181,7 +185,7 @@ dialog button,dialog a{font:700 16px var(--body);background:var(--cream);color:v
 .faq{max-width:900px}
 details{border-top:2px solid var(--ink)}
 details:last-child{border-bottom:2px solid var(--ink)}
-summary{list-style:none;cursor:pointer;padding:24px 0;font:800 clamp(22px,2.6vw,32px)/1.1 var(--display);letter-spacing:-.025em;display:flex;justify-content:space-between;gap:20px;align-items:center}
+summary{list-style:none;cursor:pointer;padding:24px 0;font:400 clamp(22px,2.6vw,32px)/1.1 var(--display);letter-spacing:-.025em;display:flex;justify-content:space-between;gap:20px;align-items:center}
 summary::-webkit-details-marker{display:none}
 summary::after{content:"+";font-size:36px;line-height:1;transition:transform .4s var(--out)}
 details[open] summary::after{transform:rotate(45deg)}
@@ -191,7 +195,7 @@ details p{padding:0 0 26px;font-size:18px;max-width:38em}
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:start}
 .contact .lede{margin:22px 0 28px}
 .call{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
-.call a.num{font:800 clamp(34px,4.4vw,56px)/1 var(--display);letter-spacing:-.04em;text-decoration:none;border-bottom:4px solid var(--cream)}
+.call a.num{font:400 clamp(34px,4.4vw,56px)/1 var(--display);letter-spacing:-.02em;text-decoration:none;border-bottom:4px solid var(--cream)}
 form{background:var(--cream);color:var(--ink);border-radius:30px;padding:clamp(24px,3.4vw,44px);display:grid;gap:18px}
 form label{display:grid;gap:7px;font-weight:700;font-size:16px}
 form input,form textarea,form select{font:500 17px var(--body);padding:14px 16px;border-radius:14px;border:2px solid var(--ink);background:#fff;color:var(--ink);width:100%}
@@ -317,25 +321,20 @@ footer .logo{font-size:24px}
   <div class="wrap math">
     <div class="rv">
       <h2>What a missed call costs you.</h2>
-      <p class="lede">Slide these to match your week. It's your math, not ours, and it usually stings a little.</p>
+      <p class="lede">Here's the arithmetic for one ordinary week. It usually stings a little.</p>
     </div>
-    <div class="card rv">
-      <div class="field">
-        <label for="calls">Calls you miss in a week <output id="o1">6</output></label>
-        <input id="calls" type="range" min="1" max="30" value="6">
-      </div>
-      <div class="field">
-        <label for="job">What a typical job is worth <output id="o2">$400</output></label>
-        <input id="job" type="range" min="50" max="3000" step="50" value="400">
-      </div>
-      <div class="field">
-        <label for="share">Out of 10 callers, how many would have booked <output id="o3">3</output></label>
-        <input id="share" type="range" min="1" max="10" value="3">
-      </div>
-      <div class="result" aria-live="polite">
-        <small>Walking out the door every year</small>
-        <div class="big" id="total">$37,440</div>
-        <p id="vs">That's more than <b>20 years</b> of Doorbell's busiest plan.</p>
+    <div class="card rv receipt">
+      <h3>A normal week, written out</h3>
+      <ul class="rows">
+        <li><span>Calls you miss while you're on a job</span><b>6</b></li>
+        <li><span>What an average job is worth</span><b>$400</b></li>
+        <li><span>Callers who would have booked if someone answered</span><b>about 2 of them</b></li>
+        <li><span>Lost in a week</span><b>$800</b></li>
+      </ul>
+      <div class="result">
+        <small>Over a year</small>
+        <div class="big">$41,600</div>
+        <p>That's close to <b>12 years</b> of our most popular plan, walking out the door while you're working. Your numbers will differ. The shape of it won't.</p>
       </div>
     </div>
   </div>
@@ -519,18 +518,6 @@ footer .logo{font-size:24px}
     var st=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!ran){ran=true;setTimeout(play,900);st.disconnect()}},{threshold:.6});
     st.observe($('screen'));
   }else if(reduce){show()}
-
-  /* the math */
-  var c=$('calls'),j=$('job'),s=$('share');
-  function fmt(n){return '$'+Math.round(n).toLocaleString('en-US')}
-  function calc(){
-    var t=c.value*52*j.value*(s.value/10);
-    $('o1').textContent=c.value;$('o2').textContent=fmt(j.value);$('o3').textContent=s.value;
-    $('total').textContent=fmt(t);
-    var yrs=t/(299*12);
-    $('vs').innerHTML=yrs>=1?"That's more than <b>"+Math.floor(yrs)+(Math.floor(yrs)===1?" year":" years")+"</b> of Doorbell's most popular plan.":"For comparison, our most popular plan is <b>$3,588</b> a year.";
-  }
-  [c,j,s].forEach(function(e){e.addEventListener('input',calc)});calc();
 
   /* site previews */
   var dlg=$('dlg');
