@@ -136,6 +136,9 @@ h1 .ln{display:block}
 .go-line{margin:20px 0 0}
 .what a{text-underline-offset:3px}
 .also{margin-top:40px;display:grid;gap:22px}
+.also-line{margin:40px 0 0;font-size:17px}
+.also-all{margin-top:14px}
+.also-all .also{margin-top:22px}
 .also b{font-weight:600}
 .also p{margin:4px 0 0;color:var(--mut);font-size:15.5px}
 
