@@ -1,0 +1,31 @@
+# MLP Consulting
+
+> MLP Consulting (also written MLP Consults) builds websites, automated follow-up workflows and practical AI setups for owner-run small businesses. Founded and run by Myles Parslow in Irvine, California; serves Orange County and Southern California in person and businesses nationwide remotely.
+
+Contact: myles@mlpconsults.com · (518) 306-9403 · https://mlpconsults.com/#contact
+Every engagement starts with a free assessment: send your website and get back three things worth fixing, within one business day.
+
+## Services and prices
+
+- Quick Win, $500: one thing fixed and working inside a week (online booking, replies to new inquiries, a text back after a missed call, or review requests). About four hours of work. First-time clients pay after it works; credited toward a larger build.
+- Website and inquiry setup, from $2,000: up to eight pages, half to begin and half at launch. Or nothing down: $200 a month for the site and its care, 12-month minimum.
+- Connected workflows and AI, from $750: standard workflows such as a missed-call text-back from $750; AI assistants and custom work from $1,500.
+- AI assistant, $1,500 (optional upkeep $150 a month). After-hours phone line, $1,000.
+- Team AI setup, $750: ChatGPT, Claude or Grok set up for a team, with instructions, templates and a two-hour training session.
+- Managed workflows, $400 a month (up to three); Managed Plus, $750 a month (up to six).
+- Website care, $200 a month (hosting-only from $79). Custom apps from $3,000. Growth Plan, $1,000.
+- Every account is opened in the client's name; 30 days of fixes come with every build.
+
+## Pages
+
+- [Home](https://mlpconsults.com/): services, prices, example assessments, client work and contact form.
+- [How it works](https://mlpconsults.com/how-it-works/): the three steps of a project, what stays in the client's control, and common questions.
+- [Workflows](https://mlpconsults.com/workflows/): six workflows: new inquiry follow-up, quote follow-up, payment reminders, review requests, missed-call follow-up and a weekly owner summary.
+- [AI setup for Orange County businesses](https://mlpconsults.com/ai-setup/): team AI setup, data policy and training.
+- [ChatGPT help in Irvine](https://mlpconsults.com/chatgpt-help/): custom GPTs, projects, connectors and team setup.
+- [Claude help in Irvine](https://mlpconsults.com/claude-help/): Claude projects, skills, connectors and team setup.
+- [Referrals](https://mlpconsults.com/referrals/): 10% of upfront project fees and 5% of recurring fees for the first year, under a written agreement.
+
+## About Myles Parslow
+
+Myles Parslow studied philosophy at USC and has a background in law-firm conflicts and risk. His other work is at https://mylesparslow.com.
