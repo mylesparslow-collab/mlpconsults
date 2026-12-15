@@ -1,0 +1,25 @@
+{
+  "_note": "Edit the values marked TODO before a real run. Everything else has a working default.",
+
+  "offer_price_monthly": 149,
+  "offer_line": "No setup fee. Your domain, hosting and edits included. Cancel anytime.",
+
+  "preview_base_url": "https://preview.mlpconsults.com",
+  "stripe_payment_link": "TODO: https://buy.stripe.com/... (a Payment Link for the monthly plan)",
+  "cloudflare_analytics_token": "",
+
+  "contact_phone": "TODO: your business phone or text line",
+  "contact_email": "hello@mlpconsults.com",
+  "return_address": ["MLP Consulting", "TODO street", "Irvine, CA 92617"],
+
+  "cells": {
+    "A": {"label": "Owner-operators (workers' comp exempt)", "count": 100},
+    "B": {"label": "Shops with employees (workers' comp on file)", "count": 100}
+  },
+  "license_class": "C20",
+  "county": "ORANGE",
+  "seed": 20261215,
+
+  "exclude_name_contains": ["Brrr Air"],
+  "exclude_license_numbers": []
+}
