@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+/* 6x4 postcard with 0.125in bleed on every side = 6.25in x 4.25in. Keep text 0.25in inside the trim. */
+@font-face{font-family:'Bricolage';src:url('{{ font_dir }}/bricolage.woff2') format('woff2');font-weight:200 800}
+@font-face{font-family:'Public Sans';src:url('{{ font_dir }}/public-sans.woff2') format('woff2');font-weight:100 900}
+@page{size:6.25in 4.25in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0}
+.card{width:6.25in;height:4.25in;position:relative;overflow:hidden;page-break-after:always;font-family:'Public Sans',sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.card:last-child{page-break-after:auto}
+
+/* front */
+.front{background:{{ pal.bg }};color:{{ pal.ink }}}
+.front .copy{position:absolute;left:.4in;top:.42in;width:3.15in}
+.front .to{font-size:10.5pt;color:color-mix(in srgb,{{ pal.ink }} 65%,{{ pal.bg }});margin:0 0 .12in}
+.front h1{font-family:'Bricolage',serif;font-weight:650;font-size:27pt;line-height:1.02;margin:0;font-variation-settings:'opsz' 96}
+.front h1 em{font-style:normal;color:{{ pal.acc }}}
+.front .sub{font-size:10.5pt;line-height:1.4;margin:.16in 0 0;color:color-mix(in srgb,{{ pal.ink }} 72%,{{ pal.bg }})}
+.front .flip{position:absolute;left:.4in;bottom:.38in;font-size:10pt;font-weight:650;color:{{ pal.acc }}}
+.phone{position:absolute;right:.42in;top:.34in;width:1.92in;height:3.62in;border-radius:.26in;background:#141414;padding:.07in;box-shadow:0 .06in .16in rgba(0,0,0,.22)}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:.2in;display:block}
+
+/* back */
+.back{background:#fbfaf7;color:#161616}
+.back .left{position:absolute;left:.4in;top:.38in;width:2.6in;bottom:.36in;display:flex;flex-direction:column}
+.back h2{font-family:'Bricolage',serif;font-weight:650;font-size:15pt;line-height:1.08;margin:0}
+.back p{font-size:8.6pt;line-height:1.42;margin:.09in 0 0}
+.back .qrrow{display:flex;gap:.12in;align-items:center;margin-top:auto}
+.back .qrrow img{width:1.02in;height:1.02in;display:block}
+.back .qrrow div{font-size:8pt;line-height:1.35}
+.back .qrrow b{display:block;font-size:8.4pt;white-space:nowrap}.back .qrrow b.tok{font-size:13pt;font-family:'Bricolage',serif;margin-top:.02in}
+.back .opt{font-size:6.6pt;color:#6b6b6b;margin-top:.08in}
+.back .ret{position:absolute;left:3.25in;top:.38in;font-size:7.4pt;line-height:1.35;color:#3a3a3a}
+/* Address and postage zone: left empty for the mail house to print into. */
+.back .zone{position:absolute;right:.25in;bottom:.25in;width:2.95in;height:2.05in}
+{% if show_zone %}.back .zone{outline:1px dashed #c33}.back .zone::after{content:'Address + postage area (mail service prints here)';position:absolute;inset:auto 0 6px 0;text-align:center;font-size:7pt;color:#c33}{% endif %}
+.back .rule{position:absolute;left:3.12in;top:.38in;bottom:.36in;width:1px;background:#ddd8cf}
+</style>
+</head>
+<body>
+<div class="card front">
+  <div class="copy">
+    <p class="to">For {{ p.name }}</p>
+    <h1>We built you a <em>new website.</em></h1>
+    <p class="sub">It's finished and waiting for you. No call or meeting needed to see it.</p>
+  </div>
+  <div class="flip">Scan the code on the back →</div>
+  <div class="phone"><img src="{{ shot }}" alt=""></div>
+</div>
+<div class="card back">
+  <div class="left">
+    <h2>Your site is live at a private link.</h2>
+    <p>We used your public license record to build a full website for {{ p.name }}. Scan to see it on your phone. If you like it, it can be on your own domain this week for ${{ cfg.offer_price_monthly }} a month. {{ cfg.offer_line }}</p>
+    <div class="qrrow">
+      <img src="{{ qr }}" alt="">
+      <div>Or type<b>{{ p.short_url.split("/")[0] }}/</b><b class="tok">{{ p.token }}</b></div>
+    </div>
+    <div class="opt">Not interested? Email {{ cfg.contact_email }} with code {{ p.token }} and we'll stop.</div>
+  </div>
+  <div class="rule"></div>
+  <div class="ret">{% for l in cfg.return_address %}{{ l }}<br>{% endfor %}</div>
+  <div class="zone"></div>
+</div>
+</body>
+</html>
